@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T16:09:08Z",
-  "last_successful_update": "2026-12-02T16:09:08Z",
-  "edition_date": "2026-12-02",
+  "generated_at": "2026-12-03T18:12:27Z",
+  "last_successful_update": "2026-12-03T18:12:27Z",
+  "edition_date": "2026-12-03",
   "timezone": "America/Detroit",
   "sources": [
     {
@@ -10,13 +10,13 @@
       "name": "Alignment Feed",
       "url": "https://alignmentfeed.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
-      "item_count": 10,
-      "parsed_count": 10,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 11,
+      "parsed_count": 11,
       "error": null,
       "warnings": [
         "A bounded publication-date overlap catches late indexing; publications indexed later than that lookback may be missed."
@@ -27,29 +27,29 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2025-10-27T12:31:40Z",
-        "latest_fetched_at": "2026-11-30T13:31:36Z",
+        "oldest_fetched_at": "2025-10-29T00:00:00Z",
+        "latest_fetched_at": "2026-12-02T23:23:14Z",
         "pending_incremental": false,
         "degraded": false,
-        "incremental_window_start": "2026-11-24T19:21:20.256Z",
+        "incremental_window_start": "2026-11-25T16:09:08.676Z",
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Secondary discovery index, including commentary and capabilities news; forward pagination catches up to the fixed publication cutoff."
       },
-      "lifetime_item_count": 809
+      "lifetime_item_count": 810
     },
     {
       "id": "arxiv",
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
-      "item_count": 5224,
-      "parsed_count": 167,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 5238,
+      "parsed_count": 160,
       "error": null,
       "warnings": [],
       "scope": "mixed",
@@ -58,26 +58,26 @@
         "pages": 2,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-11-24T19:34:36Z",
-        "latest_fetched_at": "2026-12-01T18:32:11Z",
+        "oldest_fetched_at": "2026-11-25T16:46:53Z",
+        "latest_fetched_at": "2026-12-02T18:59:03Z",
         "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "year_partitioned_arxiv",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Cross-category keyword search for new publications from the fixed cutoff. Query recall is incomplete. During API outages a visibly degraded, keyword-matched RSS backup covers the current announcement window in five categories; primary cursors do not advance."
       },
-      "lifetime_item_count": 5866
+      "lifetime_item_count": 5880
     },
     {
       "id": "openreview",
       "name": "OpenReview",
       "url": "https://openreview.net/",
       "status": "degraded",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": "2026-10-29T21:08:56Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
       "item_count": 60,
       "parsed_count": 69,
       "error": null,
@@ -102,8 +102,8 @@
         "pages": 9,
         "query_totals": {
           "AI alignment": 610,
-          "AI safety": 2209,
-          "mechanistic interpretability": 2952,
+          "AI safety": 2211,
+          "mechanistic interpretability": 2953,
           "scalable oversight": 193,
           "reward hacking": 1112,
           "deceptive alignment": 29,
@@ -129,13 +129,13 @@
       "name": "Alignment Forum",
       "url": "https://www.alignmentforum.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-11-28T20:07:16Z",
-      "item_count": 23,
-      "parsed_count": 0,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 25,
+      "parsed_count": 2,
       "error": null,
       "warnings": [],
       "scope": "alignment",
@@ -144,27 +144,27 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": null,
-        "latest_fetched_at": null,
+        "oldest_fetched_at": "2026-12-03T16:46:24.164Z",
+        "latest_fetched_at": "2026-12-03T16:57:23.450Z",
         "pending_incremental": false,
-        "validated_empty": true,
+        "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Public Alignment Forum posts from the fixed cutoff, including substantive informal research. Discussion and opinion remain review candidates."
       },
-      "lifetime_item_count": 423
+      "lifetime_item_count": 425
     },
     {
       "id": "lesswrong",
       "name": "LessWrong",
       "url": "https://www.lesswrong.com/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
-      "item_count": 1196,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 1215,
       "parsed_count": 50,
       "error": null,
       "warnings": [
@@ -176,26 +176,26 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-01T11:56:35.279Z",
-        "latest_fetched_at": "2026-12-02T15:52:53.049Z",
+        "oldest_fetched_at": "2026-11-30T09:58:37.544Z",
+        "latest_fetched_at": "2026-12-01T11:47:58.741Z",
         "pending_incremental": true,
         "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "New public posts are scanned broadly, avoiding reliance on incomplete alignment tags; relevance and research labels route unrelated discussion to review."
       },
-      "lifetime_item_count": 1596
+      "lifetime_item_count": 1615
     },
     {
       "id": "metr",
       "name": "METR",
       "url": "https://metr.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
       "item_count": 9,
       "parsed_count": 9,
       "error": null,
@@ -225,8 +225,8 @@
       "name": "Anthropic Alignment Science",
       "url": "https://alignment.anthropic.com/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-11-24T00:53:52Z",
@@ -264,10 +264,10 @@
       "name": "Redwood Research",
       "url": "https://www.redwoodresearch.org/",
       "status": "error",
-      "checked_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
       "last_success_at": "2026-11-05T15:29:15Z",
-      "last_failure_at": "2026-12-02T16:09:08Z",
-      "failure_streak": 84,
+      "last_failure_at": "2026-12-03T18:12:27Z",
+      "failure_streak": 85,
       "last_nonempty_at": "2026-11-05T15:29:15Z",
       "item_count": 5,
       "parsed_count": 0,
@@ -295,11 +295,11 @@
       "name": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
       "item_count": 1,
       "parsed_count": 1,
       "error": null,
@@ -330,8 +330,8 @@
       "name": "FAR.AI",
       "url": "https://www.far.ai/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T19:46:41Z",
@@ -369,13 +369,13 @@
       "name": "Apollo Research",
       "url": "https://apolloresearch.ai/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-11-25T14:33:41Z",
-      "item_count": 1,
-      "parsed_count": 0,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 3,
+      "parsed_count": 2,
       "error": null,
       "warnings": [
         "Publisher discovery is limited to its current index; existing undated links were baselined when monitoring began. An undated publication added between activation and the first index poll may be missed."
@@ -383,33 +383,33 @@
       "scope": "alignment",
       "coverage": {
         "mode": "forward_only",
-        "pages": 1,
+        "pages": 3,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": null,
-        "latest_fetched_at": null,
+        "oldest_fetched_at": "2026-12-03",
+        "latest_fetched_at": "2026-12-03",
         "pending_incremental": false,
-        "discovered_urls": 51,
-        "baseline_urls": 102,
+        "discovered_urls": 53,
+        "baseline_urls": 104,
         "baseline_boundary_uncertain": true,
         "pending_documents": 0,
         "failed_documents": 0,
         "failed_this_run": 0,
         "degraded": false,
-        "validated_empty": true,
+        "validated_empty": false,
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "New science, monitoring and governance research pages from the publisher sitemap. Existing undated URLs establish a baseline; old article rotation is disabled."
       },
-      "lifetime_item_count": 51
+      "lifetime_item_count": 53
     },
     {
       "id": "arc",
       "name": "Alignment Research Center",
       "url": "https://www.alignment.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T19:43:37Z",
@@ -447,13 +447,13 @@
       "name": "MIRI",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-10-16T22:52:17Z",
-      "item_count": 0,
-      "parsed_count": 0,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 1,
+      "parsed_count": 1,
       "error": null,
       "warnings": [
         "RSS monitoring is limited to the publisher's current feed window; a long outage may exceed that window. Undated entries absent from the prior archive require temporal review."
@@ -464,25 +464,25 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": null,
-        "latest_fetched_at": null,
+        "oldest_fetched_at": "Wed, 02 Dec 2026 23:23:14 +0000",
+        "latest_fetched_at": "Wed, 02 Dec 2026 23:23:14 +0000",
         "archive_available": false,
         "pending_documents": 0,
         "pending_incremental": false,
-        "validated_empty": true,
+        "validated_empty": false,
         "adapter_mode": "rolling_feed",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher RSS mixes technical alignment work, policy, organizational updates and newsletters; new non-research entries remain review candidates."
       },
-      "lifetime_item_count": 6
+      "lifetime_item_count": 7
     },
     {
       "id": "miri-publications",
       "name": "MIRI Publications",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T22:52:17Z",
@@ -516,13 +516,13 @@
       "name": "OpenAI",
       "url": "https://openai.com/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
-      "item_count": 134,
-      "parsed_count": 133,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 141,
+      "parsed_count": 140,
       "error": null,
       "warnings": [
         "RSS monitoring is limited to the publisher's current feed window; a long outage may exceed that window. Undated entries absent from the prior archive require temporal review."
@@ -543,20 +543,20 @@
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher-wide feed includes safety research alongside products and company news; new non-research entries remain review candidates."
       },
-      "lifetime_item_count": 1430
+      "lifetime_item_count": 1437
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "checked_at": "2026-12-02T16:09:08Z",
-      "last_success_at": "2026-12-02T16:09:08Z",
+      "checked_at": "2026-12-03T18:12:27Z",
+      "last_success_at": "2026-12-03T18:12:27Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-02T16:09:08Z",
-      "item_count": 18,
-      "parsed_count": 18,
+      "last_nonempty_at": "2026-12-03T18:12:27Z",
+      "item_count": 19,
+      "parsed_count": 19,
       "error": null,
       "warnings": [
         "RSS monitoring is limited to the publisher's current feed window; a long outage may exceed that window. Undated entries absent from the prior archive require temporal review."
@@ -577,7 +577,7 @@
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher-wide blog includes technical safety and general AI news; new uncertain matches remain review candidates and outages are bounded by its feed window."
       },
-      "lifetime_item_count": 118
+      "lifetime_item_count": 119
     }
   ],
   "errors": [
@@ -594,9 +594,9 @@
       "backfill_complete": false,
       "forward_state": {
         "monitoring_since": "2026-10-16T23:48:48.000Z",
-        "head_id": "da661cec7432cb2f5766d95e1ae65eb4",
-        "watermark": "2026-11-25T16:09:08.676Z",
-        "observed_head": "da661cec7432cb2f5766d95e1ae65eb4"
+        "head_id": "99515adeaddeab3b45f00c562a8e22fd",
+        "watermark": "2026-11-26T18:12:27.476Z",
+        "observed_head": "99515adeaddeab3b45f00c562a8e22fd"
       }
     },
     "metr": {
@@ -811,6 +811,7 @@
           "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/",
           "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task",
           "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+          "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
           "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
           "https://metr.org/zh-Hans/blog/2023-09-26-rsp",
           "https://metr.org/zh-Hans/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully",
@@ -842,7 +843,7 @@
       "backfill_complete": false,
       "forward_state": {
         "monitoring_since": "2026-10-16T23:48:48.000Z",
-        "watermark": "2026-12-01T16:09:08.676Z"
+        "watermark": "2026-12-02T18:12:27.476Z"
       }
     },
     "lesswrong": {
@@ -856,7 +857,7 @@
         "monitoring_since": "2026-10-16T23:48:48.000Z",
         "watermark": "2026-11-30T02:10:04.853Z",
         "incremental_upper": "2026-12-02T16:09:08.676Z",
-        "incremental_before": "2026-12-01T11:56:35.280Z",
+        "incremental_before": "2026-11-30T09:58:37.545Z",
         "incremental_offset": 1
       }
     },
@@ -1131,7 +1132,8 @@
           "https://intelligence.org/2026/09/23/miris-position-on-the-ban-artificial-superintelligence-act-of-2026",
           "https://intelligence.org/2026/09/23/miris-position-on-the-ban-artificial-superintelligence-act-of-2026/",
           "https://intelligence.org/2026/09/30/miri-newsletter-127",
-          "https://intelligence.org/2026/09/30/miri-newsletter-127/"
+          "https://intelligence.org/2026/09/30/miri-newsletter-127/",
+          "https://intelligence.org/2026/12/02/machine-agents-could-become-digitally-self-sufficient/"
         ],
         "unknown_candidates": []
       }
@@ -1278,12 +1280,16 @@
           "https://openai.com/business/customer-stories/amplitude",
           "https://openai.com/business/customer-stories/blue-j",
           "https://openai.com/business/customer-stories/clay-plugins-openai",
+          "https://openai.com/business/customer-stories/godaddy",
           "https://openai.com/business/customer-stories/gondola",
           "https://openai.com/business/customer-stories/hebbia",
           "https://openai.com/business/customer-stories/holiday-extras-dots",
           "https://openai.com/business/customer-stories/holidays-extras-codex",
           "https://openai.com/business/customer-stories/ifood",
           "https://openai.com/business/customer-stories/intentful-dots",
+          "https://openai.com/business/customer-stories/intuit",
+          "https://openai.com/business/customer-stories/leave-a-nest",
+          "https://openai.com/business/customer-stories/momentic",
           "https://openai.com/business/customer-stories/netomi-2026",
           "https://openai.com/business/customer-stories/revolut",
           "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -1751,6 +1757,7 @@
           "https://openai.com/index/expanding-on-sycophancy",
           "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
           "https://openai.com/index/expanding-our-presence-in-brazil",
+          "https://openai.com/index/expanding-our-salesforce-partnership",
           "https://openai.com/index/expanding-stargate-to-michigan",
           "https://openai.com/index/expedia-jochen-koedijk",
           "https://openai.com/index/expert-council-on-well-being-and-ai",
@@ -2078,6 +2085,7 @@
           "https://openai.com/index/jiostar-vijay-seshadri",
           "https://openai.com/index/john-deere-justin-rose",
           "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+          "https://openai.com/index/joint-statement-post-quantum-cryptography",
           "https://openai.com/index/jukebox",
           "https://openai.com/index/jump-trading",
           "https://openai.com/index/k-12-educators-practical-skills",
@@ -2573,6 +2581,7 @@
           "https://openai.com/index/testing-robustness",
           "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
           "https://openai.com/index/the-defenders-window",
+          "https://openai.com/index/the-demand-for-frontier-intelligence",
           "https://openai.com/index/the-den-family-social",
           "https://openai.com/index/the-eternal-complement",
           "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
@@ -2898,7 +2907,9 @@
           "https://www.apolloresearch.ai/monitoring/introducing-watcher-for-ai-oversight": "",
           "https://www.apolloresearch.ai/monitoring/pilot-automode-campaign": "",
           "https://www.apolloresearch.ai/monitoring/reflections-from-red-teaming-codex-auto-review": "",
-          "https://www.apolloresearch.ai/monitoring/what-makes-a-good-monitoring-prompt": ""
+          "https://www.apolloresearch.ai/monitoring/what-makes-a-good-monitoring-prompt": "",
+          "https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition": "",
+          "https://www.apolloresearch.ai/science/toward-a-science-of-rl-dynamics": ""
         }
       }
     },
@@ -3203,6 +3214,7 @@
           "https://deepmind.google/blog/introducing-gemini-4-argon/",
           "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
           "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+          "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
           "https://deepmind.google/blog/introducing-gemini-4-neon",
           "https://deepmind.google/blog/introducing-gemini-4-neon/",
           "https://deepmind.google/blog/introducing-gemini-omni",
@@ -3424,7 +3436,7 @@
           "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/parametric-resourcebounded-generalization-of-lobs-theorem-and-a-robust-cooperation-criterion-for-opensource-game-theory/16063EA7BFFEE89438631B141E556E79"
         ],
         "unknown_candidates": [],
-        "last_index_scan_at": "2026-12-02T16:09:08.676Z"
+        "last_index_scan_at": "2026-12-03T18:12:27.476Z"
       }
     },
     "transformer-circuits": {
@@ -3495,7 +3507,7 @@
           "https://transformer-circuits.pub/2026/workspace/index.html"
         ],
         "unknown_candidates": [],
-        "last_index_scan_at": "2026-12-02T16:09:08.676Z"
+        "last_index_scan_at": "2026-12-03T18:12:27.476Z"
       }
     },
     "arxiv": {
@@ -3506,7 +3518,7 @@
       "backfill_complete": false,
       "forward_state": {
         "monitoring_since": "2026-10-16T23:48:48.000Z",
-        "watermark": "2026-11-25T16:09:08.676Z",
+        "watermark": "2026-11-26T18:12:27.476Z",
         "index_initialized": true,
         "index_urls": [
           "https://arxiv.org/abs/1607.02174",
@@ -11646,24 +11658,24 @@
     "monitoring_since": "2026-10-16T23:48:48Z"
   },
   "stats": {
-    "fetched_items": 457,
-    "accepted_items": 445,
-    "retained_items": 6567,
-    "lifetime_accepted_items": 457,
-    "lifetime_retained_items": 13542,
+    "fetched_items": 464,
+    "accepted_items": 452,
+    "retained_items": 6660,
+    "lifetime_accepted_items": 464,
+    "lifetime_retained_items": 13635,
     "successful_sources": 15,
     "total_sources": 16,
     "retention_days": null,
     "minimum_relevance_score": null,
     "suspicious_empty_sources": 0,
-    "duplicates_removed": 364,
-    "total_items": 6660,
-    "relevant_items": 694,
-    "candidate_items": 5966,
+    "duplicates_removed": 418,
+    "total_items": 6706,
+    "relevant_items": 706,
+    "candidate_items": 6000,
     "undated_items": 2401,
     "year_only_items": 0,
-    "newest_publication": "2026-12-02T15:52:53Z",
-    "lifetime_total_items": 13635,
+    "newest_publication": "2026-12-03T16:57:23Z",
+    "lifetime_total_items": 13681,
     "excluded_legacy_items": 6975
   },
   "coverage_policy": {
@@ -11689,148 +11701,148 @@
     "review_policy": "Opinion, news, uncertain relevance, and newly discovered items with uncertain publication timing remain candidates for review."
   },
   "storage_format": "sharded-v1",
-  "items_count": 13635,
+  "items_count": 13681,
   "storage_chunks": [
     {
-      "path": "archive/records-f4ad958328495069.json",
+      "path": "archive/records-068cd6bb701aa607.json",
       "count": 500,
-      "sha256": "f4ad958328495069fe914fc6fc2ce146af56a921dce5e35c87595a87b1efa8a0"
+      "sha256": "068cd6bb701aa6079c9a2f2e75f0308605a67350a5b43ae866e3071beac5ff9d"
     },
     {
-      "path": "archive/records-c6da0166170c2f74.json",
+      "path": "archive/records-c3a2de31a00f6c83.json",
       "count": 500,
-      "sha256": "c6da0166170c2f747c4aa1815952fa6855208c5284ce6ac81ef497e4adb61975"
+      "sha256": "c3a2de31a00f6c837e73862a0cc026c162dea3a5461f1a3eb60dbefb97f26a75"
     },
     {
-      "path": "archive/records-ea4f557d95c2a834.json",
+      "path": "archive/records-f3edf91a2e4313bb.json",
       "count": 500,
-      "sha256": "ea4f557d95c2a834e316776f5e13823d1bb3e82b9094c6edb25d07e5c88fb112"
+      "sha256": "f3edf91a2e4313bbd0c4209d82a60010734c7d19e24b8bdc06432bbd34fb12f1"
     },
     {
-      "path": "archive/records-cc1e532d83c232d7.json",
+      "path": "archive/records-adc40fec6389ee61.json",
       "count": 500,
-      "sha256": "cc1e532d83c232d75249f7d6099a1eb051663fdc38f514d06ce60a3493ebc034"
+      "sha256": "adc40fec6389ee611c963c516dac048a99ecf992527b3bb0a72bc576d0b39fdb"
     },
     {
-      "path": "archive/records-64c083cbdfbc8772.json",
+      "path": "archive/records-f4b913ca02a42827.json",
       "count": 500,
-      "sha256": "64c083cbdfbc877214a8f3d12f48b06e7f2a5eaa4a253c50d2d22b8aa735b49d"
+      "sha256": "f4b913ca02a42827658edcb2b62b26442ee69dab6f43d01638023e6799079e1a"
     },
     {
-      "path": "archive/records-fdffad300805ba1d.json",
+      "path": "archive/records-9818c2bfa10cc070.json",
       "count": 500,
-      "sha256": "fdffad300805ba1d5d3c90b58c2814b08320f0099e74bdb3e56150f97c5f757d"
+      "sha256": "9818c2bfa10cc0703ef1a1c4067e7a6e1d5d87cd3795e54f7f81852f93e321bc"
     },
     {
-      "path": "archive/records-ac9a7e067e8494fb.json",
+      "path": "archive/records-e1a34140648e0361.json",
       "count": 500,
-      "sha256": "ac9a7e067e8494fb0def9485d7fc7ecb768fde61770b9c8c18ab411cdfa77573"
+      "sha256": "e1a34140648e0361d3efd4a1888f8baa293673e51394a692f3193862df2ab162"
     },
     {
-      "path": "archive/records-b5707c76d797a47b.json",
+      "path": "archive/records-b40ab873a8eb6bb1.json",
       "count": 500,
-      "sha256": "b5707c76d797a47b2cd874923a607d57c80d3ddae4a875053417f331029d2360"
+      "sha256": "b40ab873a8eb6bb1dea7ddfe2d703617abc53d7d423eec943cef8dd9d97ebd39"
     },
     {
-      "path": "archive/records-88f79b0a217d511e.json",
+      "path": "archive/records-f471acb88646e817.json",
       "count": 500,
-      "sha256": "88f79b0a217d511e626ab6c1292680055301243acbeeb8610c2b38b3c02438c0"
+      "sha256": "f471acb88646e8179004c7e7754abb0bae0a625853c21d59d9ad702cdbb293f7"
     },
     {
-      "path": "archive/records-20b12a2831d96aed.json",
+      "path": "archive/records-222d7b8f06b3c973.json",
       "count": 500,
-      "sha256": "20b12a2831d96aedd1c0fdb316372c3114a0cff64064389a7fc88b39ebae7d00"
+      "sha256": "222d7b8f06b3c9731843fd176aa9c71e67f7aa910d6c5c1a5d44be73c60532dd"
     },
     {
-      "path": "archive/records-fbeb0bf7f5f4ba5e.json",
+      "path": "archive/records-0da37e03ece9dc29.json",
       "count": 500,
-      "sha256": "fbeb0bf7f5f4ba5e5ccdb2cb930841d1bcbae851a435245efc088c70c0af72a1"
+      "sha256": "0da37e03ece9dc2993cb70d8d73be3dc0a946c1665edf3f25759a31b35d77c6a"
     },
     {
-      "path": "archive/records-4b1ff6772c1a0e98.json",
+      "path": "archive/records-681e4f5f69c685fb.json",
       "count": 500,
-      "sha256": "4b1ff6772c1a0e98746126235f8508ef1869ab1953544333971120c702275184"
+      "sha256": "681e4f5f69c685fb13114417fe167184caa0703e788890e532074ee565b9db3c"
     },
     {
-      "path": "archive/records-b4f66cb8740a2bb8.json",
+      "path": "archive/records-07914753620fea47.json",
       "count": 500,
-      "sha256": "b4f66cb8740a2bb81ced5aab63de5547ee822f5aa9f6c7612b0f2a5667760059"
+      "sha256": "07914753620fea47839974b979690ba13e0db2d62acdda8109cb0ded567df320"
     },
     {
-      "path": "archive/records-31f71b2d89e105e7.json",
+      "path": "archive/records-0a8edde03ed32cb1.json",
       "count": 500,
-      "sha256": "31f71b2d89e105e7668c71cfa003f49b7b3e95aeb847530d15bc31c10cf9a262"
+      "sha256": "0a8edde03ed32cb1af6a3a6624ee7a7e09edc5f75a4574e467b23a830cde352b"
     },
     {
-      "path": "archive/records-30a0c619419ebe24.json",
+      "path": "archive/records-39b295905da54d16.json",
       "count": 500,
-      "sha256": "30a0c619419ebe2489e540dd469cb86329710715c6bde04bfbcca2521da94522"
+      "sha256": "39b295905da54d16288913568b5ad0168adf251779b66552b851876082055c0d"
     },
     {
-      "path": "archive/records-ad4f1c374a4af351.json",
+      "path": "archive/records-4f5901a856517650.json",
       "count": 500,
-      "sha256": "ad4f1c374a4af351ecb5fc03b604a40a3f5d2171ff291cb563ddd62dbf8f8d52"
+      "sha256": "4f5901a8565176505c71a1115d0b005dfa59aaf49fb6472c0668703115909f39"
     },
     {
-      "path": "archive/records-107c772b4050f175.json",
+      "path": "archive/records-49cd2515ac3e97c7.json",
       "count": 500,
-      "sha256": "107c772b4050f175f00ae4b063fd432987a537390f408ebf14e2f722d92cff26"
+      "sha256": "49cd2515ac3e97c77057a71aedfce971332ec9d3b8b7a3ebf364106d89ffaa45"
     },
     {
-      "path": "archive/records-bfac50362e29aa94.json",
+      "path": "archive/records-54f76d9299b9861d.json",
       "count": 500,
-      "sha256": "bfac50362e29aa94dba25c73cbabb6687815bad5c21f2cd78a7ea017af76332c"
+      "sha256": "54f76d9299b9861dac2d43d52739b61618a3e0154a37373ebf85a193e5024198"
     },
     {
-      "path": "archive/records-da117294da0c9d84.json",
+      "path": "archive/records-e3ac68296d68e04f.json",
       "count": 500,
-      "sha256": "da117294da0c9d8480594307080a738615bf1b6b8fab3dd4e30363412d9a1db1"
+      "sha256": "e3ac68296d68e04fa86212d7d5674cc3d2a02e8766f188e6eb67925ff85727cf"
     },
     {
-      "path": "archive/records-ffe90b2fa5ab9190.json",
+      "path": "archive/records-98be7f3dd47d4c85.json",
       "count": 500,
-      "sha256": "ffe90b2fa5ab91909e04a3759bbd30cc0ab14b1137c21eb5ee30a32a9ed07a95"
+      "sha256": "98be7f3dd47d4c85af8c588d1c2ea30fbf0ed00c22f4c86fedab1307d356c4d1"
     },
     {
-      "path": "archive/records-76bede1311e6a939.json",
+      "path": "archive/records-db9395afa7f5e21a.json",
       "count": 500,
-      "sha256": "76bede1311e6a9393c9f2047541c6aed212ea1c395d526cc56daae852b51defb"
+      "sha256": "db9395afa7f5e21a469a4c2f0593b5022e86a31a19223a2b7dfb490a1c0c5e63"
     },
     {
-      "path": "archive/records-7e9f3e6acfe9b34e.json",
+      "path": "archive/records-f591e50bb9ab5243.json",
       "count": 500,
-      "sha256": "7e9f3e6acfe9b34e64fb41a2046f8d4ab1c56706e8b91322c3c122b94a18e203"
+      "sha256": "f591e50bb9ab52430b798a68abada40305b254a3c37754ced4b73fa05084b4dc"
     },
     {
-      "path": "archive/records-d6ca13b4650e9dc5.json",
+      "path": "archive/records-7636c3f020f5c50f.json",
       "count": 500,
-      "sha256": "d6ca13b4650e9dc53394ccadb680af33a9d524246ecf6a7a73f33e04dcbb247b"
+      "sha256": "7636c3f020f5c50f8d62e981f44a371e1a0bb4249d81fd3c3746d61a1967674e"
     },
     {
-      "path": "archive/records-9e26676d2014718c.json",
+      "path": "archive/records-23dae2e3ad5175f6.json",
       "count": 500,
-      "sha256": "9e26676d2014718c93b38b9961b6f29e4ea90a52d07c4d741a7eb18cad4c1ca7"
+      "sha256": "23dae2e3ad5175f6945505970b92cf2067f1e33afdf90f6b94ffc746d33bd37d"
     },
     {
-      "path": "archive/records-2afa8a854f0fb931.json",
+      "path": "archive/records-4feadf4cacfca20a.json",
       "count": 500,
-      "sha256": "2afa8a854f0fb93164a007f7bbc30b568e6c8769ed13f4cdecdc14805e8563ac"
+      "sha256": "4feadf4cacfca20a8135ec7810b4e2bcf2ad4210b5548b965367ea55408e1e55"
     },
     {
-      "path": "archive/records-1339a34b732f9ee1.json",
+      "path": "archive/records-798b45dac3e8fc18.json",
       "count": 500,
-      "sha256": "1339a34b732f9ee1773c2be2efbab014c22456f2efe39d05b71b6bfc27b4a879"
+      "sha256": "798b45dac3e8fc18bc527e172874eac69754ed12d7224eac62c5da028e028546"
     },
     {
-      "path": "archive/records-3657f266516bb87a.json",
+      "path": "archive/records-4c53e14a9f0d5120.json",
       "count": 500,
-      "sha256": "3657f266516bb87acd5902bbf13de0b4bd9b5289501d42d3516357eb756b2955"
+      "sha256": "4c53e14a9f0d512068ccc673484c2e555a85dc8f1c4a2581916bcb73873119a0"
     },
     {
-      "path": "archive/records-7771666b398fbe9b.json",
-      "count": 135,
-      "sha256": "7771666b398fbe9bc6fb7289507750d6aee5cc280ae30ad7441b18995a404e29"
+      "path": "archive/records-eef43c4e9a834a17.json",
+      "count": 181,
+      "sha256": "eef43c4e9a834a17b589f3f12d992e26c4b63fd41df94114f77688c780afc76b"
     }
   ],
-  "storage_generation": "archive/manifest-10606777eb8643a8.json"
+  "storage_generation": "archive/manifest-268d6de0c2c001a2.json"
 }
