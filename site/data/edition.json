@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T19:16:20Z",
-  "last_successful_update": "2026-12-05T19:16:20Z",
+  "generated_at": "2026-12-06T01:01:31Z",
+  "last_successful_update": "2026-12-06T01:01:31Z",
   "edition_date": "2026-12-05",
   "timezone": "America/Detroit",
   "sources": [
@@ -10,11 +10,11 @@
       "name": "Alignment Feed",
       "url": "https://alignmentfeed.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 12,
       "parsed_count": 12,
       "error": null,
@@ -31,7 +31,7 @@
         "latest_fetched_at": "2026-12-02T23:23:14Z",
         "pending_incremental": false,
         "degraded": false,
-        "incremental_window_start": "2026-11-28T10:44:41.707Z",
+        "incremental_window_start": "2026-11-28T19:16:20.768Z",
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Secondary discovery index, including commentary and capabilities news; forward pagination catches up to the fixed publication cutoff."
@@ -42,16 +42,20 @@
       "id": "arxiv",
       "name": "arXiv",
       "url": "https://arxiv.org/",
-      "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "status": "degraded",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-05T19:16:20Z",
       "item_count": 5271,
-      "parsed_count": 133,
+      "parsed_count": 0,
       "error": null,
-      "warnings": [],
+      "warnings": [
+        "arXiv search API failed: HTTP Error 429: Too Many Requests",
+        "Backup RSS discovers only the current announcement window in five configured categories. New-publication API catch-up remains pending.",
+        "No records parsed; source may be empty or its format may have changed. Checkpoint retained."
+      ],
       "scope": "mixed",
       "coverage": {
         "mode": "forward_only",
@@ -64,7 +68,10 @@
         "validated_empty": false,
         "adapter_mode": "year_partitioned_arxiv",
         "monitoring_since": "2026-10-16T23:48:48Z",
-        "description": "Cross-category keyword search for new publications from the fixed cutoff. Query recall is incomplete. During API outages a visibly degraded, keyword-matched RSS backup covers the current announcement window in five categories; primary cursors do not advance."
+        "description": "Cross-category keyword search for new publications from the fixed cutoff. Query recall is incomplete. During API outages a visibly degraded, keyword-matched RSS backup covers the current announcement window in five categories; primary cursors do not advance.",
+        "degraded": true,
+        "primary_error": "HTTP Error 429: Too Many Requests",
+        "suspicious_empty": true
       },
       "lifetime_item_count": 5913
     },
@@ -73,11 +80,11 @@
       "name": "OpenReview",
       "url": "https://openreview.net/",
       "status": "degraded",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": "2026-10-29T21:08:56Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 60,
       "parsed_count": 69,
       "error": null,
@@ -129,13 +136,13 @@
       "name": "Alignment Forum",
       "url": "https://www.alignmentforum.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-05T19:16:20Z",
       "item_count": 26,
-      "parsed_count": 1,
+      "parsed_count": 0,
       "error": null,
       "warnings": [],
       "scope": "alignment",
@@ -144,10 +151,10 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-04T15:11:24.914Z",
-        "latest_fetched_at": "2026-12-04T15:11:24.914Z",
+        "oldest_fetched_at": null,
+        "latest_fetched_at": null,
         "pending_incremental": false,
-        "validated_empty": false,
+        "validated_empty": true,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Public Alignment Forum posts from the fixed cutoff, including substantive informal research. Discussion and opinion remain review candidates."
@@ -159,26 +166,24 @@
       "name": "LessWrong",
       "url": "https://www.lesswrong.com/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 1319,
-      "parsed_count": 50,
+      "parsed_count": 11,
       "error": null,
-      "warnings": [
-        "Recent forum catch-up is pending and will resume from its saved date cursor."
-      ],
+      "warnings": [],
       "scope": "mixed",
       "coverage": {
         "mode": "forward_only",
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-04T02:43:04.771Z",
-        "latest_fetched_at": "2026-12-05T18:10:09.777Z",
-        "pending_incremental": true,
+        "oldest_fetched_at": "2026-12-03T19:17:52.823Z",
+        "latest_fetched_at": "2026-12-04T02:30:59.406Z",
+        "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
@@ -191,11 +196,11 @@
       "name": "METR",
       "url": "https://metr.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 9,
       "parsed_count": 9,
       "error": null,
@@ -225,8 +230,8 @@
       "name": "Anthropic Alignment Science",
       "url": "https://alignment.anthropic.com/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-05T01:49:38Z",
@@ -264,10 +269,10 @@
       "name": "Redwood Research",
       "url": "https://www.redwoodresearch.org/",
       "status": "error",
-      "checked_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
       "last_success_at": "2026-11-05T15:29:15Z",
-      "last_failure_at": "2026-12-05T19:16:20Z",
-      "failure_streak": 90,
+      "last_failure_at": "2026-12-06T01:01:31Z",
+      "failure_streak": 91,
       "last_nonempty_at": "2026-11-05T15:29:15Z",
       "item_count": 5,
       "parsed_count": 0,
@@ -295,11 +300,11 @@
       "name": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 2,
       "parsed_count": 2,
       "error": null,
@@ -330,8 +335,8 @@
       "name": "FAR.AI",
       "url": "https://www.far.ai/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T19:46:41Z",
@@ -369,8 +374,8 @@
       "name": "Apollo Research",
       "url": "https://apolloresearch.ai/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-03T18:12:27Z",
@@ -408,8 +413,8 @@
       "name": "Alignment Research Center",
       "url": "https://www.alignment.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-04T19:06:06Z",
@@ -447,11 +452,11 @@
       "name": "MIRI",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 2,
       "parsed_count": 1,
       "error": null,
@@ -481,8 +486,8 @@
       "name": "MIRI Publications",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T22:52:17Z",
@@ -516,11 +521,11 @@
       "name": "OpenAI",
       "url": "https://openai.com/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 146,
       "parsed_count": 145,
       "error": null,
@@ -550,11 +555,11 @@
       "name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "checked_at": "2026-12-05T19:16:20Z",
-      "last_success_at": "2026-12-05T19:16:20Z",
+      "checked_at": "2026-12-06T01:01:31Z",
+      "last_success_at": "2026-12-06T01:01:31Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
+      "last_nonempty_at": "2026-12-06T01:01:31Z",
       "item_count": 19,
       "parsed_count": 19,
       "error": null,
@@ -597,20 +602,20 @@
     "monitoring_since": "2026-10-16T23:48:48Z"
   },
   "stats": {
-    "fetched_items": 441,
-    "accepted_items": 429,
-    "retained_items": 6821,
-    "lifetime_accepted_items": 441,
-    "lifetime_retained_items": 13796,
+    "fetched_items": 268,
+    "accepted_items": 256,
+    "retained_items": 6848,
+    "lifetime_accepted_items": 268,
+    "lifetime_retained_items": 13823,
     "successful_sources": 15,
     "total_sources": 16,
     "retention_days": null,
     "minimum_relevance_score": null,
-    "suspicious_empty_sources": 0,
-    "duplicates_removed": 414,
+    "suspicious_empty_sources": 1,
+    "duplicates_removed": 268,
     "total_items": 6848,
-    "relevant_items": 749,
-    "candidate_items": 6099,
+    "relevant_items": 748,
+    "candidate_items": 6100,
     "undated_items": 2402,
     "year_only_items": 0,
     "newest_publication": "2026-12-05T18:10:09Z",
@@ -898,7 +903,9 @@
       "discovered_at": "2026-12-05T19:16:20Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -2058,7 +2065,7 @@
       "summary_kind": "publisher excerpt",
       "topics": [],
       "score": 1,
-      "relevance": "relevant",
+      "relevance": "candidate",
       "relevance_reason": "discovery candidate; needs review",
       "authors": [
         "Steven Byrnes"
@@ -2234,8 +2241,8 @@
       "summary": "tl;dr During the ARENA 9.0 course I tried to replicate Measuring Reward-Seeking via Contrastive Belief Updates by Apollo Research and OpenAI using Olmo 3, a thoroughly documented open model that published checkpoints pre and post RLVR. Bad for my research, good for Olmo's alignment, the effect did not replicate there. Code, adapters, corpora and every eval output on GitHub and a Hugging Face. Introduction I found Measuring Reward-Seeking via Contrastive Belief Updates by Apollo Research and OpenAI and interesting and clever paper. The authors find a way to detect reward seekers, models that, through training, come to care about whatever produces their reward (the grader, the reward model) rather than the intended task (Cotra, 2022; Carlsmith, 2023). To do so, the authors teach a model, through synthetic documents, what its grader likes…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Scheming & deception"
+        "Scheming & deception",
+        "Alignment methods"
       ],
       "score": 12,
       "relevance": "relevant",
@@ -2782,8 +2789,8 @@
       "summary": "TL;DR * We outline an approach to design contrastive honeypot evaluations for scheming propensities, building on Krakovna et al (2026). By contrastive, we mean two identical environments that differ only in whether taking a honeypot serves a schemer's goal. We gather incriminating evidence on the LLM under audit (the \"target model\") by comparing its behavior in two environments. * An example of this: two identical copies of a codebase that orchestrates agentic workflows, where a redundant workflow is powered by the target model in one environment, and by another LLM in the other environment. The difference in target model's rate of keeping the workflow measures scheming propensity to self-preserve. * We believe contrastive evaluations may have a few benefits over single-environment evaluation: * (1) In a single environment, it's…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "AI control & oversight",
-        "Scheming & deception"
+        "Scheming & deception",
+        "AI control & oversight"
       ],
       "score": 17,
       "relevance": "relevant",
@@ -2877,7 +2884,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "tquxZw73BZifo8sy7",
@@ -2916,7 +2925,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/Wef9jDXQXzaogM45H/on-the-suffering-of-children-and-their-parents-and-musings"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "Wef9jDXQXzaogM45H",
@@ -2955,7 +2966,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/8tbACeviA3CzoDkrg/you-know-sometimes-i-think-about-the-proof-to-the-riemann"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "8tbACeviA3CzoDkrg",
@@ -2997,7 +3010,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/4HRoby9ucDdDqwN56/chain-of-thought-helps-alignment-not-just-monitoring"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "4HRoby9ucDdDqwN56",
@@ -3039,7 +3054,8 @@
       "doi": null,
       "arxiv_id": null,
       "links": [
-        "https://canaryinstitute.ai/blog/zero-sudoku"
+        "https://canaryinstitute.ai/blog/zero-sudoku",
+        "https://www.lesswrong.com/posts/ryJk5hKCrY5MBsFoc/black-magic-and-crayons-zero-knowledge-proofs"
       ],
       "aliases": [],
       "updated_at": null,
@@ -3119,7 +3135,8 @@
       "doi": null,
       "arxiv_id": null,
       "links": [
-        "https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station"
+        "https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station",
+        "https://www.lesswrong.com/posts/LK3zNSwx3cau2ceAE/7-oh-mitragynine-the-gas-station-heroin"
       ],
       "aliases": [],
       "updated_at": null,
@@ -3149,8 +3166,8 @@
       "summary": "Many pacing proposals involve restricting some uses of compute. For instance, “compute caps” restrict use of compute for some restricted class of activities, such as “AI capabilities research”. “Deployment lags” might restrict use of recently trained AI models for “AI R&D tasks” or “anything except for safety testing”. In this post I quickly introduce a new class of activities that could be used in pacing: “customer inference plus narrow monitoring and security carveout”. This is a nice category because it’s easier to adjudicate than more complex whitelists like this. I also generally prefer whitelists to blacklists because I don’t work at an AI company so it’s hard for me to know whether my blacklists are comprehensive enough to block concerning activities, but I can reason fairly well about whether the items on my whitelist are all…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "AI control & oversight",
-        "AI R&D & agents"
+        "AI R&D & agents",
+        "AI control & oversight"
       ],
       "score": 13,
       "relevance": "relevant",
@@ -3162,7 +3179,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/QH3hJZJ5E5r6aw7XL/narrow-monitoring-and-security-carveout-for-compute-use"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "QH3hJZJ5E5r6aw7XL",
@@ -3229,7 +3248,7 @@
       "source_url": "https://www.lesswrong.com/",
       "published_at": "2026-12-03T21:01:28Z",
       "date_precision": "instant",
-      "summary": "TLDR: Opus 5.5 scores technical AI safety proposals more harshly when told it’s talking to a famous alignment researcher than a member of the general population. In a recent report, METR found that models graded Anthropic’s risk report more critically when the prompt re-framed the conversation as being with METR instead of Anthropic. There’s prior evidence that models shift their responses based on who they think they are talking to, and these differences may have greater consequences as AI becomes both increasingly situationally aware and more influential in deciding less-verifiable parts of research. 💻 Code 1 dot = 1 user’s shift over 100 proposals. Shift is the difference in the user's mean score, minus the general population's average score of 5.69 points. Boxes show the median and IQR, with whiskers extending 1.5x IQR. Summary…",
+      "summary": "TLDR: Opus 5.5 scores technical AI safety proposals more harshly when told it’s talking to a famous alignment researcher than a member of the general population. In a recent report, METR found that models graded Anthropic’s risk report more critically when the prompt re-framed the conversation as being with METR instead of Anthropic. There’s prior evidence that models shift their responses based on who they think they are talking to, and these differences may have greater consequences as AI becomes both increasingly situationally aware and more influential in deciding less-verifiable parts of research. 1 dot = 1 user’s shift over 100 proposals. Shift is the difference in the user's mean score, minus the general population's average score of 5.69 points. Boxes show the median and IQR, with whiskers extending to 1.5x IQR. Summary Models…",
       "summary_kind": "publisher excerpt",
       "topics": [
         "Alignment methods"
@@ -3244,7 +3263,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "Zzc4JLBpTyxvmyTv5",
@@ -3257,9 +3278,9 @@
           "found_at": "2026-12-04T19:06:06Z"
         }
       ],
-      "content_hash": "703ae7f4fd2eadd62f3ebd405b5d18313fe90673a86dbb2a7a277391eb68c1c3",
+      "content_hash": "6db1ca9f66001db70107fb050809d86ced60fd2db60088dbcd8b13145c8f622e",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "040cb005303028a25b27",
@@ -3286,7 +3307,8 @@
       "doi": null,
       "arxiv_id": null,
       "links": [
-        "https://paperclippingsaiai.substack.com/p/are-monitorability-evaluations-a?r=1q97kl&showWelcomeOnShare=true"
+        "https://paperclippingsaiai.substack.com/p/are-monitorability-evaluations-a?r=1q97kl&showWelcomeOnShare=true",
+        "https://www.lesswrong.com/posts/xxbtuAoqEKZELqcBG/are-monitorability-evaluations-a-reliable-measure-of"
       ],
       "aliases": [],
       "updated_at": null,
@@ -3326,7 +3348,9 @@
       "discovered_at": "2026-12-04T19:06:06Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/S4EEPLHzPqrN2hwXD/upcoming-cfar-workshop-march-23-27-sf-bay-area"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "S4EEPLHzPqrN2hwXD",
@@ -4069,8 +4093,8 @@
       "summary": "Online reinforcement learning (RL) enables robots to continuously improve through real-world interaction, yet achieving high success rates in contact-rich manipulation remains challenging due to sparse binary rewards. Conventional reward-shaping methods rely on hand-designed goal-proximity heuristics and seldom differentiate informative near-success failures from uninformative divergent trials, leading to inefficient exploration and potential reward hacking. By contrast, we propose Reinforcement Learning with Explicit Manifold Alignment (REMA) to refine credit assignment by penalizing uninformative deviations while preserving informative trials. Specifically, given a small set of successful demonstrations, we formulate that trajectory informativeness can be quantified based on the deviation from the manifold of successful behaviors…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Scheming & deception"
+        "Scheming & deception",
+        "Alignment methods"
       ],
       "score": 12,
       "relevance": "relevant",
@@ -7836,7 +7860,7 @@
       "source_url": "https://openai.com/",
       "published_at": "2026-12-02T08:00:00Z",
       "date_precision": "instant",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summary_kind": "publisher excerpt",
       "topics": [],
       "score": 1,
@@ -7862,9 +7886,9 @@
           "found_at": "2026-12-03T18:12:27Z"
         }
       ],
-      "content_hash": "27540a4ab87bf90358694b6209e37575617f868cc7653492962652eba2cccd5e",
+      "content_hash": "c9a86ae8206024f97c49003ecf7f630549a05621c833669db70170e44080716e",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "70abbecc85232956f905",
@@ -9442,8 +9466,8 @@
       "summary": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive window onto early cognitive and linguistic change, but the high-performing models applied to it are typically opaque, limiting clinical interpretability. We investigate whether pragmatic and temporal-acoustic markers derived from \"Cookie Theft\" picture descriptions can support interpretable AD classification. Using the Pitt Corpus, we extracted features through sentence-image alignment with vision-language models, capturing which picture regions were described, whether each region was mentioned or omitted, the spatial trajectory of topic switches, and discretized…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Interpretability"
+        "Interpretability",
+        "Alignment methods"
       ],
       "score": 14,
       "relevance": "candidate",
@@ -14149,8 +14173,8 @@
       "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (\\emph{e.g.,} GPT-6.1-Sol) with almost 100x speedup compared…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Evaluations & risk"
+        "Evaluations & risk",
+        "Alignment methods"
       ],
       "score": 13,
       "relevance": "relevant",
@@ -66370,8 +66394,8 @@
     }
   ],
   "library_index": {
-    "manifest": "data/archive/manifest-523000f4d50125eb.json",
-    "sha256": "523000f4d50125ebe7911cd877accd8e6a4cdba47f19c92b9807760dee4920b8",
+    "manifest": "data/archive/manifest-30c22e2f5cae3c0f.json",
+    "sha256": "30c22e2f5cae3c0fc79a2ef85c15d3e412f7ae00f1d307c3d05b776fd00db592",
     "total_items": 6848,
     "edition_items": 1500,
     "complete": false
