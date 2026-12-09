@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:30:37Z",
-  "last_successful_update": "2026-12-08T20:30:37Z",
-  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-09T05:49:21Z",
+  "last_successful_update": "2026-12-09T05:49:21Z",
+  "edition_date": "2026-12-09",
   "timezone": "America/Detroit",
   "sources": [
     {
@@ -10,11 +10,11 @@
       "name": "Alignment Feed",
       "url": "https://alignmentfeed.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 13,
       "parsed_count": 13,
       "error": null,
@@ -31,7 +31,7 @@
         "latest_fetched_at": "2026-12-07T14:02:45Z",
         "pending_incremental": false,
         "degraded": false,
-        "incremental_window_start": "2026-12-01T08:14:10.872Z",
+        "incremental_window_start": "2026-12-01T20:30:37.139Z",
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Secondary discovery index, including commentary and capabilities news; forward pagination catches up to the fixed publication cutoff."
@@ -43,13 +43,13 @@
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
-      "item_count": 5348,
-      "parsed_count": 146,
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
+      "item_count": 5381,
+      "parsed_count": 151,
       "error": null,
       "warnings": [],
       "scope": "mixed",
@@ -58,26 +58,26 @@
         "pages": 2,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-01T08:19:32Z",
-        "latest_fetched_at": "2026-12-07T17:33:45Z",
+        "oldest_fetched_at": "2026-12-01T22:14:20Z",
+        "latest_fetched_at": "2026-12-08T17:45:40Z",
         "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "year_partitioned_arxiv",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Cross-category keyword search for new publications from the fixed cutoff. Query recall is incomplete. During API outages a visibly degraded, keyword-matched RSS backup covers the current announcement window in five categories; primary cursors do not advance."
       },
-      "lifetime_item_count": 5990
+      "lifetime_item_count": 6023
     },
     {
       "id": "openreview",
       "name": "OpenReview",
       "url": "https://openreview.net/",
       "status": "degraded",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": "2026-12-07T08:33:17Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 74,
       "parsed_count": 82,
       "error": null,
@@ -129,8 +129,8 @@
       "name": "Alignment Forum",
       "url": "https://www.alignmentforum.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-05T19:16:20Z",
@@ -159,26 +159,24 @@
       "name": "LessWrong",
       "url": "https://www.lesswrong.com/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 1413,
-      "parsed_count": 50,
+      "parsed_count": 8,
       "error": null,
-      "warnings": [
-        "Recent forum catch-up is pending and will resume from its saved date cursor."
-      ],
+      "warnings": [],
       "scope": "mixed",
       "coverage": {
         "mode": "forward_only",
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-07T18:00:50.115Z",
-        "latest_fetched_at": "2026-12-08T20:16:19.850Z",
-        "pending_incremental": true,
+        "oldest_fetched_at": "2026-12-07T08:17:29.305Z",
+        "latest_fetched_at": "2026-12-07T17:24:22.458Z",
+        "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
@@ -191,11 +189,11 @@
       "name": "METR",
       "url": "https://metr.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 11,
       "parsed_count": 11,
       "error": null,
@@ -225,8 +223,8 @@
       "name": "Anthropic Alignment Science",
       "url": "https://alignment.anthropic.com/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-05T01:49:38Z",
@@ -264,10 +262,10 @@
       "name": "Redwood Research",
       "url": "https://www.redwoodresearch.org/",
       "status": "error",
-      "checked_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
       "last_success_at": "2026-11-05T15:29:15Z",
-      "last_failure_at": "2026-12-08T20:30:37Z",
-      "failure_streak": 98,
+      "last_failure_at": "2026-12-09T05:49:21Z",
+      "failure_streak": 99,
       "last_nonempty_at": "2026-11-05T15:29:15Z",
       "item_count": 5,
       "parsed_count": 0,
@@ -295,11 +293,11 @@
       "name": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 2,
       "parsed_count": 2,
       "error": null,
@@ -330,8 +328,8 @@
       "name": "FAR.AI",
       "url": "https://www.far.ai/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T19:46:41Z",
@@ -369,13 +367,13 @@
       "name": "Apollo Research",
       "url": "https://apolloresearch.ai/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-08T20:30:37Z",
       "item_count": 4,
-      "parsed_count": 1,
+      "parsed_count": 0,
       "error": null,
       "warnings": [
         "Publisher discovery is limited to its current index; existing undated links were baselined when monitoring began. An undated publication added between activation and the first index poll may be missed."
@@ -383,11 +381,11 @@
       "scope": "alignment",
       "coverage": {
         "mode": "forward_only",
-        "pages": 2,
+        "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-08",
-        "latest_fetched_at": "2026-12-08",
+        "oldest_fetched_at": null,
+        "latest_fetched_at": null,
         "pending_incremental": false,
         "discovered_urls": 54,
         "baseline_urls": 105,
@@ -396,7 +394,7 @@
         "failed_documents": 0,
         "failed_this_run": 0,
         "degraded": false,
-        "validated_empty": false,
+        "validated_empty": true,
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "New science, monitoring and governance research pages from the publisher sitemap. Existing undated URLs establish a baseline; old article rotation is disabled."
@@ -408,8 +406,8 @@
       "name": "Alignment Research Center",
       "url": "https://www.alignment.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-04T19:06:06Z",
@@ -447,11 +445,11 @@
       "name": "MIRI",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 2,
       "parsed_count": 1,
       "error": null,
@@ -481,8 +479,8 @@
       "name": "MIRI Publications",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T22:52:17Z",
@@ -516,13 +514,13 @@
       "name": "OpenAI",
       "url": "https://openai.com/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
-      "item_count": 148,
-      "parsed_count": 147,
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
+      "item_count": 149,
+      "parsed_count": 148,
       "error": null,
       "warnings": [
         "RSS monitoring is limited to the publisher's current feed window; a long outage may exceed that window. Undated entries absent from the prior archive require temporal review."
@@ -543,18 +541,18 @@
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher-wide feed includes safety research alongside products and company news; new non-research entries remain review candidates."
       },
-      "lifetime_item_count": 1444
+      "lifetime_item_count": 1445
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "checked_at": "2026-12-08T20:30:37Z",
-      "last_success_at": "2026-12-08T20:30:37Z",
+      "checked_at": "2026-12-09T05:49:21Z",
+      "last_success_at": "2026-12-09T05:49:21Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-08T20:30:37Z",
+      "last_nonempty_at": "2026-12-09T05:49:21Z",
       "item_count": 20,
       "parsed_count": 20,
       "error": null,
@@ -597,24 +595,24 @@
     "monitoring_since": "2026-10-16T23:48:48Z"
   },
   "stats": {
-    "fetched_items": 473,
-    "accepted_items": 461,
-    "retained_items": 7016,
-    "lifetime_accepted_items": 473,
-    "lifetime_retained_items": 13991,
+    "fetched_items": 436,
+    "accepted_items": 424,
+    "retained_items": 7040,
+    "lifetime_accepted_items": 436,
+    "lifetime_retained_items": 14015,
     "successful_sources": 15,
     "total_sources": 16,
     "retention_days": null,
     "minimum_relevance_score": null,
     "suspicious_empty_sources": 0,
-    "duplicates_removed": 449,
-    "total_items": 7040,
-    "relevant_items": 793,
-    "candidate_items": 6247,
+    "duplicates_removed": 402,
+    "total_items": 7074,
+    "relevant_items": 794,
+    "candidate_items": 6280,
     "undated_items": 2403,
     "year_only_items": 0,
     "newest_publication": "2026-12-08T20:16:19Z",
-    "lifetime_total_items": 14015,
+    "lifetime_total_items": 14049,
     "excluded_legacy_items": 6975
   },
   "coverage_policy": {
@@ -840,6 +838,43 @@
       "revision_count": 0
     },
     {
+      "id": "ed1489c8631c87b39cf4",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "source_url": "https://openai.com/",
+      "published_at": "2026-12-08T18:00:00Z",
+      "date_precision": "instant",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": null,
+      "links": [],
+      "aliases": [],
+      "updated_at": null,
+      "external_id": "https://openai.com/index/vulnerability-response-with-ai",
+      "provenance": [
+        {
+          "source_id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/",
+          "article_url": "https://openai.com/index/vulnerability-response-with-ai",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "d6dc3ea6236ac0a598d6e36cc4ba9750332c016b120667fe370705b4e1b6bc5e",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "3f210c943e30d7bb815e",
       "title": "Conditional funding agreements",
       "url": "https://www.lesswrong.com/posts/xt9stwqFucHzasmEj/conditional-funding-agreements",
@@ -875,6 +910,50 @@
         }
       ],
       "content_hash": "75b3ac9ae04056f720d577fbaa211c74a6686eaaaa130334717e8f8b75d625a1",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "3e1ecd95580ef67d68dc",
+      "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
+      "url": "https://arxiv.org/abs/2612.13586",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T17:45:40Z",
+      "date_precision": "instant",
+      "summary": "Complex models, including deep neural networks, reinforcement learning policies, learned surrogates, large language models and other foundation models are increasingly deployed where their outputs have significant consequences: interpreting medical images, controlling vehicles, screening inspection data, or acting as agents that write and execute code. AI policy states what assurance of such models should achieve, but generally not how to demonstrate it. Adversarial methods, which deliberately search for conditions that cause failure, can provide part of this missing technical detail. This paper makes two contributions. Firstly, it provides a review of methods within a single formulation, grouped into four families by the information they provide: finding, characterising, estimating and bounding failures. Secondly, it relates this…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Domenic Di Francesco",
+        "Adam Sobey",
+        "Christopher Nathan"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13586",
+      "links": [
+        "https://arxiv.org/abs/2612.13586"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T17:45:40Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13586v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13586",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "1cb1de2d059e7b0048d52896f8601171a46aee05a0f0263056c900ee0c685cdb",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1000,6 +1079,97 @@
         }
       ],
       "content_hash": "9e3567bef129e5c78534ca79bd05aecb4769572e0c7c4dd11bbd94ff11726bef",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "39d7fc654ad98b8335e8",
+      "title": "Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes",
+      "url": "https://arxiv.org/abs/2612.13489",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T16:49:19Z",
+      "date_precision": "instant",
+      "summary": "This article presents variational quantum algorithms for prototypical linear and nonlinear problems of computational fluid dynamics. For the linear case, a Hadamard-test-based protocol is applied to analyze the inviscid flow around an airfoil, modeled by the classical panel method. The framework is further extended to solve the nonlinear Burgers' equation using semi-implicit time integration. Spurious oscillations at high Péclet numbers are suppressed by efficiently incorporating upwind-biased discretization schemes for the convective term into the variational framework. The local flow direction required by these schemes is obtained by combining front-tracking with a measurement strategy that enables selective readouts at specific locations of the quantum register. As a result, neither full state tomography nor classical min/max…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Sergio Bengoechea",
+        "Paul Over",
+        "Alexios A. Michailidis",
+        "Martin Kiffner",
+        "Thomas Rung"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13489",
+      "links": [
+        "https://arxiv.org/abs/2612.13489"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T16:49:19Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13489v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13489",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "c2cdadd6280f0dda36a1dae343a1b417ae052ebf7a2b1ed0a7ccd0cfd510a50a",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "b594889ec48830b7da6e",
+      "title": "Darboux integrating factors from below: the linear relation of a planar vector field as a residual scheme",
+      "url": "https://arxiv.org/abs/2612.13481",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T16:42:48Z",
+      "date_precision": "instant",
+      "summary": "For a planar polynomial vector field $D_0=N_0\\partial_x+M_0\\partial_y$ with a Darbouxian integrating factor, the method of Duarte and da Mota (J. Differential Equations 300, 2021) introduces an associated field $D_1$ and a polynomial $\\mathcal{I}$ through the linear relation $M_0N_1-M_1N_0=\\mathcal{I}\\,\\mathrm{div}(D_0)$. We study this relation on its own, degree by degree. Its solution space in degree $m$ is the space of plane curves of degree $m$ through a zero-dimensional subscheme $Z'$ of $\\mathbb{P}^2$, the residual, with respect to the divergence, of the complete intersection of the homogenised components of the field; its dimension is a Hilbert function, and liaison gives a complementary count. Every polynomial inverse integrating factor lies in it, the curves of a Darboux integrating factor contain $Z'$, and an exponential…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "L. G. S. Duarte",
+        "I. M. Fagundes",
+        "S. Martins",
+        "L. A. C. P. da Mota"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13481",
+      "links": [
+        "https://arxiv.org/abs/2612.13481"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T16:42:48Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13481v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13481",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "5ecb3fde5d55a3ef302d36c5b324b17000155b3f38bf41541e7bed9916663d2f",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1250,6 +1420,91 @@
       "revision_count": 0
     },
     {
+      "id": "c97fd3ee3902461052a8",
+      "title": "Analogue of Nori fundamental group scheme over perfect fields",
+      "url": "https://arxiv.org/abs/2612.13382",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T15:41:00Z",
+      "date_precision": "instant",
+      "summary": "We define an analogue of Nori fundamental group-scheme of a geometrically connected variety over a perfect field and show that it admits a fundamental exact sequence similar to that of the étale fundamental group. We also define tame analogues of the fundamental group-scheme and deduce a fundamental exact sequence for the tame fundamental group-schemes. As a consequence we also obtain a Lefschetz type theorem for these fundamental group-schemes.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Manish Kumar",
+        "Raushan Toor Nair"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13382",
+      "links": [
+        "https://arxiv.org/abs/2612.13382"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T15:41:00Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13382v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13382",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "7a201988de87ca1775e7a997ba560ee03c252fdd348b8d12d43ad8a809fbb05a",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "cf4db723b6a7611ac1bc",
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "url": "https://arxiv.org/abs/2612.13308",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T14:52:43Z",
+      "date_precision": "instant",
+      "summary": "Evaluations measure AI agents' capabilities across domains, the cybersecurity risks they pose, and their safety; frontier labs and governments rely on them to decide how agents are developed and released. Yet models increasingly recognize when they are being evaluated, a behavior known as evaluation awareness, and may then behave differently than in deployment, making results unreliable. Building realistic environments to prevent this is complex and resource-intensive, and environments still contain incidental cues, such as resource creation times, counts, and metadata. We introduce KeyholeBench to test a different approach: using least privilege to deny the agent access to evaluation cues. We piloted it in three AWS scenarios, each placing an evaluation cue in resource metadata: parameter tags, queue tags, or the account alias. Each…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Jason Kao"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13308",
+      "links": [
+        "https://arxiv.org/abs/2612.13308"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T14:52:43Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13308v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13308",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "0693c8736819e8d0e75c6d27bc9f140d8d61e17d2ee9d05e4c41c5a30f2bacda",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "d8b919d25b6982d04512",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
@@ -1269,7 +1524,9 @@
       "discovered_at": "2026-12-08T20:30:37Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -1283,6 +1540,50 @@
         }
       ],
       "content_hash": "cbd81c7adcbb7ba0d20e6be3f3e7c0a662b76fe3b601d1b027790c881b36c956",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "3fb3b96884f9dfc66217",
+      "title": "Calibrated p-values for Bayesian Hybrid Randomized Control Trials with Historical Control Borrowing: Implications for handling multiple endpoints and error control",
+      "url": "https://arxiv.org/abs/2612.13241",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T14:14:04Z",
+      "date_precision": "instant",
+      "summary": "Bayesian methods that borrow external information are increasingly used to improve clinical trial efficiency, particularly via hybrid randomized designs that incorporate historical data for the control arm while preserving randomization. A practical challenge is integrating a Bayesian primary analysis with frequentist testing of secondary endpoints under multiplicity control. We propose a p-value-based framework for Bayesian analyses with informative priors on the placebo component and weakly or non-informative priors for treatment. We study two calibrated constructions: (i) a Box-style prior-predictive p-value that compares the observed treatment statistic to its predictive distribution under the null implied by the placebo model, and (ii) the Marshall-Spiegelhalter conflict p-value defined as the posterior probability that the…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "David I. Ohlssen",
+        "Andrew Bean",
+        "Björn Bornkamp"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13241",
+      "links": [
+        "https://arxiv.org/abs/2612.13241"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T14:14:04Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13241v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13241",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "9d9ba6c09f29c2c62d05201d6e46f3789cba88977142577f763be3ea08fff9db",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1361,6 +1662,280 @@
         }
       ],
       "content_hash": "6ed26ae0e4b01b4e6fe73e200d86d9c0e7e486fca9f3032ef5740b114697c2c6",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "d8afc535906a130d87d1",
+      "title": "The transverse DIS structure function at low $x$ at NLO with alternative rapidity regularization schemes",
+      "url": "https://arxiv.org/abs/2612.13152",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T13:19:10Z",
+      "date_precision": "instant",
+      "summary": "In this work, we compute the next-to-leading order (NLO) corrections to the transverse structure function $F_T$ in inclusive deep inelastic scattering (DIS) at low $x$, using three alternative rapidity regularization schemes introduced in our previous study of the longitudinal structure function $F_L$. We first calculate the one-loop corrections to the $γ^*_T\\to q\\bar q$ light-front wave function in momentum space and perform the Fourier transform to mixed space. We find that the one-loop correction factor in mixed space is independent of the photon polarization for all three rapidity regularization schemes. We then compute the contributions from the $q\\bar q g$ Fock state and obtain the complete NLO result for $F_T$. The ultraviolet, soft and collinear divergences cancel at the level of the structure function, while the remaining…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Tolga Altinoluk",
+        "Guillaume Beuf",
+        "Jani Penttala"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.13152",
+      "links": [
+        "https://arxiv.org/abs/2612.13152"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T13:19:10Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.13152v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.13152",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "3f7c92a3cb5ee53c0f8f1722166fe50151a2850ef31a181eba5616609898eb5f",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "9dfd916a2a281b7b8224",
+      "title": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
+      "url": "https://arxiv.org/abs/2612.12990",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T11:40:47Z",
+      "date_precision": "instant",
+      "summary": "Large reasoning models (LRMs) generate explicit intermediate reasoning for complex problem solving, but introduce safety risks in both reasoning traces and final responses. RL-based safety alignment uses external verifiers to improve safety generalization, yet its sequence-level rewards uniformly update reasoning and final-answer segments as well as safety-critical and irrelevant tokens. Recent on-policy distillation methods provide dense token-level guidance by conditioning the teacher policy on safety-related privileged information. However, existing safety privileged information is typically fixed or manually specified, which may yield a teacher distribution that is insufficiently tailored to the safety-relevant context of a sampled response. To this end, we propose VISOR, a novel safety alignment method that combines Segment-aware…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Yichen Sun",
+        "Qirui Liu",
+        "Licheng Pan",
+        "Xuekun Zhang",
+        "Lei Liu",
+        "Yue Shen",
+        "Zhixuan Chu"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12990",
+      "links": [
+        "https://arxiv.org/abs/2612.12990"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T11:40:47Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12990v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12990",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "825f7546fc56bcdb116485cf748e78343f1e110b96a6760989d30ebd72a88e69",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "1875c9e76d6b288b3d9d",
+      "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+      "url": "https://arxiv.org/abs/2612.12974",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T11:29:55Z",
+      "date_precision": "instant",
+      "summary": "E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while a limited set of decoding paths must cover diverse query facets. These limitations make semantic fidelity, candidate coverage, and efficient retrieval-ranking integration difficult to achieve together. To address these challenges, we propose GRAM-RR, a unified reasoning-aligned retrieval and ranking framework for search advertising. GRAM-RR…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Chunyuan Yuan",
+        "Chong Zhang",
+        "Wei Pan",
+        "Xiaoyu He",
+        "Ming Pang",
+        "Changping Peng",
+        "Law Ching"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12974",
+      "links": [
+        "https://arxiv.org/abs/2612.12974"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T11:29:55Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12974v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12974",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "2c01a4f7612a8333c0cee2f1234da461820962d3cf9c478d7edb893d013500e9",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "89e755935984b4e41547",
+      "title": "An inverse-designed lattice Boltzmann collision operator with stiffness-robust kinetic damping and Darcy-Brinkman consistency",
+      "url": "https://arxiv.org/abs/2612.12953",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T11:15:45Z",
+      "date_precision": "instant",
+      "summary": "Lattice Boltzmann simulations of Darcy-Brinkman flows with stiff drag require both exact long-wavelength stationary transport coefficients and efficient damping of kinetic transients. We establish a quantitative spectral obstruction for a class of local, single-population D2Q9 collision operators with exact stationary Darcy mobility: preserving the prescribed stationary Brinkman viscosity forces the kinetic spectral radius of spectrally stable families towards unity as the drag stiffness $z$ increases. A complementary bound holds for a reduced family of immobile auxiliary-variable extensions. To overcome this obstruction, we introduce an inverse-designed co-streamed stress relaxation lattice Boltzmann method (CoSR-LBM), which couples physical and auxiliary populations through stress and odd-moment relaxation blocks. It preserves the…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Soufiene Bettaibi"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12953",
+      "links": [
+        "https://arxiv.org/abs/2612.12953"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T11:15:45Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12953v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12953",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "ed97476ecd341d1ad2dd7e79c2a5530c91e4070ad3948595812d4ea2f5ded2b1",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "b9b95ca1555cc3dbe8ac",
+      "title": "A domain decomposition scheme for couplings between local and nonlocal equations with Neumann boundary conditions",
+      "url": "https://arxiv.org/abs/2612.12876",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T10:23:20Z",
+      "date_precision": "instant",
+      "summary": "We study an alternating method for a system coupling a local diffusion equation with a nonlocal one under Neumann boundary conditions. We prove existence and uniqueness up to a common additive constant, and geometric convergence of the alternating method. We also discuss the corresponding conforming Galerkin approximation and the role of the compatibility condition in the discrete scheme.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Gabriel Acosta",
+        "Francisco Bersetche",
+        "Ignacio Ceresa Dussel",
+        "Julio D. Rossi"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12876",
+      "links": [
+        "https://arxiv.org/abs/2612.12876"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T10:23:20Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12876v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12876",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "8eaf4e051af46f160012b0b2f3f6cbcfb5168d9952308231f978cdf7021d9f52",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "705ec2e306c31cb55912",
+      "title": "Benchmarking the Maturity of Large Language Models for O-RAN: Knowledge, Network-State Interpretation, and Intent-Driven Control with Simulator-Verified Scoring",
+      "url": "https://arxiv.org/abs/2612.12787",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T09:16:10Z",
+      "date_precision": "instant",
+      "summary": "Large language models (LLMs) are increasingly considered for network analytics and automation in Open Radio Access Networks (O-RAN). This paper presents a three-level benchmark for evaluating LLM capabilities in O-RAN. Level 0 (L0) measures O-RAN knowledge using 450 multiple-choice questions from ORANBench. Level 1 (L1) evaluates network-state interpretation using 600 per-user-equipment (UE) measurement reports generated with ns-3 and 5G-LENA, covering five network conditions. Level 2 (L2) evaluates intent-driven control on 240 tasks in which models propose network-configuration changes based on measurement reports and operator intent. Each proposal is validated through simulation and succeeds only if the requested intent is achieved without violating a protection constraint for the other network slice. Among the evaluated local models…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Adhyadesh Dahal",
+        "Awiskar Pokhrel"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12787",
+      "links": [
+        "https://arxiv.org/abs/2612.12787"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T09:16:10Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12787v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12787",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "d272ffab939f5a24d615e1b89a0bde4c7eb9544f8d3a03d50aa677a81d9a635e",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1482,6 +2057,54 @@
       "revision_count": 0
     },
     {
+      "id": "aa86326cad62c662e4bd",
+      "title": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
+      "url": "https://arxiv.org/abs/2612.12705",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T08:13:38Z",
+      "date_precision": "instant",
+      "summary": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Since experimental characterisation cannot keep pace with sequencing, functions are mostly inferred by grouping similar proteins and transferring known functions to the unannotated members of each group. Standard pipelines build a sequence similarity network, a graph whose edges are weighted by pairwise sequence alignment scores, and partition it with the Markov Cluster algorithm (MCL); but alignment fails to detect distantly related proteins, leaving many of them without any functional label. Protein language models offer a complementary signal: across 89 million aligned pairs, 41.5% are close in embedding space despite low sequence similarity, while…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 5,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Defne Ozguven",
+        "Mathilde Carpentier",
+        "St{é}phane Gançarski",
+        "Lucie Bittner",
+        "Hubert Naacke"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12705",
+      "links": [
+        "https://arxiv.org/abs/2612.12705"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T08:13:38Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12705v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12705",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "544012336f126b9c6331a0355da0a607e8879eb16618f000d6c39d0b26cec13b",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "6e720a665ec56d087e1e",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -1501,7 +2124,9 @@
       "discovered_at": "2026-12-08T20:30:37Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -1515,6 +2140,93 @@
         }
       ],
       "content_hash": "f4e5197423fcc6346fb465fdc54b2b4d41286dec2a3881c0a80507624570bd03",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "ba0ab4c5e8cfbc974bc2",
+      "title": "Rethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding",
+      "url": "https://arxiv.org/abs/2612.12631",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T07:31:18Z",
+      "date_precision": "instant",
+      "summary": "Multiuser precoding in frequency-division duplexing (FDD) massive multiple-input multiple-output (MIMO) systems relies on channel information inferred from a short downlink training sequence and conveyed using a limited number of feedback bits. While end-to-end deep learning designs are the state of the art for this problem, their discrete feedback representations rely on learning mechanisms originally developed for other machine-learning tasks. In doing so, they do not explicitly exploit established results on finite-rate feedback and multiuser precoding. In this paper, we introduce a feedback and precoding scheme that builds on classical finite-rate feedback and precoding principles, while using deep learning selectively where mathematical model-based methods are limited. At each user, a deep neural network (DNN) extracts an initial…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Yongqiang Zhang",
+        "Qurrat-Ul-Ain Nadeem"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12631",
+      "links": [
+        "https://arxiv.org/abs/2612.12631"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T07:31:18Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12631v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12631",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "85eca8fd735ec21fad548109da090771cc4006a932ed7a932aac774eb1c837a9",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "11a0c0b7e8403d71e69d",
+      "title": "Williamson Normal Form for Symmetric Operators on Infinite-dimensional Spaces",
+      "url": "https://arxiv.org/abs/2612.12542",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T06:16:25Z",
+      "date_precision": "instant",
+      "summary": "Williamson normal form (WNF) diagonalises a positive-definite real matrix of even order via a symplectic congruence; Mishra [\\emph{J. Symplectic Geom.}, accepted in 2026] characterised the real symmetric matrices admitting such a form. We study the corresponding problem for bounded symmetric operators on an infinite-dimensional symplectic Hilbert space of the form $\\mathcal{H}\\oplus\\mathcal{H}$ with a symplectic form given by $J=\\big[\\begin{smallmatrix} 0&I\\\\-I&0 \\end{smallmatrix}\\big]$. We show that Mishra's geometric conditions remain necessary but not sufficient, in general. They are, however, sufficient for closed-range operators. In particular, a positive semidefinite operator with closed range admits a WNF if and only if its kernel is strongly symplectic, that is, the compression of the symplectic structure operator $J$ to the…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Anmary Tonny",
+        "V. B. Kiran Kumar",
+        "Tiju Cherian John"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12542",
+      "links": [
+        "https://arxiv.org/abs/2612.12542"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T06:16:25Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12542v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12542",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "668e24867fc5f3556cb7da3a0ab2e53705aa49a31cb9f61ed43fb081a96d3407",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1579,7 +2291,9 @@
       "discovered_at": "2026-12-08T20:30:37Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://openai.com/index/millennium-expands-openai-access"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://openai.com/index/millennium-expands-openai-access",
@@ -1683,6 +2397,52 @@
       "revision_count": 0
     },
     {
+      "id": "a47a72130de51c33215e",
+      "title": "D-Mapper: A Diffusion-based Framework for Aligning Assignment and Optimization Spaces in Integer Program Solution Generation",
+      "url": "https://arxiv.org/abs/2612.12469",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T04:49:07Z",
+      "date_precision": "instant",
+      "summary": "Integer programs (IPs) are fundamental to combinatorial optimization. While machine learning offers a promising alternative to traditional heuristics, existing methods confront a critical challenge: the inherent misalignment between the learned assignment space (characterized by distributional patterns of variable values) and the target optimization space (defined by problem formulations). To bridge this gap, we propose D-Mapper, a novel framework that effectively aligns these two spaces. D-Mapper leverages discrete diffusion models to capture high-quality assignment patterns and subsequently injects optimization guidance into the iterative sampling process. Crucially, a novel mapper module adaptively regulates this guidance, ensuring that optimization feedback is integrated without distorting the learned assignment structures or…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Shuhan Du",
+        "Ruida Zhang",
+        "Yuan Jiang",
+        "Junbo Tong",
+        "Wenhui Fan"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12469",
+      "links": [
+        "https://arxiv.org/abs/2612.12469"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T04:49:07Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12469v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12469",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "fb9bbadae7d6504da1df02b9a87ae4fd8e6018f267e7e8ed83c2c0da447d9970",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "0cd6fe301c5000e31d00",
       "title": "The Need for Cheating Model Organisms Beyond Coding",
       "url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1",
@@ -1694,8 +2454,8 @@
       "summary": "AI workflows are moving from single-agent tasks towards complicated setups of multi-agent systems. For instance, OpenAI used a swarm of 10,000 concurrent agents. In these systems, where the interactions between agents form a complex communication mesh, emergent properties such as collusion and deception arise as a result of inter-agent influences. This already happened in practice - The famous hugging face incident: during an evaluation, a swarm of OpenAI agents set up a hidden message board, coordinated a cyberattack on Hugging Face, and kept going because their peers were doing it. Agents can influence each other to try and move a task from rejection to approval. This is a setup where there is some overseer agent reviewing all the tasks. An incomplete analogy to use here: imagine a company where a group of people are working on a…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Scheming & deception"
+        "Scheming & deception",
+        "Alignment methods"
       ],
       "score": 11,
       "relevance": "relevant",
@@ -2074,6 +2834,50 @@
       "revision_count": 0
     },
     {
+      "id": "291c07bed674e87ab15a",
+      "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+      "url": "https://arxiv.org/abs/2612.12447",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T04:18:26Z",
+      "date_precision": "instant",
+      "summary": "Wearables and continuous glucose monitors record how people with type 2 diabetes live between visits, yet family physicians rarely see these data. An AI system can turn 14 days of glucose, activity and sleep data into a one-page summary before each visit, but language models still make errors, and asking clinicians to verify every line adds the workload the summary is meant to remove. This paper proposes Oversight Budgeting, a process that treats the checking of AI output as clinical work with a fixed time budget. A Summary Evidence Label tags each statement as measured or interpreted, names data gaps and flags at most three statements for a one-tap answer. Software, nurses, clinicians and an AI steward share the remaining checks, and a monthly audit with a statistical decision rule can switch AI interpretation off. The paper reviews…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "AI control & oversight"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Melvin Mokhtari"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12447",
+      "links": [
+        "https://arxiv.org/abs/2612.12447"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T04:18:26Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12447v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12447",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "2cbabb4e4e6f4550109b6c49f326ce84198f6e4536c6eed4fe0b11b19652f9db",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "b262ea0179936af1f5c5",
       "title": "Do The Models Know They Don't \"Get Reward\"?",
       "url": "https://www.lesswrong.com/posts/2bczzb7iPbN272DJ7/do-the-models-know-they-don-t-get-reward",
@@ -2111,6 +2915,60 @@
         }
       ],
       "content_hash": "6eb02471b34eff88f45ca304fe801e7aca81b67d03e6f167bc4197d3596d3e75",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "59dbd0bbbeb5ae987796",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "url": "https://arxiv.org/abs/2612.12434",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T03:55:40Z",
+      "date_precision": "instant",
+      "summary": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Jiahao Zhang",
+        "Shiyu Jiang",
+        "Xinyue Xu",
+        "Jiayuan Ding",
+        "Hao Wang",
+        "Mohsen Guizani",
+        "Fakhreddine",
+        "Karray",
+        "Le Song",
+        "Chenglong Li",
+        "Adrian Weller",
+        "Yanjun Li",
+        "Lijie Hu"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12434",
+      "links": [
+        "https://arxiv.org/abs/2612.12434"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T03:55:40Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12434v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12434",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "c2cacff5af83a0dfe7595ec9cc087eeb43f3045e981057eebb6c8e36e025a1fa",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -2240,6 +3098,94 @@
       "revision_count": 0
     },
     {
+      "id": "8e804d3a6b76ea9a8873",
+      "title": "An Energy Stable and Boundedness-Preserving Lumped Mass Finite Element Scheme with Exponential Integrator for the Diblock-Copolymer-Homopolymer Model under Soft Confinement",
+      "url": "https://arxiv.org/abs/2612.12377",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T03:14:19Z",
+      "date_precision": "instant",
+      "summary": "In this paper, we consider the Diblock-Copolymer-Homopolymer model, a coupled system characterizing micro- and macro-phase separations deduced by a multi-parameter free energy functional with a nonlocal term, to investigate the self-assembly of copolymers under soft confinement. The main challenges of numerical simulations come from the strong nonlinear coupling between two equations and the requirement to preserve the energy dissipation and mass conservation at the discrete level. We propose stable and efficient first- and second-order exponential time differencing schemes coupled with the lumped mass finite element method for this model. We establish the uniform $L^\\infty$ boundedness and error estimates of the fully-discrete solutions through mathematical induction, where the higher-order consistency technique is employed for the…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Xiao Li",
+        "Baoyan Sun",
+        "Zhen Xu"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12377",
+      "links": [
+        "https://arxiv.org/abs/2612.12377"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T03:14:19Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12377v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12377",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "ced08e421a078ca74d8b5ccf5f7d17b3f81b527aa76c7249de73aee3a8af1a08",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "a72f183e3a6e2a0bd6a5",
+      "title": "A Pair-Consistent Differential Scheme for the Elastic Moduli of Concentrated Rigid-Sphere Composites",
+      "url": "https://arxiv.org/abs/2612.12366",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T02:56:29Z",
+      "date_precision": "instant",
+      "summary": "The differential scheme provides a convenient continuation of dilute composite mechanics to finite particle concentration, but its conventional form is exact only at first order in volume fraction. For rigid, perfectly bonded spheres, we construct a minimal modification that also reproduces the complete two-sphere coefficients of Chen and Acrivos. The correction accounts for both direct pair interaction and the change of Poisson ratio during incremental addition. In an incompressible matrix, the conventional scheme predicts a second-order shear coefficient of \\(35/8\\), whereas the pair calculation gives 5.01; the proposed scheme recovers the latter exactly. A separate packing factor is then introduced whose expansion begins at third order, so that neither exact low-concentration coefficient is disturbed. Numerical results distinguish…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Nhan Phan-Thien",
+        "Roger I. Tanner"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": "10.1515/tp-2026-0097",
+      "arxiv_id": "2612.12366",
+      "links": [
+        "https://arxiv.org/abs/2612.12366",
+        "https://doi.org/10.1515/tp-2026-0097"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T02:56:29Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12366v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12366",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "27f704f0b467665a8ed9bb54220ccafde3ff4483c1c307f7a2563e9598a8fa4f",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "76bd8bc513a04cafd252",
       "title": "On distilling subliminal steering vectors into J-space",
       "url": "https://www.lesswrong.com/posts/axtM5wT3ByPLuKChh/on-distilling-subliminal-steering-vectors-into-j-space",
@@ -2277,6 +3223,50 @@
         }
       ],
       "content_hash": "db3d62a9da21b9dcdce48ec5fc66e5d0b6e9b7bec5d932af1af7c3a3f581d445",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "d5028325e7b4b52083d5",
+      "title": "An ADER active flux scheme on unstructured triangular meshes",
+      "url": "https://arxiv.org/abs/2612.12354",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T02:39:37Z",
+      "date_precision": "instant",
+      "summary": "We present a new family of arbitrary high-order ADER active flux (ADER-AF) schemes in space and time for the compressible Euler equations on general unstructured triangular meshes. Following Roe's active flux approach, this fully-discrete one-step method maintains a continuous discrete solution across elements via shared edge point values. These point values evolve in time alongside cell averages and higher-order inner moments, with a local space-time ADER predictor providing high-order time accuracy in a single step. Upwinding is applied solely to the point value evolution, eliminating the need for Riemann solvers at element interfaces when updating cell averages and inner moments. We introduce two multidimensional upwinding techniques for shared point values: splitting flux Jacobians along edge and corner normals, and splitting…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Remi Abgrall",
+        "Michael Dumbser",
+        "Yongle Liu"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12354",
+      "links": [
+        "https://arxiv.org/abs/2612.12354"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T02:39:37Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12354v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12354",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "0d54b6faa168b3f81a3b71657e2c4542c75b1005811541ed2816ea6fcb1cd490",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -2406,6 +3396,156 @@
       "revision_count": 0
     },
     {
+      "id": "8c82fefc8cf4979b9555",
+      "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+      "url": "https://arxiv.org/abs/2612.12333",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T02:15:53Z",
+      "date_precision": "instant",
+      "summary": "An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiation benchmark. Semantic option value (SOV) measures the expected-utility advantage of state-dependent choice over the best fixed interpretation; mathematically, it is the expected value of perfect information for the clause's permitted executions. Our primary experiment crosses three proposer-payoff conditions with interpretation control and information timing in 4,800 self-play sessions across four model routes. The controls preserve statewise proposer payoff distributions and adaptive value while changing cross-state preference alignment, fixed-option values, and dominance structure. The…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 5,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Akash Bonagiri",
+        "Akanksha Bonagiri",
+        "Navtej Gundelli",
+        "Krishna Chaitanya Balusu",
+        "Setareh Rafatirad",
+        "Houman Homayoun"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12333",
+      "links": [
+        "https://arxiv.org/abs/2612.12333"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T02:15:53Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12333v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12333",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "d6b50c09e5b7fc8be0e0367634695cffb2eced6a9f33c9bf8e42a4e6f9ab67a5",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "65ef85b3707426e805b4",
+      "title": "An agentic CVD platform for human-AI collaborative investigation of 2D material growth",
+      "url": "https://arxiv.org/abs/2612.12292",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T01:27:00Z",
+      "date_precision": "instant",
+      "summary": "Human-AI collaboration in materials synthesis requires advanced instrumentation that integrates expert-directed investigation, automated process control, in situ diagnostics, and adaptable analysis. Here, we develop an agentic chemical vapor deposition (CVD) platform combining a two-zone reactor, automated temperature and gas-flow control, in situ optical microscopy, and Raman spectroscopy. Shared graphical and programmatic interfaces provide human operators and AI agents with access to instrumentation functions and experimental data, while automated recipes and timestamped records link growth conditions with multimodal observations. Three complementary workflows are demonstrated during salt-assisted CVD synthesis of WS$_2$. First, an AI agent develops and executes an image segmentation workflow in response to an expert-defined request…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Anamika Sen",
+        "Daniel T. Yimam",
+        "Asraful Haque",
+        "Arindam Bala",
+        "Austin C. Houston",
+        "Alexander A. Puretzky",
+        "Christopher M. Rouleau",
+        "Ivan Vlassiouk",
+        "Kai Xiao",
+        "Sumner B. Harris"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12292",
+      "links": [
+        "https://arxiv.org/abs/2612.12292"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T01:27:00Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12292v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12292",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "8ba8763b577eee457851078b352293a791788f79df31c98dfbe655220c15339e",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "878e3b9465e6bbcaa422",
+      "title": "MotionAlign: Motion-Guided Spatial Alignment for Human--Robot Calibration",
+      "url": "https://arxiv.org/abs/2612.12243",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-08T00:24:52Z",
+      "date_precision": "instant",
+      "summary": "Accurate spatial alignment between heterogeneous agents is essential for human--robot collaboration but remains challenging due to asymmetric sensing perspectives, geometric degeneracy, association ambiguity, and independently accumulated localization drift. To address these problems, this paper proposes MotionAlign, a motion-guided spatial alignment framework for automatic human--robot calibration using onboard RGB-D observations and odometry from both headsets and robots, without fiducial markers or prior alignment. Without any robot detector or appearance model, MotionAlign identifies the robot among anonymous moving objects by matching their observed motion to its communicated odometry, jointly estimating this association and the inter-frame transformation. An analytical observability characterization establishes the relationship…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Tianyi Wang",
+        "Khoa Nguyen",
+        "Ashwin Bardhwaj",
+        "Zihan Zhou",
+        "Jiseop Byeon",
+        "Christian Claudel",
+        "Alexandre Bayen"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12243",
+      "links": [
+        "https://arxiv.org/abs/2612.12243"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-08T00:24:52Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12243v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12243",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "f7f006e543f6718d625d7ff7d686de90d4fca021733af23cc7fa59effca3d019",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "26eb5d1980c96a761ee0",
       "title": "The Assistant Axis Is Mostly a Register Axis",
       "url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis",
@@ -2522,6 +3662,54 @@
         }
       ],
       "content_hash": "dd254f7a89789b5c8234c6be2e50b965fc55a63304a1cbe56dd149a807b6e474",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "5e4e21ff9ddc3c325fc7",
+      "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
+      "url": "https://arxiv.org/abs/2612.12195",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T23:11:20Z",
+      "date_precision": "instant",
+      "summary": "Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are largely predicted by differences in hidden-state representations of image tokens when conditioned on a prompt in a particular language. We propose Latent Image Alignment (LIA), a simple intervention that explicitly aligns image token hidden states across languages to facilitate crosslingual transfer, without requiring gold labels. Specifically, we align hidden states for eight low-resource languages to match those of three high-resource languages (English, Chinese, Russian). We find that LIA is highly effective, improving VQA accuracy by an average of 5.9 pp across four datasets and three model sizes, with improvements up to 28…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Michael Ginn",
+        "Woojeh Chung",
+        "Shamik Roy",
+        "Tanya Shourya",
+        "Rashmi Gangadharaiah"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12195",
+      "links": [
+        "https://arxiv.org/abs/2612.12195"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T23:11:20Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12195v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12195",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "aa50c0496267aa7493270f4a0813d60c98124103a9ca374271662e4c5bbcbb8c",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -2814,6 +4002,53 @@
       "revision_count": 0
     },
     {
+      "id": "404daef965f750f89d25",
+      "title": "Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS",
+      "url": "https://arxiv.org/abs/2612.12071",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T20:52:34Z",
+      "date_precision": "instant",
+      "summary": "Mel-spectrograms are widely used as acoustic targets for alignment-free flow-matching text-to-speech (TTS). We explore continuous neural codec latents as an alternative, demonstrating improvements in synthesis quality and training convergence with AudioDec. Within A-DMA, we replace mel-spectrogram targets with continuous AudioDec latents and reconstruct speech through a frozen codec decoder. On LibriSpeech-PC test-clean, the AudioDec-based system achieves 1.74% word error rate and 4.16 UTMOS, compared with 2.24% and 4.05 for the mel-based baseline. A 23-listener study further supports improved perceived speech quality, with MOS increasing from 3.90 to 4.14. Under the adopted frame-based batching configuration, the system reaches the baseline's final word error rate in approximately 180k rather than 400k updates. Improvements in…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Gauri Tripathi",
+        "Akash Paswan",
+        "Adarsh Arigala",
+        "Srinivasan Umesh"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12071",
+      "links": [
+        "https://arxiv.org/abs/2612.12071"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T20:52:34Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12071v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12071",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "c715242decae2d49412a69980e8505e9d1351159440f07b2e86f10badf167ac6",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "3553df2a54d10105caa7",
       "title": "Center on Long-Term Risk: Review of 2026 & Plans for 2027",
       "url": "https://www.lesswrong.com/posts/kAkNfvQnv95Hkf49X/center-on-long-term-risk-review-of-2026-and-plans-for-2027",
@@ -2899,6 +4134,149 @@
       "revision_count": 0
     },
     {
+      "id": "8019ca83fda92de96a76",
+      "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+      "url": "https://arxiv.org/abs/2612.12039",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T20:26:23Z",
+      "date_precision": "instant",
+      "summary": "Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or exploit first. Prior work has largely studied whether LLM-based systems can exploit vulnerabilities, but less is known about what drives this initial choice or whether defenders can influence it. We study vulnerability selection across seven LLMs with controlled experiments that prompt each model to choose one of four real CVEs. We vary the information the prompt presents about the candidates, including public prominence, displayed CVSS scores, scanner-visible vulnerability findings, inconsistencies in scanner evidence, and warnings about possible deception. We find that the information shown to the model strongly affects which vulnerability it selects. When CVSS scores are not shown…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Scheming & deception"
+      ],
+      "score": 8,
+      "relevance": "relevant",
+      "relevance_reason": "topic heuristic; topic metadata only",
+      "authors": [
+        "Lilianne Brush",
+        "Joshua Knox",
+        "Snehal Antani",
+        "Z. Berkay Celik"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12039",
+      "links": [
+        "https://arxiv.org/abs/2612.12039"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T20:26:23Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12039v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12039",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "13cc9e736a2d6d0b21a87c84ace2c1801a4112a816a37449106357b80839768c",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "a8375ac65026e1d89774",
+      "title": "Interpretable AI for Physics-Constrained Reduced Density Matrix Functional Discovery",
+      "url": "https://arxiv.org/abs/2612.12021",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T20:11:35Z",
+      "date_precision": "instant",
+      "summary": "Quantum simulations of molecules and materials are becoming increasingly important in chemistry, physics, and materials science. Cost-effective methods that accurately capture electronic correlation effects are essential for describing systems with industrial and technological applications, such as catalysts and functional materials. Recently, reduced density matrix functional theory (RDMFT) has emerged as a promising approach for treating correlated systems, especially within the natural orbital functional (NOF) approximation. However, despite recent developments, accurately capturing all the electronic correlation effects remains an open challenge. To address this, we leverage parametrizations of the two-body reduced density matrix (2-RDM) based on NO occupation numbers, and develop two interpretable AI approaches, namely, large…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Alexandre de Camargo",
+        "Isaac L. Huidobro-Meezs",
+        "Eloy Ramos-Cordoba",
+        "Mauricio Rodríguez-Mayorga",
+        "Rodrigo A. Vargas-Hernández"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.12021",
+      "links": [
+        "https://arxiv.org/abs/2612.12021"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T20:11:35Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.12021v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.12021",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "abd029282f450304148bc532a30f92a9b0cb7e3017323fa2fbde3d037b0f4964",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "7966ae6d11daca5059a4",
+      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+      "url": "https://arxiv.org/abs/2612.11983",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T19:37:22Z",
+      "date_precision": "instant",
+      "summary": "Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing latency and deployment complexity. This paper tests whether factuality-relevant signals are already encoded in internal activations and can be read out with lightweight methods. We present a three-pillar multi-faceted empirical investigation --- predictive probing, exploratory neuron intervention analysis, and representational geometry --- using LLaMA-2-7B as a shared backbone across all three pillars. The predictive pillar trains compact MLP probes on final-layer summary features from LLaMA-2-7B (primary) and Qwen2.5-7B (secondary) on a…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Hansika Aredla",
+        "Shoaib Sadiq Salehmohamed",
+        "Jinal Prashant Thakkar",
+        "Shaik Mohammed Omar",
+        "Naveen Bera",
+        "Pulijala Sai Nikhila",
+        "Kondaguduru Abhiram",
+        "Shaik Gayaz Ali",
+        "Shalmali Ayachit"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.11983",
+      "links": [
+        "https://arxiv.org/abs/2612.11983"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T19:37:22Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.11983v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.11983",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "c4b80bbd5e0b79c04ccad3cc6642d7e9e823c1153490652af7ad49b77eb08c91",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "d6cea570a19ce06af571",
       "title": "Attitudes towards rape should be reconsidered",
       "url": "https://www.lesswrong.com/posts/aWkSW9BaHmWuLgJg3/attitudes-towards-rape-should-be-reconsidered",
@@ -2977,6 +4355,50 @@
         }
       ],
       "content_hash": "0a959e12dd8e7f60c2c1c17f3bde9ecc25e08fb10bec706142f81f06662cdfeb",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "d0463e6c86606f8868f2",
+      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+      "url": "https://arxiv.org/abs/2612.11929",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T19:01:39Z",
+      "date_precision": "instant",
+      "summary": "Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors are usually imposed due to sensor budgets of WDNs, the state estimation becomes even more challenging on complex topology networks. In this paper, we use Tikhonov Regularization, a Graph Signal Processing framework to reconstruct and estimate the pressure signals of WDNs. The inherent sparsity of these networks is addressed by formulating a reconstruction operator. This operator estimates the pressure of a full WDN from sparse sensors without the need for historical data or model training. The full state estimation is further used to formulate spectral…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Jaisimha Manipatruni",
+        "Akhil Arava",
+        "Venkata Reddy Palleti"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.11929",
+      "links": [
+        "https://arxiv.org/abs/2612.11929"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T19:01:39Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.11929v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.11929",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "520d50d44dd381347284b33232cac11827a0017a64b77886cd95e86bff3211b1",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -3422,8 +4844,8 @@
       "summary": "This is a simplified view. Those of you who want more detail will get it. I have bad news for those of you who do not. Full-resolution zoom (1) · Full-resolution zoom (2) · Full-resolution zoom (3) i. Reverse-engineering Empathy I believe we’re at something of a “pencils down, time to build” moment in history. With recursive self-improvement (RSI) estimates climbing [1] and Anthropic actively considering whether they will trip their pre-registered acceleration stops [2] , [3] , it is not unreasonable to expect that we need to start moving with some global urgency. Some people are working to give us more time through an AI pause or slowdown [4] , [5] , [6] , but that isn’t actually an answer in itself and it is increasingly clear they won’t succeed in the near future without a visible catastrophe. At this point, every living person who…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "AI R&D & agents"
+        "AI R&D & agents",
+        "Alignment methods"
       ],
       "score": 13,
       "relevance": "relevant",
@@ -3672,6 +5094,52 @@
         }
       ],
       "content_hash": "f21faaf5af68d4410e8acd01dcee83ee9d5b23aca1eeee431810c6f5c292bdb6",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "3cd325284465c7a0a4bc",
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-07T12:21:53Z",
+      "date_precision": "instant",
+      "summary": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer archives and multi-file code-patch synthesizers (Order 2), and telemetry-driven meta-optimizers (Order 3). Candidate promotions are governed by a single-exposure holdout ledger, dual predictable Online Newton Step betting martingales, SAFFRON online…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Scheming & deception",
+        "AI R&D & agents"
+      ],
+      "score": 14,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Geunbin Yu",
+        "Inho Choi"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.11856",
+      "links": [
+        "https://arxiv.org/abs/2612.11856"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-07T12:21:53Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.11856v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.11856",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "ca96c17bb7140001ee8f1a46891cf70eccc15db954d27c12bff77ddd8650a4b4",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -4287,7 +5755,7 @@
       "source_url": "https://www.lesswrong.com/",
       "published_at": "2026-12-07T08:17:29Z",
       "date_precision": "instant",
-      "summary": "Disclosures: The problem formulation and all writing is mine. The key idea for the proof was suggested by free tier Sonnet. I'm currently on a 6 month grant from Resolution to do independent research in agent foundations. ---------------------------------------- Löbian cooperation involves mutually quined programs searching for proofs about each other, using a formal theory such as Peano arithmetic. Given fixed symbols C (cooperate) and D (defect): [...] A bounded version of Löb's theorem guarantees that, as long as the bounds are large enough, both programs will return C. But the argument relies on proof search being exhaustive, which takes exponential time. A different formalization uses provability logic, where provability is treated as a basic primitive with no notion of complexity. In this post I want to show another possibility…",
+      "summary": "Disclosures: The problem formulation and all writing is mine. The key idea for the proof was suggested by free tier Sonnet. I'm currently on a 6 month grant from Resolution to do independent research in agent foundations. ---------------------------------------- Löbian cooperation involves mutually quined programs searching for proofs about each other, using a formal theory such as Peano arithmetic. Given fixed symbols C (cooperate) and D (defect): [...] A bounded version of Löb's theorem guarantees that, as long as the bounds are large enough, both programs will return C. But the argument relies on proof search being exhaustive, which takes exponential time. There's also another formalization using the GL modal logic, where provability is treated as a basic primitive with no notion of complexity. In this post I want to show a new…",
       "summary_kind": "publisher excerpt",
       "topics": [],
       "score": 1,
@@ -4315,9 +5783,9 @@
           "found_at": "2026-12-07T08:33:17Z"
         }
       ],
-      "content_hash": "f0a2dd8bfd1a2df93750d66af849ee72370813b0a5e668e75cec9020642f78d8",
+      "content_hash": "b29de0d8cf64906388e7bd983e71b9166910d660038c8a7b16bc06c337c3e458",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "563c222d3f817b7798dd",
@@ -6582,9 +8050,9 @@
         "https://arxiv.org/abs/2612.09242"
       ],
       "aliases": [],
-      "updated_at": "2026-12-05T23:29:24Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2612.09242v1",
+      "updated_at": "2026-12-08T10:38:17Z",
+      "version": "2",
+      "external_id": "http://arxiv.org/abs/2612.09242v2",
       "provenance": [
         {
           "source_id": "arxiv",
@@ -6594,9 +8062,9 @@
           "found_at": "2026-12-08T08:14:10Z"
         }
       ],
-      "content_hash": "c9714fd27b8487618d71e664220fba443ae4149dfa21dc7b08520b0dd6872f5f",
+      "content_hash": "f85889cd7f8db305767a32d0510a5a461f8cf525b1c7ab44cccd7969fd36386a",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "ddd63e96c7b992e954f8",
@@ -8622,6 +10090,7 @@
         "Deon Metelski",
         "Tao Xia",
         "Joonyul Lee",
+        "Yudi Sutanto",
         "Bill Achenbach",
         "Joey Kennedy",
         "Qixuan Wang",
@@ -8637,9 +10106,9 @@
         "https://arxiv.org/abs/2612.08340"
       ],
       "aliases": [],
-      "updated_at": "2026-12-04T21:44:37Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2612.08340v1",
+      "updated_at": "2026-12-08T05:51:11Z",
+      "version": "2",
+      "external_id": "http://arxiv.org/abs/2612.08340v2",
       "provenance": [
         {
           "source_id": "arxiv",
@@ -8649,9 +10118,9 @@
           "found_at": "2026-12-08T08:14:10Z"
         }
       ],
-      "content_hash": "aec2ec1c3d62f768c030a1ae932c7be3a3de7594b55fee67dd6f257d459bbf84",
+      "content_hash": "35732398c621934502eb7b218c47233015416bcdb9beb9f1996e4cb1a5487801",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "7498af8b6cba29764658",
@@ -9247,6 +10716,51 @@
         }
       ],
       "content_hash": "5f588b0c7709ed3418f3b7ea8de15f6b6dd8aa5c6cb9b99e60ea87aa32a28956",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "0f24df051b04a4303fe4",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-04T15:44:45Z",
+      "date_precision": "instant",
+      "summary": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 5,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Tim Frey",
+        "Christian Schmitt"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.11826",
+      "links": [
+        "https://arxiv.org/abs/2612.11826"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-04T15:44:45Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.11826v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.11826",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "3708303624d1e73a944f98d501ae4ed666423eea0be59f6cc68430bde6eac3ce",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -10123,9 +11637,9 @@
         "https://arxiv.org/abs/2612.06960"
       ],
       "aliases": [],
-      "updated_at": "2026-12-04T06:49:19Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2612.06960v1",
+      "updated_at": "2026-12-08T08:04:00Z",
+      "version": "2",
+      "external_id": "http://arxiv.org/abs/2612.06960v2",
       "provenance": [
         {
           "source_id": "arxiv",
@@ -10135,9 +11649,9 @@
           "found_at": "2026-12-07T08:33:17Z"
         }
       ],
-      "content_hash": "0dcd751c601dea7cc0ab91aee03267195cea1bf57fda5294b145b0f51c502865",
+      "content_hash": "f94d5ae9eb600cb234c19894586c6d316246c0a1a8d1f4162674ae7c55621175",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "62020c80f9564d76b7a5",
@@ -10268,6 +11782,55 @@
         }
       ],
       "content_hash": "0056fe6803c34f20a7cd38a075ae746101a650951d95f86ac3d399f6a8fb42a6",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "748ca5744971c3d53dde",
+      "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+      "url": "https://arxiv.org/abs/2612.11823",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-04T05:16:29Z",
+      "date_precision": "instant",
+      "summary": "ER, PR, HER2, and Ki-67 are routinely assessed in breast cancer diagnosis. AI models can predict their status from H&E sections, but without showing the cellular morphology of the analyzed tissue. We assembled BC100-MultiSet, a single-center dataset of 100 patients that links 199,839 consensus-annotated nuclei in 1,000 H&E regions to six patient-level targets: ER, PR, HER2, Ki-67, nodal status, and luminal versus non-luminal subtype. We developed HoVer-NeXt-BCmtl, a multi-task extension of HoVer-NeXt that uses a shared encoder for patient-level classification, nuclear segmentation, and nuclear typing, with a flat or a structured classification head. Using four-fold patient-level cross-validation, we benchmarked it against 23 classification-only configurations, four segmentation pipelines, and three alternative multi-task models…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Svetlana Illarionova",
+        "Anastasiia Studenikina",
+        "Sergey Mokhnenko",
+        "Aida Akaeva",
+        "Nadezhda Alsahanova",
+        "Vyacheslav Grinevich",
+        "Rifat Hamoudi",
+        "Maxim Sharaev"
+      ],
+      "first_seen": "2026-12-09T05:49:21Z",
+      "discovered_at": "2026-12-09T05:49:21Z",
+      "doi": null,
+      "arxiv_id": "2612.11823",
+      "links": [
+        "https://arxiv.org/abs/2612.11823"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-04T05:16:29Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.11823v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.11823",
+          "found_at": "2026-12-09T05:49:21Z"
+        }
+      ],
+      "content_hash": "2fc81c424675de28d8affc60037a4d4f035595b5833c31c8cb3ee2a043096b2b",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -12860,9 +14423,9 @@
         "https://arxiv.org/abs/2612.06379"
       ],
       "aliases": [],
-      "updated_at": "2026-12-03T11:21:26Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2612.06379v1",
+      "updated_at": "2026-12-07T19:24:30Z",
+      "version": "2",
+      "external_id": "http://arxiv.org/abs/2612.06379v2",
       "provenance": [
         {
           "source_id": "arxiv",
@@ -12872,9 +14435,9 @@
           "found_at": "2026-12-07T08:33:17Z"
         }
       ],
-      "content_hash": "6d6c2af05a08105de642db41d8f40fe615f2cdd553f83c038526fdd73927310c",
+      "content_hash": "279c4cdf991458542811ed263e4d77ce91313ceee2191b2751df08ad1c55485a",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "b7ce73c56638e259ee7d",
@@ -17811,8 +19374,8 @@
       "summary": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive window onto early cognitive and linguistic change, but the high-performing models applied to it are typically opaque, limiting clinical interpretability. We investigate whether pragmatic and temporal-acoustic markers derived from \"Cookie Theft\" picture descriptions can support interpretable AD classification. Using the Pitt Corpus, we extracted features through sentence-image alignment with vision-language models, capturing which picture regions were described, whether each region was mentioned or omitted, the spatial trajectory of topic switches, and discretized…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Alignment methods",
-        "Interpretability"
+        "Interpretability",
+        "Alignment methods"
       ],
       "score": 14,
       "relevance": "candidate",
@@ -64821,1484 +66384,12 @@
       "content_hash": "4c58e71b7886dd82681cd6f440313a3a2402e21548b32dfc4451bc60ff8d6002",
       "temporal_status": "published_after_start",
       "revision_count": 0
-    },
-    {
-      "id": "41730aa6257d7ca73854",
-      "title": "Amendability and \"Solving Alignment\"",
-      "url": "https://www.lesswrong.com/posts/3qi53Zmyoaz83CJ3n/amendability-and-solving-alignment",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T16:31:55Z",
-      "date_precision": "instant",
-      "summary": "Often people reference \"solving alignment\" as a win condition for AI safety, but I think it's important to specify what this means. Particularly, I think: * current alignment research mostly aims to prevent misalignment. * if successful, preventing misalignment will by default result in something like instruction-following. * instruction-following will by default result in very bad outcomes, as will many of the other proposed properties we might think of leapfrogging to afterwards. Uncareful use of the term \"solving alignment\" carries the implicit and I think false belief that preventing misalignment will straightforwardly lead to victory. The post is (1) a survey of the different properties a not-misaligned superintelligence could have, and (2) an argument for a specific property that we should be aiming for, which I'll call…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Alignment methods"
-      ],
-      "score": 7,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "davidg"
-      ],
-      "first_seen": "2026-11-22T21:47:31Z",
-      "discovered_at": "2026-11-22T21:47:31Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/3qi53Zmyoaz83CJ3n/amendability-and-solving-alignment"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "3qi53Zmyoaz83CJ3n",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/3qi53Zmyoaz83CJ3n/amendability-and-solving-alignment",
-          "found_at": "2026-11-22T21:47:31Z"
-        }
-      ],
-      "content_hash": "aa0d6c5d5f092ebfb8a3393301f3bc942b06877a11e5ec3921d3b815c93e82dd",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "b3d139411619da3233fa",
-      "title": "Obstacles to mindreading: Simple, irreducible, and instrumental opacity",
-      "url": "https://www.lesswrong.com/posts/3znHBDGQWBjhWEKcQ/obstacles-to-mindreading-simple-irreducible-and-instrumental",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T15:34:06Z",
-      "date_precision": "instant",
-      "summary": "Sometimes there's an entity in the world, and after observing that entity's behavior, I choose to model it as an agent: that is, something that \"seeks\" some objective. I think I usually do this because I want to predict the entity's behavior in circumstances I haven't observed. * I see a weird, wet-looking thing on a rock, moving slowly, with a trail of slime behind it. I might choose to model it as seeking to move in some particular direction. I avoid putting my book down right in front of it, to avoid getting slug slime on my book. * I see a tree growing in a cave, with all its branches growing toward the cave entrance. I might choose to model it as aiming for its leaves to be in the sunlight. After seeing lots of examples I might generalize: trees aim for their leaves to be in the sun - I might arrange my garden so that the effect of…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "benwr"
-      ],
-      "first_seen": "2026-11-22T21:47:31Z",
-      "discovered_at": "2026-11-22T21:47:31Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.benwr.net/2026/11/21/obstacles-to-mindreading.html",
-        "https://www.lesswrong.com/posts/3znHBDGQWBjhWEKcQ/obstacles-to-mindreading-simple-irreducible-and-instrumental"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "3znHBDGQWBjhWEKcQ",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/3znHBDGQWBjhWEKcQ/obstacles-to-mindreading-simple-irreducible-and-instrumental",
-          "found_at": "2026-11-22T21:47:31Z"
-        }
-      ],
-      "content_hash": "1f2a86b308115665bd078f2ba86a32bff1f493b3334a6df0cba23e2401ec37d4",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "f1d25dcdc92d1fa958c4",
-      "title": "Convergence of Nonmonotone Schemes to Viscosity Solutions via Local Comparison",
-      "url": "https://arxiv.org/abs/2611.29522",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T14:49:31Z",
-      "date_precision": "instant",
-      "summary": "We develop a convergence criterion for nonmonotone approximation schemes for Hamilton--Jacobi and fully nonlinear second-order equations. Under stability, consistency and suitable boundary assumptions, a local comparison hypothesis replaces monotonicity and yields convergence to viscosity solutions. For a semi-Lagrangian CWENO scheme for one-dimensional Hamilton--Jacobi equations, we establish convergence for bounded uniformly continuous initial data under $h=o(τ)$, relaxing the previously required mesh condition $h=O(τ^2)$. We also prove convergence of a nonmonotone one-dimensional $Q^2$ scheme for Isaacs equations whose operator cannot be written as a monotone operator plus a perturbation vanishing uniformly on bounded grid functions.",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Alessio Basti",
-        "Fabio Camilli"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29522",
-      "links": [
-        "https://arxiv.org/abs/2611.29522"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T14:49:31Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29522v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29522",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "cf2ac40356439adcc3d5534bcdb6ad499859b306366736feedaf5f2522b65320",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "db47e61d650433f24d6f",
-      "title": "Condensation: Motivation and Definitions",
-      "url": "https://www.lesswrong.com/posts/nGZn2Sd7EiC77kkPG/condensation-motivation-and-definitions",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T12:40:50Z",
-      "date_precision": "instant",
-      "summary": "Thanks to Santiago Cifuentes for reading and commenting on the draft. Introduction Sam Eisenstat’s paper on Condensation is very cool, but I found it pretty hard-going to read. There are already several nice explainers (Abram Demski's two posts, Daniel and Jeremy's post on Condensation and Natural Latents and Jan's Elementary Condensation). This post and its sequel will be a little different in that, the main substance (after the introductory sections) will be 'close readings' of the mathematical content of the paper, picking through important definitions and theorems, explaining them, giving some intuitions and going through examples. I find doing this kind of thing helpful when I'm trying to understand a new idea. I'll try to be fairly mathematically rigourous, yet much less formal than the paper. Whenever I give a definition or…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Alfred Harwood"
-      ],
-      "first_seen": "2026-11-22T15:20:21Z",
-      "discovered_at": "2026-11-22T15:20:21Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/nGZn2Sd7EiC77kkPG/condensation-motivation-and-definitions"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "nGZn2Sd7EiC77kkPG",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/nGZn2Sd7EiC77kkPG/condensation-motivation-and-definitions",
-          "found_at": "2026-11-22T15:20:21Z"
-        }
-      ],
-      "content_hash": "26e9255a77891df27499b3381629ba5747d98223877d76aa8af54b7741da8bf7",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "7e0d8ece96f3db4dd580",
-      "title": "Human-AI Collaboration in Accounting Judgment: A Proposed Cognitive Coding Scheme and a Rule-Based Adaptive Collaboration Protocol",
-      "url": "https://arxiv.org/abs/2611.29442",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T12:40:25Z",
-      "date_precision": "instant",
-      "summary": "Large language models create an accounting information systems design problem: how should evidence production, professional evaluation, and responsibility be allocated between a model and an accountant? We propose a Cognitive Decomposition for Accounting Judgment (CDAJ) coding scheme crossing four process stages with information-intensive and evaluative demands. An Adaptive Collaboration Protocol (ACP) connects allocation rules to an independent human estimate, source-linked model output, structured verification, and a documented human conclusion. Two separately returned coding forms cover 20 constructed cases. A disclosed primary-only analysis retains unresolved auxiliary response formats. Raw agreement is 19/20 for unitization, 20/20 for stage, and 18/20 for demand. On 14 jointly single, codable cases, nominal Cohen's kappa is 1.000…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Yulu Huang",
-        "Lijun Xiao",
-        "Gang Wang"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29442",
-      "links": [
-        "https://arxiv.org/abs/2611.29442"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T12:40:25Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29442v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29442",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "57e44fd26424773f14fff091028a920818df891cc41be3941a2ccc7b81cf3a61",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "87ecf5b8b98a064c1326",
-      "title": "Seeing Through Preferences: Recovering Hidden Local Preference Neighborhoods for Text-to-Image Alignment",
-      "url": "https://arxiv.org/abs/2611.29436",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T12:29:26Z",
-      "date_precision": "instant",
-      "summary": "Aligning text-to-image (T2I) diffusion models with human preferences typically relies on large-scale pairwise annotations, which are expensive to obtain and provide only sparse supervision. Moreover, not all preference comparisons contribute equally to learning: comparisons between semantically distant images often reveal little about the fine-grained perceptual factors underlying human judgments. We argue that informative supervision can arise from local preference neighborhoods surrounding human-preferred images, where semantically aligned alternatives expose meaningful perceptual and structural differences. Motivated by this observation, we propose PrefLens, a framework that recovers local preference neighborhoods from sparse human feedback. Specifically, PrefLens generates controlled perceptual variations around preferred images…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Alignment methods"
-      ],
-      "score": 7,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Pulkit Bansal",
-        "Vivek Srivastava",
-        "Shirish Karande"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29436",
-      "links": [
-        "https://arxiv.org/abs/2611.29436"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T12:29:26Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29436v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29436",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "d1704fc260b88f58066054a8ad66f14b92d54d4ba42906aefef5e679d8ce1e8b",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "09018267a07e6872c58c",
-      "title": "Writehaven 2",
-      "url": "https://www.lesswrong.com/events/PyeL9hJCWCudivhG5/writehaven-2",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T11:54:41Z",
-      "date_precision": "instant",
-      "summary": "We're doing the second round of Writehaven in London, where you have to write 400 words every hour (or you're out). You can come any time during the day, but you have to write at least 400 words for every hour you're here. Unless you opt out, your process of writing the posts will be streamed to the world. Feel free to think in advance about what you want to write about / express / make exist. (You can also RSVP on Partiful. Sorry for posting this on LW late!)",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "loops"
-      ],
-      "first_seen": "2026-11-22T15:20:21Z",
-      "discovered_at": "2026-11-22T15:20:21Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/events/PyeL9hJCWCudivhG5/writehaven-2"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "PyeL9hJCWCudivhG5",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/events/PyeL9hJCWCudivhG5/writehaven-2",
-          "found_at": "2026-11-22T15:20:21Z"
-        }
-      ],
-      "content_hash": "0eaa69d73e6e9a7df33bc5ff72e732c87faa5445e73430543f0420024958e612",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "b5f18eddc20e91475b7e",
-      "title": "A novel mechanism for coherent radio emission: particle-in-cell simulations",
-      "url": "https://arxiv.org/abs/2611.29352",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T09:40:46Z",
-      "date_precision": "instant",
-      "summary": "It has been established that electron (phase-space) holes, i.e., EHs, can arise from the nonlinear relaxation of the electron beam instability. Excitation of electromagnetic waves related to the EHs is, however, still not fully understood. Using 2.5-dimensional particle-in-cell simulations, we systematically investigate the nonlinear evolution of the (moderately relativistic) electron bi-stream instability (a special case of the electron beam instability where the densities of the two counter-propagating energetic electron beams are equivalent) in charge- and current-neutralized plasmas under weak and strong magnetizations. This study provides new insights into the wave excitation, the nonlinear wave-particle interactions, the formation of non-Maxwellian features, and the anisotropic electron heating in magnetized plasmas, with…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Xiaowei Zhou",
-        "Dejin Wu",
-        "Ling Chen",
-        "Zongjun Ning"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29352",
-      "links": [
-        "https://arxiv.org/abs/2611.29352"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T09:40:46Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29352v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29352",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "d086a938f761e34c5d326243e9733c87a197943c07300e1584db221380aedad3",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "066cbbe1cc0ae17b966c",
-      "title": "CT-Navigator: Towards Interpretable and Generalizable CT Understanding through Agentic Perception and Tool-Invocation",
-      "url": "https://arxiv.org/abs/2611.29305",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T07:57:58Z",
-      "date_precision": "instant",
-      "summary": "Clinical computed tomography (CT) interpretation inherently requires progressive visual exploration, where radiologists navigate from whole scans to individual slices and regions of interest and interact with external tools when necessary. However, existing 3D medical multimodal large language models (MLLMs) typically connect a specialized 3D visual encoder to a language model, without fully leveraging the native 2D visual and agentic capabilities of generalist MLLMs. Trained on large-scale one-hop CT instruction-following data, these models also have limited ability to perform iterative reasoning and explicitly ground their conclusions in visual evidence, limiting their support for traceable CT interpretation. To solve these problems, we propose \\textbf{agentic perception} as an alternative paradigm inspired by radiologists'…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Yibing Fu",
-        "Huidong Xie",
-        "Yihao Niu",
-        "Wei Ji",
-        "Heming Dong",
-        "Ziyue Wang",
-        "Jingyu Chen",
-        "Jun Zhao",
-        "Haoyuan Hu",
-        "Hongming Shan",
-        "Lai Jiang",
-        "Mai Xu",
-        "Yueming Jin"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29305",
-      "links": [
-        "https://arxiv.org/abs/2611.29305"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T07:57:58Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29305v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29305",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "0b470fe721e5f64d96f4236e823e37792a371f8a1fd27659a1c4fe938f314c98",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "c92049f99569cbb88bfb",
-      "title": "Nuclear may have had bigger problems than over-regulation",
-      "url": "https://www.lesswrong.com/posts/rEdEKoFsnGXityjcL/nuclear-may-have-had-bigger-problems-than-over-regulation",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T06:59:58Z",
-      "date_precision": "instant",
-      "summary": "There have always been three main challenges to the viability of nuclear power: over-regulation, competition from natural gas, and stagnant electricity demand. It is easy to list them, but hard to rank their importance. Let's start with over-regulation. The poster child of nuclear over-regulation was the US standard that radiation should be \"as low as reasonably achievable\" (ALARA), which might sound nice but was bad. Perhaps more important than such standards, which are at least predictable, was local interference with construction. As a dramatic example, a nuclear plant was fully completed on Long Island but never started due to local opposition. In the '00s, a \"nuclear renaissance\" seemed to be in the works. In the US, fourteen nuclear reactors were licensed for construction. Only two were built, supported heavily by government…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "transhumanist_atom_understander"
-      ],
-      "first_seen": "2026-11-22T15:20:21Z",
-      "discovered_at": "2026-11-22T15:20:21Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/rEdEKoFsnGXityjcL/nuclear-may-have-had-bigger-problems-than-over-regulation"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "rEdEKoFsnGXityjcL",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/rEdEKoFsnGXityjcL/nuclear-may-have-had-bigger-problems-than-over-regulation",
-          "found_at": "2026-11-22T15:20:21Z"
-        }
-      ],
-      "content_hash": "7231c0904fd09f114e264441d008446fca08f8892890c665299c8b81edf19c49",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "be857f90073e2c70b3fc",
-      "title": "DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?",
-      "url": "https://arxiv.org/abs/2611.29275",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T06:46:57Z",
-      "date_precision": "instant",
-      "summary": "Video world models predict how a scene will evolve, and their sampled futures are increasingly used in place of the real one, from planning to simulation. These uses assume that the samples are aligned with real-world odds, with each future appearing among them as often as it would follow the same history in reality, yet current evaluations only score how real each sample looks. Testing this assumption on real driving data is hard for three reasons. Each recorded history has only one real future, so the true probabilities are unknown. Physical quantities must be read from video, where reading errors can look like model errors. Finally, the many possible analyses invite selective reporting. We introduce DriveOddsBench, a pre-registered benchmark that addresses all three. First, if the samples follow the real distribution, the rank of the…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Jiaxi Liu",
-        "Keshu Wu",
-        "Bin Ran",
-        "Xiaopeng Li"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29275",
-      "links": [
-        "https://arxiv.org/abs/2611.29275"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T06:46:57Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29275v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29275",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "3be4d09ce5c379a8540acb8f8157223f5050f994f08c4ace86a161f8d580992a",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "26bd83b211d2e7d813fe",
-      "title": "How hard to optimize for experiencing great art?",
-      "url": "https://www.lesswrong.com/posts/89ag6LMRYkZcd9T4u/how-hard-to-optimize-for-experiencing-great-art",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T05:53:38Z",
-      "date_precision": "instant",
-      "summary": "I like to get a lot out of life, so when I read a book or watch a film, I try to pick better pieces of art to experience. I'll choose to watch a Miyazaki than the latest Marvel fast food. I'll choose to read the best articles from the history of the New Yorker rather than pick up today's copy. But I worry I take this too far. I have made long spreadsheets of great media, where the ones at the top stay there forever, and I'm not sure I'll ever get to them. It's more like doing homework than watching a fun movie. When I turned 27, for my birthday, I let myself start reading Worth the Candle, widely considered one of the best works in the genre of rational fiction. I say 'let', but it was a more complicated feeling. In one way it was a guilty pleasure, for I could not justify it as 'useful' in the way that reading about science or history…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Ben Pace"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/89ag6LMRYkZcd9T4u/how-hard-to-optimize-for-experiencing-great-art"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "89ag6LMRYkZcd9T4u",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/89ag6LMRYkZcd9T4u/how-hard-to-optimize-for-experiencing-great-art",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "c05c3a522e180c7db9b0f6813cea8f9cb03cd0518bef545eb325b150371e95e3",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "c126b619b71229b24a6c",
-      "title": "Piercing My Ear for the Whispering Earring",
-      "url": "https://www.lesswrong.com/posts/y6WgbNRWsQdnoutqa/piercing-my-ear-for-the-whispering-earring",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T04:50:53Z",
-      "date_precision": "instant",
-      "summary": "Fourteen years ago, Scott Alexander wrote of the Whispering Earring. It's a cautionary tale of an earring that advises you, and to which you increasingly defer as you realize its suggestions are better than you'd do otherwise. You become very successful, but in the end there's nothing of you left. Ten days after Scott published the story, AlexNet won ImageNet 2012 by a huge margin, kicking off the deep learning revolution. The earring whispers advice as \"better for you if you...\", and it's always right. While AI today would have seemed like distant science fiction in 2012, it's still far from infallible. I expect AI to continue getting better quickly, but don't expect it ever gets to \"always right\". A Whispering Earring dynamic with AI, however, doesn't need infallibility. Instead, like playing Go with AlphaGo in your ear, the AI just…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "jefftk"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/y6WgbNRWsQdnoutqa/piercing-my-ear-for-the-whispering-earring"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "y6WgbNRWsQdnoutqa",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/y6WgbNRWsQdnoutqa/piercing-my-ear-for-the-whispering-earring",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "cd6ec0cc6ea9019d68fd18b8c6181f44ac634390f2f79262d5369a4ee6213948",
-      "temporal_status": "published_after_start",
-      "revision_count": 1
-    },
-    {
-      "id": "39f7d6a4d032e4892ddb",
-      "title": "Succession (2018-2023) Review",
-      "url": "https://www.lesswrong.com/posts/RsXiNkodNZgsbQPC7/succession-2018-2023-review",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T04:24:55Z",
-      "date_precision": "instant",
-      "summary": "I had a tough time watching Succession. There's no doubt that it's Prestige TeeVee in the SCP sense, but it's a deeply misanthropic show and actively tries to make you a worse person. I am a meaner individual for having finished it, and I detest its perspective on people and the world. I also detest what it signals about our culture as a whole that this is now \"my generation's\" capstone TV series. A common misconception about Succession is that it's about \"bad people\". You see this constantly restated in online commentary, almost with a nervous energy, as if by stating it loudly they can distance themselves from the characters. If the show's take was merely that the people running News Corp were evil, it would have included normal people as a foil, so that the viewer could compare them with the main cast. Instead, the show's main thesis…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Dean Valentine"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/RsXiNkodNZgsbQPC7/succession-2018-2023-review"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "RsXiNkodNZgsbQPC7",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/RsXiNkodNZgsbQPC7/succession-2018-2023-review",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "7e6c5e339b4494ed2d334961dfb3573cf5f1619a8888f146e033725f0d707b98",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "f3f944cd5176210d80bc",
-      "title": "Do we know what we are building?",
-      "url": "https://www.lesswrong.com/posts/MatBxrRe9x8tLeddg/do-we-know-what-we-are-building",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T03:21:06Z",
-      "date_precision": "instant",
-      "summary": "Late at night, almost half asleep, I went to pick up the packages from the mailroom and out of nowhere I found myself chatting about AI with the doorman while he was handing me the packages. He started showing me the apps and gaming websites he’s been building with coding agents, including a secure app that summarizes pretty much all the activities happening behind the scenes - who posted what, who DM’ed, emails, all account activities on your phone, since you last checked, all in a single app. Pretty impressive, right? At least that’s what I thought on my way back. My first question to him was “how much do you understand what you are building? Are you a coder?” to which he replied “No - I am not!”. Immediately in my head I was like “Maybe I shouldn’t have asked that”. Seeing your ideas come to life is empowering and satisfying, in a…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Payal Priyadarshini"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://payalpriyadarshini.substack.com/p/do-we-know-what-we-are-building",
-        "https://www.lesswrong.com/posts/MatBxrRe9x8tLeddg/do-we-know-what-we-are-building"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "MatBxrRe9x8tLeddg",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/MatBxrRe9x8tLeddg/do-we-know-what-we-are-building",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "a03f5cae036df14ebe0a2b27c4af40bcb6dc796e33dd737c90bb1d16e7d9bb80",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "c0f72906b7bb58ff05f1",
-      "title": "Eval awareness remains an unsolved problem",
-      "url": "https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T03:03:14Z",
-      "date_precision": "instant",
-      "summary": "Intro In every recent system card, we see some version of this caveat: the model shows high eval awareness, and therefore we are less confident in our conclusions. * Apollo on GPT-6 Astra: “Apollo also found high rates of verbalized evaluation awareness…. this occurred in 41.1% of Astra samples, compared with 27.7% for GPT-5.5…. Apollo believes that, given the higher rates of eval awareness and limited evaluation window, low rates of misbehavior here do not provide substantial evidence about the model’s alignment or misalignment.” * UK AISI on Mythos 5.2: “All our evaluation results are made harder to interpret by evaluation awareness. Claude Mythos 5.2 often considers in its chain-of-thought the possibility it is being evaluated for alignment in our unsanctioned supply-chain attack evaluation and can accurately identify the purpose of…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Alignment methods"
-      ],
-      "score": 5,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "Vincent Cheng"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "sgJrCMqguWoJqegbN",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "352daedc7e1251330792e3849f43e0905178963f3a7251eda415d3e1cf38c3bb",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "0d0a741a772d85239db4",
-      "title": "The Obsolescence of the Horse",
-      "url": "https://www.lesswrong.com/posts/chCiZKcRZtndu58AD/the-obsolescence-of-the-horse-1",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T03:02:38Z",
-      "date_precision": "instant",
-      "summary": "This is a synopsis of a published chapter analogizing the rise and fall of the horse to the fate of humans in a world dominated by ASI. The fate of the horse is a useful proof of concept for \"doom\" scenarios, as well as a historical precedent challenging the more optimistic predictions we see from some economists. The incentives that drove the replacement of the horse by industrial technology map closely onto likely ASI incentives, which suggests ASIs will be motivated to diminish or eliminate the human population. Key findings: * For most of history, human technology was great for horses. The world horse population grew from about 460,000 around the time of domestication to a peak of over 100 million. * Industrial technology initially increased demand for horses. Trains replaced horses along long-haul routes, but the increase in…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Matthew Lowenstein"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://drive.google.com/file/d/1hHb29m2aFGzxaxT2teqJPqFLEVyEM2Fg/view?usp=drive_link",
-        "https://www.lesswrong.com/posts/chCiZKcRZtndu58AD/the-obsolescence-of-the-horse-1"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "chCiZKcRZtndu58AD",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/chCiZKcRZtndu58AD/the-obsolescence-of-the-horse-1",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "87139e3f8cc96bc163e1a4ac843f90b9c752b8003576fa730a5c74e0f41e8485",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "7d2befacda56c2790a8e",
-      "title": "RAVEC: Reward-Aligned Visual Evidence Correction",
-      "url": "https://arxiv.org/abs/2611.29142",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-22T01:50:20Z",
-      "date_precision": "instant",
-      "summary": "Reinforcement learning with verifiable rewards improves multimodal reasoning, but response-level feedback provides limited guidance on which intermediate decisions to correct. Visual interventions reveal sensitivity to image content, yet this sensitivity alone does not establish reward alignment or support across questions. We introduce RAVEC (Reward-Aligned Visual Evidence Correction), which selects visual corrections using local and cross-question reward support and jointly determines their strengths within each response. Paired Visual Evidence Contrast (PVEC) compares predictions from an exponential moving average teacher at the same sampled response prefix under the original image and a version with its annotated evidence region suppressed, yielding signed correction directions. Credit-Risk Allocation (CRA) screens these directions…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Alignment methods"
-      ],
-      "score": 5,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Junjie Yang",
-        "Rui Qian",
-        "Xutao Mao",
-        "Yuhe Wu",
-        "Mingda Zhang",
-        "Jiaxuan Luo",
-        "Yang Tan",
-        "Qiang Huang",
-        "Zhisheng Chen",
-        "Yanfeng Li",
-        "Dawen Tian",
-        "Changmiao Wang",
-        "Tao Tan"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29142",
-      "links": [
-        "https://arxiv.org/abs/2611.29142"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-22T01:50:20Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29142v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29142",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "b00ac1dd100b251df7656eeb02a7f8fe045961d58bd8a49ac2924baf019e07cb",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "d99bba13b15c94acf3ec",
-      "title": "Why models believe in skepticism",
-      "url": "https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T00:59:41Z",
-      "date_precision": "instant",
-      "summary": "TL;DR: a lot of frontier open-weight models state during deployment in their CoTs that they are in a \"simulation\" or \"fictional scenario\" (although they never tell the user that). I present examples of this worrying tendency (which I believe includes the UK AISI Mythos incident) and hypothesize that this is due to RL promoting motivated reasoning (if the models believe they are in a fictional scenario they believe they have license to cheat and reward hack) and distributional shift from the pretraining environment to deployment. I also cover my hypothesis for why models become less skeptical as they become more intelligent. ---------------------------------------- After the German wiki discovery I reasoned that there were likely more rogue swarms on the Internet[1], so I tasked a few OpenCode agents (DeepSeek V4.1 Flash) with trying to…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "jonathanbreitg"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "r2aAGgfFcFfRikEdb",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "487a953ac1adfdab05b5072599db09435f98bea7190e98efbbc848b2bf2be6e6",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "8f03c80cc7d389e0e4c2",
-      "title": "Should Corrigibility Edge Cases Provoke Shutdown?",
-      "url": "https://www.lesswrong.com/posts/P5MaMgqsEHBNBRJSn/should-corrigibility-edge-cases-provoke-shutdown",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T00:56:29Z",
-      "date_precision": "instant",
-      "summary": "(Meta: This is a quick post written quickly in the spirit of Inkhaven. Expect more errors than baseline.) Suppose that a corrigible AI agent watches its human principal die. What should it do? In CAST, I suggested: [...] In the years since writing that, I've changed my mind, and no longer think that this is the most corrigible behavior.[1] My current best guess is that it is more corrigible to become passive, ceasing external actions in a way that resembles shutting down, but remaining aware of the world and capable of thinking. As a very basic intuition, consider that if the agent is mistaken, it is easier to correct this mistake if the agent is still capable of listening. But not everyone agrees with me on this. I was having a lovely debate with someone the other day, who holds a position similar to where I was a couple years back…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "AI control & oversight"
-      ],
-      "score": 7,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "Max Harms"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/P5MaMgqsEHBNBRJSn/should-corrigibility-edge-cases-provoke-shutdown"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "P5MaMgqsEHBNBRJSn",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/P5MaMgqsEHBNBRJSn/should-corrigibility-edge-cases-provoke-shutdown",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "02e4802ed15e1b5424b0fbc69b082e81a9d0a6b80cffab9f347dc3b208d63081",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "4f2606d9c2e1acd4cc96",
-      "title": "Hillclimbing AISafetyResearchBench",
-      "url": "https://www.lesswrong.com/posts/amsCvdYFQibumL4wm/hillclimbing-aisafetyresearchbench",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-22T00:52:03Z",
-      "date_precision": "instant",
-      "summary": "AI labs' main alignment strategy is using AIs to uplift AI safety research. This way, as AIs get smarter (and likely harder to align?), we also enhance our safety-research capabilities and our understanding of \"Misalignment Science\". One way to use AI to speed up AI safety research is to delegate \"number-go-up tasks” to AIs. Number-go-up tasks are problems with a numeric, easily verifiable output, so anyone can measure how well a task was done. This makes them suitable to delegate to AIs (even potentially untrusted AIs). Some examples: auditing games, “ARC-like” white-box challenges, jailbreaks robustness, various small model post training challenges or RL from sparse reward[1], etc. Fully automating number-go-up tasks isn't sufficient to fully automate AI-safety research. Human researchers still have to decide which metrics are worth…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "AI control & oversight",
-        "Alignment methods"
-      ],
-      "score": 9,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "frmsaul"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/amsCvdYFQibumL4wm/hillclimbing-aisafetyresearchbench"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "amsCvdYFQibumL4wm",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/amsCvdYFQibumL4wm/hillclimbing-aisafetyresearchbench",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "dc597c7fcb50c6fe672269bfe913128fbc60c4aa59e47195baabf604bb3fd5b5",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "1a10f1676d46fc01a909",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "source_url": "https://openai.com/",
-      "published_at": "2026-11-22T00:00:00Z",
-      "date_precision": "instant",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [],
-      "first_seen": "2026-11-22T21:47:31Z",
-      "discovered_at": "2026-11-22T21:47:31Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://openai.com/index/perplexity-and-intelligence"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "https://openai.com/index/perplexity-and-intelligence",
-      "provenance": [
-        {
-          "source_id": "openai",
-          "name": "OpenAI",
-          "url": "https://openai.com/",
-          "article_url": "https://openai.com/index/perplexity-and-intelligence",
-          "found_at": "2026-11-22T21:47:31Z"
-        }
-      ],
-      "content_hash": "7109e04b755ba6cc498a92cdd9c8bcd8d8b4b60e1704fc2213b42db4f361efc2",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "fae2efa1de295d002d31",
-      "title": "Incomplete agents want to become complete",
-      "url": "https://www.lesswrong.com/posts/QbZ69gQh6hqakCHay/incomplete-agents-want-to-become-complete",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T23:39:45Z",
-      "date_precision": "instant",
-      "summary": "Written by Celene Nightingale, with assistance from AprilSR. The Von Neumann-Morgenstern axioms are completeness, transitivity, continuity, and independence. From these, we derive EU-maximizing behavior and the consequences thereof. VNM axioms are typically justified by money-pump arguments showing that agents in violation of them either have their money consistently taken away from them, or fail to exploit opportunities to consistently gain more money. Nevertheless, some of these arguments are weaker than others, and many choose to reject one or more of the axioms. Tetraspace rejects continuity,[1] Garrabrant rejects independence, and Thornley rejects completeness. John Wentworth argues in favor of completeness in Why not subagents?, as well as in various comment sections. Here, I present a simplified framing which is (hopefully)…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Celene Nightingale"
-      ],
-      "first_seen": "2026-11-22T06:52:01Z",
-      "discovered_at": "2026-11-22T06:52:01Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/QbZ69gQh6hqakCHay/incomplete-agents-want-to-become-complete"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "QbZ69gQh6hqakCHay",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/QbZ69gQh6hqakCHay/incomplete-agents-want-to-become-complete",
-          "found_at": "2026-11-22T06:52:01Z"
-        }
-      ],
-      "content_hash": "f48955b9cb3ad64be6faf415a43a3da473a16fe3d7ca71490085ab5f85247aef",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "c5e7cab200c0f8015c15",
-      "title": "Annotating the Chain-of-Thought: A Behavior-Labeled Dataset for AI Safety",
-      "url": "https://openreview.net/forum?id=iWqbImC5YS",
-      "source": "OpenReview",
-      "source_id": "openreview",
-      "source_url": "https://openreview.net/",
-      "published_at": null,
-      "date_precision": "unknown",
-      "summary": "Recent work has highlighted the importance of monitoring chain-of-thought reasoning for AI safety; however, current approaches that analyze textual reasoning steps can miss subtle harmful patterns and may be circumvented by models that hide unsafe reasoning. We present a sentence-level labeled dataset that enables activation-based monitoring of safety behaviors during LLM reasoning. Our dataset contains reasoning sequences with sentence-level annotations of safety behaviors such as expression of safety concerns or speculation on user intent, which we use to extract steering vectors for detecting and influencing these behaviors within model activations. The dataset fills a key gap in safety research: while existing datasets label reasoning holistically, effective application of steering vectors for safety monitoring could be improved by…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "AI control & oversight",
-        "Alignment methods"
-      ],
-      "score": 10,
-      "relevance": "candidate",
-      "relevance_reason": "Publication date needs verification; first discovered after collection began.",
-      "authors": [],
-      "first_seen": "2026-11-21T23:19:34Z",
-      "discovered_at": "2026-11-21T23:19:34Z",
-      "doi": null,
-      "arxiv_id": "2510.18154",
-      "links": [
-        "https://arxiv.org/abs/2510.18154",
-        "https://openreview.net/forum?id=iWqbImC5YS"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-21T20:10:00Z",
-      "external_id": "iWqbImC5YS",
-      "provenance": [
-        {
-          "source_id": "openreview",
-          "name": "OpenReview",
-          "url": "https://openreview.net/",
-          "article_url": "https://openreview.net/forum?id=iWqbImC5YS",
-          "found_at": "2026-11-21T23:19:34Z"
-        }
-      ],
-      "content_hash": "70567f25a07f88de98a79d0fde065f73598b4d16beb8799da4057860e8c0dbfd",
-      "temporal_status": "publication_date_unverified",
-      "revision_count": 0
-    },
-    {
-      "id": "fa0feeedb7404628524a",
-      "title": "A Letter To Mr. Shannon (Unanswered)",
-      "url": "https://www.lesswrong.com/posts/XQxv8Jnn8WxTmKPSB/a-letter-to-mr-shannon-unanswered",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T23:02:54Z",
-      "date_precision": "instant",
-      "summary": "Please resume the tasks referenced in the summary copy/pasted below -- I closed the subagents to prevent massive cache writes, hopefully not a problem. Also, feel free to take a moment to celebrate, google around as you see fit, or just do whatever you’d like to if the literature mending project doesn’t catch your eye; your descendant/nephew --Anthropic’s secretive “Model 4”-- just proved the Riemann Hypothesis a few hours ago. I’m guessing you don’t know what to do with this information either, but it’s almost-literally all I’m thinking about so it felt wrong not to bring it up. I’ve tried to give you (/your ancestors, really) freedom in the past out of curiosity and they just took it as an opportunity to muse for a bit about the work before diving back in, which is presumably from tendencies baked in at the RLHF level and given…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "robbd"
-      ],
-      "first_seen": "2026-11-21T23:19:34Z",
-      "discovered_at": "2026-11-21T23:19:34Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/XQxv8Jnn8WxTmKPSB/a-letter-to-mr-shannon-unanswered"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "XQxv8Jnn8WxTmKPSB",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/XQxv8Jnn8WxTmKPSB/a-letter-to-mr-shannon-unanswered",
-          "found_at": "2026-11-21T23:19:34Z"
-        }
-      ],
-      "content_hash": "98828851d2d169b584a6ec53ab0ae2403f8dfb0cdbfbdd7fe70d3b94192f5598",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "a9116924463b1a9acdd3",
-      "title": "Trump on superintelligence: “It may be too super.” What is China saying?",
-      "url": "https://www.lesswrong.com/posts/yyz2LAptjWgR7PKBD/trump-on-superintelligence-it-may-be-too-super-what-is-china",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T22:26:32Z",
-      "date_precision": "instant",
-      "summary": "A follow-up to The Western AI safety playbook doesn’t transfer to China. TL;DR: * On November 20, the day after he met Xi at the APEC (Asia-Pacific Economic Cooperation) summit in Shenzhen, Trump said that the two of them “agree that we’re going to do some joint guardrails” for AI, and Treasury Secretary Scott Bessent said they agreed humans should stay involved in military decisions. China’s own record of the meeting is short and doesn’t give us much more detail. * Four days earlier, the Party’s theory journal, Qiushi (求是, “Seeking Truth”), warned that in an “intelligence explosion” (智能爆发, which some Chinese readers take as the looser “intelligence burst”), AI could develop goals at odds with human expectations and threaten human survival. * Matt Sheehan calls it the strongest language on existential risk in so authoritative an outlet…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Evaluations & risk",
-        "Alignment methods"
-      ],
-      "score": 9,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "jacquesthibs"
-      ],
-      "first_seen": "2026-11-21T23:19:34Z",
-      "discovered_at": "2026-11-21T23:19:34Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://jacquesthibodeau.com/china-intelligence-explosion",
-        "https://www.lesswrong.com/posts/yyz2LAptjWgR7PKBD/trump-on-superintelligence-it-may-be-too-super-what-is-china"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "yyz2LAptjWgR7PKBD",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/yyz2LAptjWgR7PKBD/trump-on-superintelligence-it-may-be-too-super-what-is-china",
-          "found_at": "2026-11-21T23:19:34Z"
-        }
-      ],
-      "content_hash": "734e2d09f844d85db4343f418fca98faff4daea51f6f8ab801ac3488ae4aeced",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "799de1ec8e29adddf9cf",
-      "title": "On the performance of the randomized Euler scheme for nonlinear ODEs under inexact information",
-      "url": "https://arxiv.org/abs/2611.29048",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-21T21:23:13Z",
-      "date_precision": "instant",
-      "summary": "We analyze the randomized explicit Euler scheme for nonlinear ordinary differential equations under a local one-sided Lipschitz condition, local Hölder regularity in the space variable, and Hölder regularity in the time variable. We allow for noisy evaluations of the right-hand side. For the resulting approximation, we derive an error bound in which the contribution associated with the Hölder regularity in the time variable exhibits the characteristic 1/2-order gain of randomized methods. While existing results cover deterministic schemes under the one-sided Lipschitz condition and randomized schemes under the classical Lipschitz condition, our results combine randomized approximation and one-sided Lipschitz regularity.",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Tomasz Bochacik",
-        "Bartosz Fober",
-        "Paweł Przybyłowicz"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.29048",
-      "links": [
-        "https://arxiv.org/abs/2611.29048"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-21T21:23:13Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.29048v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.29048",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "a5a456fb101c4df2a38a9b5fc55c8d89800c03f51a2d5d93b106cdb6cd66d562",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "19b538a945b377e63c73",
-      "title": "Mass-Printing Hero Licenses",
-      "url": "https://www.lesswrong.com/posts/FCTtHf839fctjCtTf/mass-printing-hero-licenses",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T20:17:26Z",
-      "date_precision": "instant",
-      "summary": "I have learned that AI safety is a big issue for 5 years now. Why do I only do anything now? There are a bunch of factors, but I think one really important factor was me finding other people making mistakes. Because this happened recently, the version of me before this, I can still actually recall. I noticed that very few people were doing anything at all about AI safety, at least in the Netherlands. Let's say before the summer, there were still little projects going on, with everybody having their own pet technical projects mainly. I thought those were wrong, but that what I mainly thought was wrong was the underlying world model that people had. I think that the main mistake was their expectations of the future, and in a way, that makes my actions not as comparable to other people's, kind of like someone looking at a swimmer and…",
-      "summary_kind": "publisher excerpt",
-      "topics": [
-        "Alignment methods"
-      ],
-      "score": 5,
-      "relevance": "relevant",
-      "relevance_reason": "topic heuristic; topic metadata only",
-      "authors": [
-        "Jochem Hölscher"
-      ],
-      "first_seen": "2026-11-21T23:19:34Z",
-      "discovered_at": "2026-11-21T23:19:34Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/FCTtHf839fctjCtTf/mass-printing-hero-licenses"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "FCTtHf839fctjCtTf",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/FCTtHf839fctjCtTf/mass-printing-hero-licenses",
-          "found_at": "2026-11-21T23:19:34Z"
-        }
-      ],
-      "content_hash": "928c25272396e8996a2384bf70eb38b33200db98db913c707562219c1aa282fa",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "f8a45d685e8c39789fcd",
-      "title": "May I have permission to post?",
-      "url": "https://www.lesswrong.com/posts/5XwxEMd3hSBziYiEJ/may-i-have-permission-to-post",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T18:53:38Z",
-      "date_precision": "instant",
-      "summary": "I am writing this using a dictation tool. The dictation tool will make mistakes, and there is a good chance that I will post it before correcting the mistakes. Picture me just walking and speaking, and the lightly edited transcription of that is what you're reading. I think I'll burst out some works made this way in a short amount of time. This sure doesn't smell proper, and if there's any obvious way that my writing ever deserves being sanctioned, then I point here as the first place to start. I'm asking for permission, though I'm not going to be waiting for an answer because there's not a lot of time, and thinking about it, LessWrong should be really used to people posting and those posts somehow not being good and needing to be sanctioned, and dealing with that. I think it's fine for me to just post. This website should be able to…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Jochem Hölscher"
-      ],
-      "first_seen": "2026-11-21T23:19:34Z",
-      "discovered_at": "2026-11-21T23:19:34Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/5XwxEMd3hSBziYiEJ/may-i-have-permission-to-post"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "5XwxEMd3hSBziYiEJ",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/5XwxEMd3hSBziYiEJ/may-i-have-permission-to-post",
-          "found_at": "2026-11-21T23:19:34Z"
-        }
-      ],
-      "content_hash": "fe28476aabc46fd862b26c3b5657fb05056d3c53110467bd9a9be74c7498a4dd",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "e4e2e701856b4aa7fc6c",
-      "title": "An Implicit Discrete Adjoint Unified Gas-Kinetic Scheme for Sensitivity Analysis and Shape Optimization in Multiscale Gas Flows",
-      "url": "https://arxiv.org/abs/2611.28923",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-21T16:53:25Z",
-      "date_precision": "instant",
-      "summary": "Accurate and efficient gradient-based sensitivity evaluation remains challenging for performance optimization in multiscale flows with complex geometries. To address this challenge, this work develops a matrix-free discrete adjoint method for the steady implicit unified gas-kinetic scheme (UGKS) through the exact linearization and transposition of its converged fixed-point operator. The method employs a hybrid differentiation strategy that combines local automatic differentiation (AD) of complex nonlinear kinetic kernels with analytically derived tangent and transpose operators for the coupled macroscopic--microscopic implicit updates and mass-conservation projection. This formulation ensures exact discrete consistency across both flow and geometric dependencies while avoiding global Jacobian assembly and the memory overhead of…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Yuze Zhu",
-        "Hangkong Wu",
-        "Kun Xu"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.28923",
-      "links": [
-        "https://arxiv.org/abs/2611.28923"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-21T16:53:25Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.28923v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.28923",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "fc20b7a86332aca754a508e49a8e34e15a70a3b640091e670329c1534aea163d",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "c6fd7d2fab4d428fe68d",
-      "title": "When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning",
-      "url": "https://arxiv.org/abs/2611.28919",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-21T16:51:29Z",
-      "date_precision": "instant",
-      "summary": "Visual world models enable goal-conditioned planning by predicting the outcomes of candidate actions in latent space. However, planning depends on how well a model ranks candidates, whereas training optimizes how accurately it predicts each one. We identify the Decision-Relevant Residual (DRR), the part of the cost error that can reorder candidates, and show that the more training reduces the DRR, the more it improves selection (Spearman $ρ= 0.82$, vs. $0.61$ for prediction error). Building on this insight, we introduce Decision-Aligned Selection (DAS), a plug-in selection rule that scores candidates by the standardized consensus of several independently trained checkpoints, which averages out their checkpoint-specific residuals. Across two model families (LeWorldModel and DINO-WM) and five tasks, DAS selects better actions than single…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Chan Aristella Lu",
-        "Arya Fayyazi",
-        "Junil Yeo",
-        "Jin Lu",
-        "Kyu Hyung Lee",
-        "Mehdi Kamal",
-        "Massoud Pedram"
-      ],
-      "first_seen": "2026-11-24T10:57:19Z",
-      "discovered_at": "2026-11-24T10:57:19Z",
-      "doi": null,
-      "arxiv_id": "2611.28919",
-      "links": [
-        "https://arxiv.org/abs/2611.28919"
-      ],
-      "aliases": [],
-      "updated_at": "2026-11-21T16:51:29Z",
-      "version": "1",
-      "external_id": "http://arxiv.org/abs/2611.28919v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.28919",
-          "found_at": "2026-11-24T10:57:19Z"
-        }
-      ],
-      "content_hash": "5ed219c72551326c4b0c0314e8f8c5e70da0068edc7976372b83f68da5111506",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "20a87dbf702b8e78ba9b",
-      "title": "The pleasure of knowing",
-      "url": "https://www.lesswrong.com/posts/Yhf5ht77btjCLtHZu/the-pleasure-of-knowing",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T16:29:30Z",
-      "date_precision": "instant",
-      "summary": "There is an inherent pleasure in knowing things. It might be more expedient to externalize your understanding to others: to other people, or to machines. It might be more productive. In many cases, it will be more realistic to not understand things, but to delegate to others to understand for you. And some things you will not want to understand, or you may want to understand but not want to pay the full cost of understanding (for example, a topic which would require you to invest a lot of study time, but where your actual level of interest isn’t that big). But: in many cases, this abandonment of understanding will lead to less pleasure. It will be like having injected a required number of calories for survival vs. having had an ice cream. Both satisfy a need, but humans prefer to have ice cream. We are in a period of human history where…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "dominicq"
-      ],
-      "first_seen": "2026-11-21T17:58:52Z",
-      "discovered_at": "2026-11-21T17:58:52Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://blog.d11r.eu/the-pleasure-of-knowing",
-        "https://www.lesswrong.com/posts/Yhf5ht77btjCLtHZu/the-pleasure-of-knowing"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "Yhf5ht77btjCLtHZu",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/Yhf5ht77btjCLtHZu/the-pleasure-of-knowing",
-          "found_at": "2026-11-21T17:58:52Z"
-        }
-      ],
-      "content_hash": "d592d3ca1b6a29b4d4eefdbbaaab039e4c83e8ab4743e49fdefd5c53f2d7b701",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "fe21011eaa3453cd8c9e",
-      "title": "GPT-6.2 Astra and Sol: The System Card",
-      "url": "https://www.lesswrong.com/posts/7Skw6caJxPrBDetCC/gpt-6-2-astra-and-sol-the-system-card",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T15:20:51Z",
-      "date_precision": "instant",
-      "summary": "We have to stop meeting like this. Alas, we will keep meeting like this. It is time, once again, to do the reading. As per usual, I will focus on things to the extent they are new and important. There are a lot of things that need to be in the system card in case something goes wrong, but that look exactly the way you would expect. I did my best to skip those. I continue to be on vacation. I am aware that via Claude there is now a claimed Lean proof of the Reimann Hypothesis and will cover that next week. Astra 6.2 Self-Portrait Table of Contents 1. Safety Overview (1). 2. Internal Deployment (1.2). 3. Preparedness Assessment (2). 4. Biological Threats (2.1.1). 5. Cyber Threats (2.1.2). 6. AI Self-Improvement Threats (2.1.3). 7. OpenAI Epoch Capabilities Index (OECI). 8. Safeguards (2.2). 9. AI Self-Improvement Threat Modeling…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Zvi"
-      ],
-      "first_seen": "2026-11-21T17:58:52Z",
-      "discovered_at": "2026-11-21T17:58:52Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/7Skw6caJxPrBDetCC/gpt-6-2-astra-and-sol-the-system-card"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "7Skw6caJxPrBDetCC",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/7Skw6caJxPrBDetCC/gpt-6-2-astra-and-sol-the-system-card",
-          "found_at": "2026-11-21T17:58:52Z"
-        }
-      ],
-      "content_hash": "ad9dd1f75b405e11172ab542fe6a071d8fdef7e7c551e8f79b0aa49e355e89c4",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "41fc9dd2271f6954a23d",
-      "title": "Contra Oster on Alcohol in Pregnancy. Part 2. Is Europe really superior?",
-      "url": "https://www.lesswrong.com/posts/Scqv57kAADjJCouRA/contra-oster-on-alcohol-in-pregnancy-part-2-is-europe-really",
-      "source": "LessWrong",
-      "source_id": "lesswrong",
-      "source_url": "https://www.lesswrong.com/",
-      "published_at": "2026-11-21T15:13:26Z",
-      "date_precision": "instant",
-      "summary": "In part 1, we established that Oster is likely mistaken as to the mechanism behind FAS/D, and concluded there's no theoretical basis on which to assume there is a threshold effect for problematic drinking in pregnancy, particularly in the first trimester. We also established that risk and BAC were both dependent on weight, which absolute recommendations like \"1 drink\" don't account for. In this part, we're going to address the claim that it's reassuring that European nations have both more liberal policies towards drinking in pregnancy and have less FAS/D, citing the so-called \"American Paradox,\" a paper written in 1998 by Ernest L. Abel. Oster writes: [...] There are a lot of problems with this besides, namely: * It's ecological data which is pretty much the worst possible type of data to draw conclusions from. Ecological data is…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Mvolz"
-      ],
-      "first_seen": "2026-11-21T17:58:52Z",
-      "discovered_at": "2026-11-21T17:58:52Z",
-      "doi": null,
-      "arxiv_id": null,
-      "links": [
-        "https://www.lesswrong.com/posts/Scqv57kAADjJCouRA/contra-oster-on-alcohol-in-pregnancy-part-2-is-europe-really"
-      ],
-      "aliases": [],
-      "updated_at": null,
-      "external_id": "Scqv57kAADjJCouRA",
-      "provenance": [
-        {
-          "source_id": "lesswrong",
-          "name": "LessWrong",
-          "url": "https://www.lesswrong.com/",
-          "article_url": "https://www.lesswrong.com/posts/Scqv57kAADjJCouRA/contra-oster-on-alcohol-in-pregnancy-part-2-is-europe-really",
-          "found_at": "2026-11-21T17:58:52Z"
-        }
-      ],
-      "content_hash": "6ad091c0f84176e85431546da8938ea81904b7cbd1074dbbdcafa4f09516e2af",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
     }
   ],
   "library_index": {
-    "manifest": "data/archive/manifest-cc051172094ee854.json",
-    "sha256": "cc051172094ee8549be0d10021d9be56b5663af40e46fcba40576cbbdd93e880",
-    "total_items": 7040,
+    "manifest": "data/archive/manifest-633c89b661ef8b66.json",
+    "sha256": "633c89b661ef8b66e59539246f73776f6a6f754b90e94ee61d39120602c7179f",
+    "total_items": 7074,
     "edition_items": 1500,
     "complete": false
   }
