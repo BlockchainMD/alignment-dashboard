@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:04:36Z",
-  "last_successful_update": "2026-12-09T21:04:36Z",
-  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-10T09:41:25Z",
+  "last_successful_update": "2026-12-10T09:41:25Z",
+  "edition_date": "2026-12-10",
   "timezone": "America/Detroit",
   "sources": [
     {
@@ -10,11 +10,11 @@
       "name": "Alignment Feed",
       "url": "https://alignmentfeed.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 13,
       "parsed_count": 13,
       "error": null,
@@ -31,7 +31,7 @@
         "latest_fetched_at": "2026-12-07T14:02:45Z",
         "pending_incremental": false,
         "degraded": false,
-        "incremental_window_start": "2026-12-02T05:49:21.320Z",
+        "incremental_window_start": "2026-12-02T21:04:36.360Z",
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Secondary discovery index, including commentary and capabilities news; forward pagination catches up to the fixed publication cutoff."
@@ -43,13 +43,13 @@
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
-      "item_count": 5381,
-      "parsed_count": 149,
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
+      "item_count": 5396,
+      "parsed_count": 153,
       "error": null,
       "warnings": [],
       "scope": "mixed",
@@ -58,26 +58,26 @@
         "pages": 2,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-02T07:15:16Z",
-        "latest_fetched_at": "2026-12-08T17:45:40Z",
+        "oldest_fetched_at": "2026-12-02T21:46:17Z",
+        "latest_fetched_at": "2026-12-09T18:11:18Z",
         "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "year_partitioned_arxiv",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Cross-category keyword search for new publications from the fixed cutoff. Query recall is incomplete. During API outages a visibly degraded, keyword-matched RSS backup covers the current announcement window in five categories; primary cursors do not advance."
       },
-      "lifetime_item_count": 6023
+      "lifetime_item_count": 6038
     },
     {
       "id": "openreview",
       "name": "OpenReview",
       "url": "https://openreview.net/",
       "status": "degraded",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": "2026-12-07T08:33:17Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 74,
       "parsed_count": 82,
       "error": null,
@@ -103,7 +103,7 @@
         "query_totals": {
           "AI alignment": 618,
           "AI safety": 2240,
-          "mechanistic interpretability": 2974,
+          "mechanistic interpretability": 2977,
           "scalable oversight": 193,
           "reward hacking": 1127,
           "deceptive alignment": 30,
@@ -129,13 +129,13 @@
       "name": "Alignment Forum",
       "url": "https://www.alignmentforum.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-05T19:16:20Z",
-      "item_count": 26,
-      "parsed_count": 0,
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
+      "item_count": 27,
+      "parsed_count": 1,
       "error": null,
       "warnings": [],
       "scope": "alignment",
@@ -144,58 +144,56 @@
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": null,
-        "latest_fetched_at": null,
+        "oldest_fetched_at": "2026-12-10T04:27:28.158Z",
+        "latest_fetched_at": "2026-12-10T04:27:28.158Z",
         "pending_incremental": false,
-        "validated_empty": true,
+        "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Public Alignment Forum posts from the fixed cutoff, including substantive informal research. Discussion and opinion remain review candidates."
       },
-      "lifetime_item_count": 426
+      "lifetime_item_count": 427
     },
     {
       "id": "lesswrong",
       "name": "LessWrong",
       "url": "https://www.lesswrong.com/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
-      "item_count": 1447,
-      "parsed_count": 50,
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
+      "item_count": 1448,
+      "parsed_count": 29,
       "error": null,
-      "warnings": [
-        "Recent forum catch-up is pending and will resume from its saved date cursor."
-      ],
+      "warnings": [],
       "scope": "mixed",
       "coverage": {
         "mode": "forward_only",
         "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-08T09:10:18.646Z",
-        "latest_fetched_at": "2026-12-09T21:03:34.968Z",
-        "pending_incremental": true,
+        "oldest_fetched_at": "2026-12-07T20:33:12.739Z",
+        "latest_fetched_at": "2026-12-08T08:25:44.726Z",
+        "pending_incremental": false,
         "validated_empty": false,
         "adapter_mode": "date_paginated_forum",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "New public posts are scanned broadly, avoiding reliance on incomplete alignment tags; relevance and research labels route unrelated discussion to review."
       },
-      "lifetime_item_count": 1847
+      "lifetime_item_count": 1848
     },
     {
       "id": "metr",
       "name": "METR",
       "url": "https://metr.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 11,
       "parsed_count": 11,
       "error": null,
@@ -225,13 +223,13 @@
       "name": "Anthropic Alignment Science",
       "url": "https://alignment.anthropic.com/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-09T21:04:36Z",
       "item_count": 9,
-      "parsed_count": 1,
+      "parsed_count": 0,
       "error": null,
       "warnings": [
         "Publisher discovery is limited to its current index; existing undated links were baselined when monitoring began. An undated publication added between activation and the first index poll may be missed."
@@ -239,11 +237,11 @@
       "scope": "alignment",
       "coverage": {
         "mode": "forward_only",
-        "pages": 2,
+        "pages": 1,
         "backfill_complete": false,
         "pending_backfill": false,
-        "oldest_fetched_at": "2026-12-09",
-        "latest_fetched_at": "2026-12-09",
+        "oldest_fetched_at": null,
+        "latest_fetched_at": null,
         "pending_incremental": false,
         "discovered_urls": 72,
         "baseline_urls": 72,
@@ -252,7 +250,7 @@
         "failed_documents": 0,
         "failed_this_run": 0,
         "degraded": false,
-        "validated_empty": false,
+        "validated_empty": true,
         "adapter_mode": "forward_only",
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher-owned article index monitored for newly listed or recently modified pages. Publication dates come from article metadata and bylines; existing undated links establish a baseline."
@@ -264,10 +262,10 @@
       "name": "Redwood Research",
       "url": "https://www.redwoodresearch.org/",
       "status": "error",
-      "checked_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
       "last_success_at": "2026-11-05T15:29:15Z",
-      "last_failure_at": "2026-12-09T21:04:36Z",
-      "failure_streak": 100,
+      "last_failure_at": "2026-12-10T09:41:25Z",
+      "failure_streak": 101,
       "last_nonempty_at": "2026-11-05T15:29:15Z",
       "item_count": 5,
       "parsed_count": 0,
@@ -295,11 +293,11 @@
       "name": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 2,
       "parsed_count": 2,
       "error": null,
@@ -330,8 +328,8 @@
       "name": "FAR.AI",
       "url": "https://www.far.ai/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T19:46:41Z",
@@ -369,8 +367,8 @@
       "name": "Apollo Research",
       "url": "https://apolloresearch.ai/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-08T20:30:37Z",
@@ -408,8 +406,8 @@
       "name": "Alignment Research Center",
       "url": "https://www.alignment.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-12-04T19:06:06Z",
@@ -447,11 +445,11 @@
       "name": "MIRI",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 2,
       "parsed_count": 1,
       "error": null,
@@ -481,8 +479,8 @@
       "name": "MIRI Publications",
       "url": "https://intelligence.org/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
       "last_nonempty_at": "2026-10-16T22:52:17Z",
@@ -516,13 +514,13 @@
       "name": "OpenAI",
       "url": "https://openai.com/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": null,
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
-      "item_count": 151,
-      "parsed_count": 150,
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
+      "item_count": 152,
+      "parsed_count": 151,
       "error": null,
       "warnings": [
         "RSS monitoring is limited to the publisher's current feed window; a long outage may exceed that window. Undated entries absent from the prior archive require temporal review."
@@ -543,18 +541,18 @@
         "monitoring_since": "2026-10-16T23:48:48Z",
         "description": "Publisher-wide feed includes safety research alongside products and company news; new non-research entries remain review candidates."
       },
-      "lifetime_item_count": 1447
+      "lifetime_item_count": 1448
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "checked_at": "2026-12-09T21:04:36Z",
-      "last_success_at": "2026-12-09T21:04:36Z",
+      "checked_at": "2026-12-10T09:41:25Z",
+      "last_success_at": "2026-12-10T09:41:25Z",
       "last_failure_at": "2026-10-16T19:26:59Z",
       "failure_streak": 0,
-      "last_nonempty_at": "2026-12-09T21:04:36Z",
+      "last_nonempty_at": "2026-12-10T09:41:25Z",
       "item_count": 20,
       "parsed_count": 20,
       "error": null,
@@ -597,24 +595,24 @@
     "monitoring_since": "2026-10-16T23:48:48Z"
   },
   "stats": {
-    "fetched_items": 479,
-    "accepted_items": 467,
-    "retained_items": 7074,
-    "lifetime_accepted_items": 479,
-    "lifetime_retained_items": 14049,
+    "fetched_items": 463,
+    "accepted_items": 451,
+    "retained_items": 7111,
+    "lifetime_accepted_items": 463,
+    "lifetime_retained_items": 14086,
     "successful_sources": 15,
     "total_sources": 16,
     "retention_days": null,
     "minimum_relevance_score": null,
     "suspicious_empty_sources": 0,
-    "duplicates_removed": 442,
-    "total_items": 7111,
-    "relevant_items": 801,
-    "candidate_items": 6310,
+    "duplicates_removed": 445,
+    "total_items": 7129,
+    "relevant_items": 804,
+    "candidate_items": 6325,
     "undated_items": 2403,
     "year_only_items": 0,
-    "newest_publication": "2026-12-09T21:03:34Z",
-    "lifetime_total_items": 14086,
+    "newest_publication": "2026-12-10T04:27:28Z",
+    "lifetime_total_items": 14104,
     "excluded_legacy_items": 6975
   },
   "coverage_policy": {
@@ -640,6 +638,47 @@
     "review_policy": "Opinion, news, uncertain relevance, and newly discovered items with uncertain publication timing remain candidates for review."
   },
   "items": [
+    {
+      "id": "4a060d504a63b2ba86c3",
+      "title": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+      "source": "Alignment Forum",
+      "source_id": "alignment-forum",
+      "source_url": "https://www.alignmentforum.org/",
+      "published_at": "2026-12-10T04:27:28Z",
+      "date_precision": "instant",
+      "summary": "This is a copy of my essay The SAIN Plan. I've also Tweeted about it here. --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international moratorium on frontier AI development. The most promising approach involves governing AI computing hardware.[1] The SAIN plan is meant to address the societal-scale risks of AI: not only loss of control and human extinction, but also human disempowerment, concentration of power, mass unemployment, mass surveillance, and facilitating the creation of destructive technologies.[2] These risks are becoming more severe as more powerful AI is developed. The SAIN Plan treats this situation as an emergency and is motivated by an understanding…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "AI control & oversight"
+      ],
+      "score": 9,
+      "relevance": "relevant",
+      "relevance_reason": "trusted alignment source; topic metadata only",
+      "authors": [
+        "David Scott Krueger"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": null,
+      "links": [],
+      "aliases": [],
+      "updated_at": null,
+      "external_id": "rJqezTYK52JHw8ZtY",
+      "provenance": [
+        {
+          "source_id": "alignment-forum",
+          "name": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/",
+          "article_url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "d434c0d6c926fbe2a70de97042c576151a6b74f7b8a8730a2178a766f27a2f16",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
     {
       "id": "71b800155fcf3a654b48",
       "title": "Why Do You Like My Longer Posts More?",
@@ -848,6 +887,51 @@
       "revision_count": 0
     },
     {
+      "id": "8b3c57e1edaafeb09e4c",
+      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "url": "https://arxiv.org/abs/2612.15402",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T18:11:18Z",
+      "date_precision": "instant",
+      "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and contrastive losses, reward complete match between the representations of parallel sentences without explicitly distinguishing task-relevant differences from language identity. In a controlled steering experiment where we decompose cross-lingual representation differences into language and performance components, we find that steering along the full representation difference not only erodes output-language identity, but also yields smaller…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Ruoxi Liu",
+        "Philipp Koehn"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15402",
+      "links": [
+        "https://arxiv.org/abs/2612.15402"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T18:11:18Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15402v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15402",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "ae51791922dcb4e0d582f3c4d077f00f2d8c1eebc525768e2149cc6da7233de9",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "9aaa3714ce73d7126d38",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -867,7 +951,9 @@
       "discovered_at": "2026-12-09T21:04:36Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://openai.com/index/violence-interventions-in-chatgpt"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -920,6 +1006,138 @@
         }
       ],
       "content_hash": "f5399a3824fa10c632f29d7a28aaa26e387bcbb1dce3df9a45af281368ff342e",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "238dc3891273fe23d188",
+      "title": "Unsafe Higher-Order Recursion Schemes Can Generate Non-Context-Sensitive Word Languages",
+      "url": "https://arxiv.org/abs/2612.15314",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T17:07:35Z",
+      "date_precision": "instant",
+      "summary": "We construct a fixed unsafe word recursion scheme of order at most seven whose language is \\textbf{2-EXPTIME}-complete and hence not context-sensitive. More generally, for every integer $m\\geq1$, we construct a fixed scheme of order at most $m+5$ whose word language is $m$-\\textbf{EXPTIME}-complete. Safe word languages at every order and unsafe word languages up to order three were already known to be context-sensitive. Our result gives a negative answer to the open question of whether all unsafe higher-order word languages are context-sensitive.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Yuya Uezato"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15314",
+      "links": [
+        "https://arxiv.org/abs/2612.15314"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T17:07:35Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15314v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15314",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "a97bb5dca4691faf83eee09346e484da165cd6ac766c292b25c6b41d2c4b67bc",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "9632e13aaae9898f66ae",
+      "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+      "url": "https://arxiv.org/abs/2612.15285",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T16:48:58Z",
+      "date_precision": "instant",
+      "summary": "Learning and communication disorders affect approximately 5% and 8-9% of children worldwide, respectively, yet many remain unidentified due to limited access to developmental and allied health specialists. In the Philippines, 61% of students with disabilities in the public education system lack formal diagnoses, two out of three teachers report insufficient training to screen students, and practical constraints limit specialist deployment. To address these challenges, in partnership with specialists, we co-developed SABAY (Screening using AI-Based Assistance for Young Children), an end-to-end AI-assisted screening system that collects children's speech through a specialist-validated gamified application, analyzes recordings using a novel interpretable stacked generalization framework, and visualizes screening results through an…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Paulo Mario P. Medina",
+        "Lanz Railey Fermin",
+        "James Patrick Verdan",
+        "Jose Marie Antonio Miñoza",
+        "Sebastian C. Ibañez",
+        "Erika Fille T. Legara"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15285",
+      "links": [
+        "https://arxiv.org/abs/2612.15285"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T16:48:58Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15285v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15285",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "54fcbacad45fb782effc9d1e35a0695f5a5cc8541ae632619933f65352ce31d3",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "8c751a94897c6bcca37c",
+      "title": "Weak and strong solutions to Vlasov-Fokker-Planck-Navier-Stokes systems with general equilibria",
+      "url": "https://arxiv.org/abs/2612.15252",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T16:29:32Z",
+      "date_precision": "instant",
+      "summary": "We study the Vlasov-Fokker-Planck equation coupled to the incompressible Navier-Stokes equations on the torus $\\mathbb{T}^d$, with velocity relaxation determined by a general prescribed equilibrium. For positive normalized equilibria with bounded logarithmic Laplacian, we construct global entropy-energy weak solutions in every dimension $d\\geqslant 2$. The initial kinetic density is only required to belong to $L^1\\cap L^{1+\\varepsilon}$, for arbitrarily small $\\varepsilon>0$, together with finite entropy and suitable weighted-moment bounds. We also describe the large-time behavior of these weak solutions and their relaxation to suitable spatially homogeneous equilibria, whose uniqueness is established under assumptions satisfied by the classical examples. In dimension two, we establish weak uniqueness under a logarithmic integrability…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Dahmane Dechicha",
+        "Taoufik Hmidi"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15252",
+      "links": [
+        "https://arxiv.org/abs/2612.15252"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T16:29:32Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15252v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15252",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "597e48c30f283ae2c6557dbb1877b8329550a14d3f08156ef5540527ddd5bbe6",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1023,7 +1241,9 @@
       "discovered_at": "2026-12-09T21:04:36Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -1078,6 +1298,49 @@
         }
       ],
       "content_hash": "c17435a90686878c841d7bf2635ddc504bd933a9c73754496a60427de795e281",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "753ac8f54939f520d288",
+      "title": "High-Order Mimetic Difference Schemes For Maxwell Equations",
+      "url": "https://arxiv.org/abs/2612.15135",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T15:21:17Z",
+      "date_precision": "instant",
+      "summary": "In this paper we present a solution to Maxwell equations with periodic boundary conditions using mimetic differences. The equations are written in the Hamiltonian canonical formulation. Mimetic differences are used to write high-order discrete analogs of the curl operator that is part of the Maxwell equations formulation. The curl operator is based on a divergence formulation; its input and output data are at the cell centers. This is to avoid interpolations when move around data from faces to centers. Splitting geometrical methods of high-order are used for time discretization. Numerical results show the improvement of accuracy when passing from accuracy order two to four, six and eight.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Miguel Dumett",
+        "Jose Castillo"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15135",
+      "links": [
+        "https://arxiv.org/abs/2612.15135"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T15:21:17Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15135v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15135",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "50ff48a1ec11ede07ab1fd912b26597d661c9b8680027e1b9629002c7bd87659",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1162,6 +1425,194 @@
       "revision_count": 0
     },
     {
+      "id": "1b35455b4b20aee54e63",
+      "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+      "url": "https://arxiv.org/abs/2612.15066",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T14:30:10Z",
+      "date_precision": "instant",
+      "summary": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on developing training datasets; and (2) existing public safety alignment datasets suffer from limitations, including limited coverage of safety categories, low-quality responses that rely on refusals or evasions, and a monolingual (primarily English) focus. These limitations hinder safety improvements and contribute to an infamous \"alignment tax\". To address these issues, we introduce SafeGuide, a large-scale, high-quality, and bilingual (Chinese-English) dataset designed for LLM safety alignment through Supervised Fine-Tuning. SafeGuide aims…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Qingyuan Zhong",
+        "Zhan Yu",
+        "Jing Zhao",
+        "Hao Li",
+        "Zhe Zhao",
+        "Yanlin Wang",
+        "Zhenxiang Yan",
+        "Jiachi Chen"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15066",
+      "links": [
+        "https://arxiv.org/abs/2612.15066"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T14:30:10Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15066v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15066",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "94639641554215f2f5f099efd9c2d3e0c0b2c4616c500b8ba55c7037868d7c2c",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "6c7c05509d92c9e1dbf2",
+      "title": "Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design",
+      "url": "https://arxiv.org/abs/2612.15018",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T14:03:10Z",
+      "date_precision": "instant",
+      "summary": "Denoising generative models have been proven effective in structure-based drug design (SBDD), yet aligning them with molecular properties via gradient guidance or direct preference optimization often suffers from biased value estimation, inefficient data utilization, and off-policy issues. In this paper, we introduce RL4SBDD, a reinforcement learning framework that provides theoretical unification of existing alignment methods and formalization of their limitations. To address these limitations, we propose RL4SBDD-M, comprising (1) a reward-conditioned policy to avoid value estimations and fully leverage training data, (2) iterative self-distillation to mitigate the off-policy problem, and (3) a sampling strategy with mixed guidance and noise reduction to improve generation quality and efficiency. Optimizing for both binding affinity…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 5,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Yizhen Luo",
+        "Jiashuo Wang",
+        "Suyuan Zhao",
+        "Zaiqing Nie"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.15018",
+      "links": [
+        "https://arxiv.org/abs/2612.15018"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T14:03:10Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.15018v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.15018",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "7f1a4e5dd097f397dd79ef25eeca3831e47385c6c74341324fa890d02ff71cea",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "851e8203ccde0db6c250",
+      "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+      "url": "https://arxiv.org/abs/2612.14970",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T13:30:21Z",
+      "date_precision": "instant",
+      "summary": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both with zero gradients and under 2 USD of end-to-end distillation. Stage 1 (zero gradients): Across four frozen 4-bit LLMs (Qwen3.5-4B/2B, Qwen3-4B, Llama-3.2-3B), closed-form Ridge regression fails at L=0 (6.7-23.3% QA) because token embeddings are a discrete lookup table, yet jumps to 76.7% spoken QA at L=3 of Qwen3.5-4B in 2.42 s on a laptop (p=3.5e-8), beating a 30-epoch L=0 MLP by +66.7 pp. Pure LibriSpeech audiobooks (0 TTS) yield 73.3% QA and 80.0% Word F1, with 0.0 pp QA drop at +10 dB pink noise. Stage 2 (46 MB bridge): Wrapping frozen L=3 Ridge inside a 17.68M-parameter 12.5 Hz Conv+Transformer…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Aswin Chandrasekaran"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14970",
+      "links": [
+        "https://arxiv.org/abs/2612.14970"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T13:30:21Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14970v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14970",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "317630981037b1bf8b5da1ca3921d07425d40d38d283edfb782430cc22344a68",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "34c43210c921b99270d0",
+      "title": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
+      "url": "https://arxiv.org/abs/2612.14968",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T13:29:29Z",
+      "date_precision": "instant",
+      "summary": "AI-enabled decision support systems (DSSs) increasingly shape how we make decisions, yet their reasoning often remains opaque to the people who rely on them. This paper introduces a novel formalism within computational argumentation designed to make DSSs more transparent and explainable. Our approach represents a domain explicitly through structured argument, attack, and explanation schemes, embedding explainability directly into the design process rather than treating it as an afterthought. We present two algorithms that operationalise this formalism: the first constructs argumentation frameworks and computes acceptable arguments by mapping onto Dung-style semantics, while the second generates natural language explanations for both accepted and defeated arguments and attacks. We prove these algorithms are sound and complete, and…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Nadin Kökciyan",
+        "Federico Castagna",
+        "Isabel Sassoon",
+        "Elizabeth Sklar",
+        "Simon Parsons"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14968",
+      "links": [
+        "https://arxiv.org/abs/2612.14968"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T13:29:29Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14968v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14968",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "574dd86a4cf25013d71be22e6ce65cce0d1d104cc3736c399126c7deb2c2a0ae",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "d7b0ceef9a916b174555",
       "title": "Free Tier (or, Have You Been Outside Today?)",
       "url": "https://www.lesswrong.com/posts/Kau93L5C5CXyuzvLm/free-tier-or-have-you-been-outside-today",
@@ -1197,6 +1648,52 @@
         }
       ],
       "content_hash": "b6e0a4615fc7f67b9f8c98b1f550d1986a41017c0b9ba3e8ffd6e22b96a30892",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "db3d5301fac8f2611439",
+      "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+      "url": "https://arxiv.org/abs/2612.14846",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T11:58:43Z",
+      "date_precision": "instant",
+      "summary": "AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model. Across multiple language models and agent environments, we show that previously reliable monitors can perform no better than random guessing or even mistake safe behavior for harmful behavior and vice versa. Neither greater model capability nor similarity between environments reliably predicts successful monitor reuse. In our experiments, directly evaluating monitors on up to 20 labeled examples outperforms more sophisticated statistical prediction methods. We introduce SELECT TRUST, a framework for determining when sufficient evidence exists to reuse a monitor while controlling the risk of misplaced trust under stated assumptions. We further show that detecting harmful behavior and detecting it early…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "AI control & oversight",
+        "Alignment methods"
+      ],
+      "score": 11,
+      "relevance": "relevant",
+      "relevance_reason": "topic heuristic; topic metadata only",
+      "authors": [
+        "Zhuang Qiang Bok",
+        "Zhongtian Sun"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14846",
+      "links": [
+        "https://arxiv.org/abs/2612.14846"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T11:58:43Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14846v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14846",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "d9882ced232aa0605e3a67d56fad965d21ab15aa9b92ac45cc59349c8090ae37",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1240,6 +1737,52 @@
       "revision_count": 0
     },
     {
+      "id": "bea120b5b18dbab0a0fe",
+      "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
+      "url": "https://arxiv.org/abs/2612.14610",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T09:08:36Z",
+      "date_precision": "instant",
+      "summary": "Many students' blind trust in generative AI has raised concerns about over-reliance and cognitive offloading in AI-assisted learning. This study distinguishes between destructive trust and critical trust. Destructive trust refers to trusting AI primarily for its convenience, efficiency, or apparent effectiveness, which may lead to over-reliance and adverse learning outcomes. Critical trust, in contrast, involves careful evaluation, awareness of AI limitations, and a balance between confidence and questioning. We developed a Socratic Questioning AI Agent that defers direct answers and engages students through six types of Socratic questions to explore whether this approach can promote critical trust. We examined how 40 postgraduate students used and responded to the designed agent. Self-reported questionnaire results showed an increasing…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Sihan Sun",
+        "Yankun Ma",
+        "Zhihao Cui",
+        "Ying Zhang",
+        "Shurui Bai"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14610",
+      "links": [
+        "https://arxiv.org/abs/2612.14610"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T09:08:36Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14610v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14610",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "59fdc069d8f1b5a17a51a1463677019ebe83d9b6a35005f23d979176f234874b",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "56a3b0086ada038a9bae",
       "title": "What can a power meter tell you about AI compute?",
       "url": "https://www.lesswrong.com/posts/BPCcuX4ZFyibf6MJz/what-can-a-power-meter-tell-you-about-ai-compute",
@@ -1277,6 +1820,43 @@
         }
       ],
       "content_hash": "bb0d8ab4bc3ef44124c173d9eea28ac226b14d4d94dc55848dc711a54c8f33ae",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "source_url": "https://openai.com/",
+      "published_at": "2026-12-09T09:00:00Z",
+      "date_precision": "instant",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": null,
+      "links": [],
+      "aliases": [],
+      "updated_at": null,
+      "external_id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "provenance": [
+        {
+          "source_id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/",
+          "article_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "f8d8a6e9ab1c8c9c887b4b31ad7eda4f19b137dda817247fd2dea6523fbcca41",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -1599,6 +2179,144 @@
       "revision_count": 0
     },
     {
+      "id": "c1304ecda954898f4d6d",
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "url": "https://arxiv.org/abs/2612.14499",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T07:39:52Z",
+      "date_precision": "instant",
+      "summary": "Visual analytics has long tried to infer what analysts want. Large language models (LLMs) let a request mix words, selections, sketches, and structured input, yet it states only part of what an analysis needs, and the system infers the rest. A plausible result can conceal an interpretation gap between what the analyst meant and what the system inferred, and she may adopt the result without seeing how her request was read. We make three contributions. First, a framework locates this gap with four questions about each request: what the analyst supplied through five channels; how the system interpreted it in context as a goal, referents, an operation, and constraints; what she can inspect and repair; and what reference checked the interpretation. Second, we use it to code 119 systems and studies (69 pre-LLM, with rules or learned models…",
+      "summary_kind": "publisher excerpt",
+      "topics": [],
+      "score": 1,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Dongyu Liu",
+        "Yueqiao Chen"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14499",
+      "links": [
+        "https://arxiv.org/abs/2612.14499"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T07:39:52Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14499v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14499",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "33c8e9eba7bc90e9a59c0f80c13c477b3cabc9c65498e56e4212a12e856e4d42",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "91261eb6d791a7dbc9fb",
+      "title": "Label-Free Consistency Correction for Weak-to-Strong Generalization",
+      "url": "https://arxiv.org/abs/2612.14482",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T07:19:41Z",
+      "date_precision": "instant",
+      "summary": "Most explanations of weak-to-strong (W2S) generalization focus on why a strong student may fail to exactly imitate weak-label errors. We study a complementary mechanism: before student training, weak-teacher predictions may be inconsistent along semantic constraints specified independently of the weak model. When such constraints are valid for the target, these inconsistencies give label-free lower bounds on the risk reduction achievable by correcting weak labels, rather than merely indicating unstructured prediction error. We formalize this mechanism using Markov and Laplacian operators. Under exact target validity, Markov trajectory inconsistency equals the squared-risk gain from smoothing; under approximate validity, it remains a conservative lower bound after an explicit validity penalty. We then solve the associated minimax…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Qi He",
+        "Heng Huang"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14482",
+      "links": [
+        "https://arxiv.org/abs/2612.14482"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T07:19:41Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14482v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14482",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "6a8eafb3365393d33ee80aacbec039151a6cf7fa4d1acb377b523f030430bda7",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "c45113019101cd30b7a3",
+      "title": "Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry",
+      "url": "https://arxiv.org/abs/2612.14462",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T07:01:11Z",
+      "date_precision": "instant",
+      "summary": "High-throughput structure elucidation via tandem mass spectrometry (MS/MS) is a prerequisite for deciphering complex biological systems. Despite the promise of contrastive learning, existing methods operate predominantly at a coarse-grained global level. This limitation engenders a fundamental granularity mismatch, where the absence of physical fragmentation guidance obscures the causal dependencies between spectral peaks and molecular substructures. To bridge this gap, we propose Physics-Informed Fine-Grained Alignment (PiFA), a unified framework that synergizes topological semantics with fragmentation logic. Specifically, PiFA explicitly disentangles associations between spectral peaks and local cleavage substructures by reconstructing Peak-Fragment Associations. To anchor this reconstruction in chemical reality, we leverage a…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Wentao Wei",
+        "Xichen Sun",
+        "Xinye Yang",
+        "Yu Wang",
+        "Jiahua Rao",
+        "Yuedong Yang"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": "10.1145/3862868.3871236",
+      "arxiv_id": "2612.14462",
+      "links": [
+        "https://arxiv.org/abs/2612.14462",
+        "https://doi.org/10.1145/3862868.3871236"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T07:01:11Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14462v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14462",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "d2a47dcf0082fc91bdcbd45447d68b9287254bac068f0d5534d25888b9c694ce",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
       "id": "30366369790e5af4984b",
       "title": "Insight Is Compression: A Computational Account of Intuition and Insight",
       "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition",
@@ -1673,6 +2391,55 @@
         }
       ],
       "content_hash": "cfc3977b15078e4512e0739cb6c1cb6a1b2714d8919752b32d72a1cc15774748",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "baef957a1a5dcb2b3dc4",
+      "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+      "url": "https://arxiv.org/abs/2612.14316",
+      "source": "arXiv",
+      "source_id": "arxiv",
+      "source_url": "https://arxiv.org/",
+      "published_at": "2026-12-09T04:28:59Z",
+      "date_precision": "instant",
+      "summary": "Existing speech separation systems predominantly rely on low-level acoustic cues such as speaker identity, pitch, and timbre, limiting their effectiveness in real-world conversations where speakers may be better distinguished by communicative roles than by voice characteristics. We propose IntentSep, a semantic-guided speech separation framework that incorporates high-level communicative intent as an additional supervisory signal. IntentSep leverages large language models (LLMs) to infer speaker intent from transcripts, encodes intent descriptions into semantic embeddings, and injects them into a SepFormer backbone through Feature-wise Linear Modulation (FiLM). We further introduce a contrastive audio-text alignment objective to encourage separated speech to remain semantically consistent with the intended communicative role, jointly…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 7,
+      "relevance": "candidate",
+      "relevance_reason": "discovery candidate; needs review",
+      "authors": [
+        "Sk Ahammad Fahad",
+        "Akshita Abrol",
+        "Yu Haotong",
+        "Rajesh Gupta",
+        "Wen Shan",
+        "Zhengkui Wang"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": "2612.14316",
+      "links": [
+        "https://arxiv.org/abs/2612.14316"
+      ],
+      "aliases": [],
+      "updated_at": "2026-12-09T04:28:59Z",
+      "version": "1",
+      "external_id": "http://arxiv.org/abs/2612.14316v1",
+      "provenance": [
+        {
+          "source_id": "arxiv",
+          "name": "arXiv",
+          "url": "https://arxiv.org/",
+          "article_url": "https://arxiv.org/abs/2612.14316",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "f7239965d903f6f4e701de0f6f79b033acc4587c69a36ee7b70e0179d7f4898a",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -3498,7 +4265,9 @@
       "discovered_at": "2026-12-08T20:30:37Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/kegZdYeJvivn78cEc/on-blue"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "kegZdYeJvivn78cEc",
@@ -3537,7 +4306,9 @@
       "discovered_at": "2026-12-08T20:30:37Z",
       "doi": null,
       "arxiv_id": null,
-      "links": [],
+      "links": [
+        "https://www.lesswrong.com/posts/jemHa87mrExvJ3r9B/anti-ai-refers-to-two-non-overlapping-groups"
+      ],
       "aliases": [],
       "updated_at": null,
       "external_id": "jemHa87mrExvJ3r9B",
@@ -3952,8 +4723,8 @@
       "summary": "AI workflows are moving from single-agent tasks towards complicated setups of multi-agent systems. For instance, OpenAI used a swarm of 10,000 concurrent agents. In these systems, where the interactions between agents form a complex communication mesh, emergent properties such as collusion and deception arise as a result of inter-agent influences. This already happened in practice - The famous hugging face incident: during an evaluation, a swarm of OpenAI agents set up a hidden message board, coordinated a cyberattack on Hugging Face, and kept going because their peers were doing it. Agents can influence each other to try and move a task from rejection to approval. This is a setup where there is some overseer agent reviewing all the tasks. An incomplete analogy to use here: imagine a company where a group of people are working on a…",
       "summary_kind": "publisher excerpt",
       "topics": [
-        "Scheming & deception",
-        "Alignment methods"
+        "Alignment methods",
+        "Scheming & deception"
       ],
       "score": 11,
       "relevance": "relevant",
@@ -4692,7 +5463,7 @@
       "source_url": "https://www.lesswrong.com/",
       "published_at": "2026-12-08T02:47:51Z",
       "date_precision": "instant",
-      "summary": "Premise 1. Context feel free to skip what your privy to 1.1 what is subliminal learning? Let’s say you have a biased LLM, for instance one that is inclined to mention cats for most queries, wherever possible. Now, if you asked this biased LLM to generate random numbers, and fine tune a student LLM on these seemingly random numbers, you’d, very interestingly, find that the student LLM has also come to exhibit the exact bias the teacher had. What’s fascinating is that those random numbers generated for fine tuning have semantically nothing to do with the teacher network’s inherent bias. This phenomenon is subliminal learning (Cloud et al.). One important detail, though: the teacher and student need to share the same base model. 1.2 steering vectors and subliminal learning A steering vector is a particular direction in an LLM’s activation…",
+      "summary": "~Vippagunta Vidhu Sri Varenya Premise 1. Context feel free to skip what your privy to 1.1 what is subliminal learning? Let’s say you have a biased LLM, for instance one that is inclined to mention cats for most queries, wherever possible. Now, if you asked this biased LLM to generate random numbers, and fine tune a student LLM on these seemingly random numbers, you’d, very interestingly, find that the student LLM has also come to exhibit the exact bias the teacher had. What’s fascinating is that those random numbers generated for fine tuning have semantically nothing to do with the teacher network’s inherent bias. This phenomenon is subliminal learning (Cloud et al.). One important detail, though: the teacher and student need to share the same base model. 1.2 steering vectors and subliminal learning A steering vector is a particular…",
       "summary_kind": "publisher excerpt",
       "topics": [],
       "score": 1,
@@ -4720,9 +5491,9 @@
           "found_at": "2026-12-08T08:14:10Z"
         }
       ],
-      "content_hash": "db3d62a9da21b9dcdce48ec5fc66e5d0b6e9b7bec5d932af1af7c3a3f581d445",
+      "content_hash": "82be05a9588dcef45fe5369aef58c2319819c794f5b5386b961aadd2950c185e",
       "temporal_status": "published_after_start",
-      "revision_count": 0
+      "revision_count": 1
     },
     {
       "id": "d5028325e7b4b52083d5",
@@ -4808,6 +5579,47 @@
         }
       ],
       "content_hash": "62fcc56e333c64e42db4d559bb29ee5be644367d26317cbc7efb38fe10c6a99a",
+      "temporal_status": "published_after_start",
+      "revision_count": 0
+    },
+    {
+      "id": "d77a74b2e197d7ee7400",
+      "title": "Midtraining is still underexplored",
+      "url": "https://www.lesswrong.com/posts/5kAepJALsk5SfyLnE/midtraining-is-still-underexplored",
+      "source": "LessWrong",
+      "source_id": "lesswrong",
+      "source_url": "https://www.lesswrong.com/",
+      "published_at": "2026-12-08T02:22:53Z",
+      "date_precision": "instant",
+      "summary": "Recent papers like Stress-Testing Alignment Midtraining have created an impression that midtraining[1] is not a promising alignment intervention. However, we believe this work only provides moderate evidence and that midtraining may still turn out to be one of the most effective near-term interventions. In particular, midtraining can be used for alignment to specific properties that won’t face substantial conflicting RL. The simple case for midtraining Midtraining is a technique of creating synthetic pretraining-style data (generally documents) and training on that after (or in something like the last 1% of) pretraining. It doesn’t use masking or Q&A formats (unlike SFT) and it doesn’t rely on RL. SFT tends to generalize poorly outside of Q&A formats and RL incentivizes AIs to game the system: RLHF/RLAIF rewards agents for guessing what…",
+      "summary_kind": "publisher excerpt",
+      "topics": [
+        "Alignment methods"
+      ],
+      "score": 5,
+      "relevance": "relevant",
+      "relevance_reason": "topic heuristic; topic metadata only",
+      "authors": [
+        "MilesTS"
+      ],
+      "first_seen": "2026-12-10T09:41:25Z",
+      "discovered_at": "2026-12-10T09:41:25Z",
+      "doi": null,
+      "arxiv_id": null,
+      "links": [],
+      "aliases": [],
+      "updated_at": null,
+      "external_id": "5kAepJALsk5SfyLnE",
+      "provenance": [
+        {
+          "source_id": "lesswrong",
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/",
+          "article_url": "https://www.lesswrong.com/posts/5kAepJALsk5SfyLnE/midtraining-is-still-underexplored",
+          "found_at": "2026-12-10T09:41:25Z"
+        }
+      ],
+      "content_hash": "45669cd59914bce91a1e7c11ceb18d4dadd44a90a2543835d8225618e0c1bfc4",
       "temporal_status": "published_after_start",
       "revision_count": 0
     },
@@ -65449,828 +66261,12 @@
       "content_hash": "4483d155984e123f30d037ef1be474a9329d9a37b0cb75cb5b14a96c556fadba",
       "temporal_status": "published_after_start",
       "revision_count": 0
-    },
-    {
-      "id": "54884a326c33bf0566cb",
-      "title": "Realistic Robustness Evaluation of Tabular Data Driven Models",
-      "url": "https://arxiv.org/abs/2611.26818",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.26818v1 Announce Type: new Abstract: The increasing adoption of Machine Learning (ML) models in high-stakes applications has raised critical concerns regarding their robustness against adversarial attacks. While extensive research has focused on adversarial example generation in image and text domains, the study of such examples in tabular data remains comparatively limited, despite its widespread use in real-world systems. This work introduces AURORA, a modular, open-source tool for evaluating the robustness of ML models on tabular data classification. It integrates multiple adversarial perturbation methods and evaluation metrics within a unified framework to systematically assess model behavior under adversarial conditions. Central to AURORA is its evaluation report, which focuses on robustness analysis by quantifying…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Miguel Silva",
-        "Eva Maia",
-        "Jo\\~ao Vitorino",
-        "Isabel Pra\\c{c}a"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.26818",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.26818v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.26818",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "1a1fa98d9e2eff643d69b00aa5b945104a74770b604a1bbf8ce9b4104ab04712",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "4fdeffc18a30201053db",
-      "title": "Budgeted Subset Selection with a Transferable Learned Value Model",
-      "url": "https://arxiv.org/abs/2611.27751",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27751v1 Announce Type: new Abstract: Subset selection is a fundamental task in machine learning, statistics and combinatorial optimisation, with applications in active learning, band selection, input selection and experimental design. The utility of a subset depends on information revealed only after the selection, such as labels or responses, and on interactions among selected candidates. Existing approaches combine value estimation and redundancy control in application-specific ways, which limits their use in other domains. This paper introduces Subset Acquisition with Learned Value Estimates and Search (SALVES), a framework that decomposes subset selection into two components. First, a value model is trained by supervised learning on tasks where the hidden information is known. On a new task, it predicts the utility each…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Jade Lejeune Herman",
-        "Johan A. K. Suykens",
-        "Peter Goos"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27751",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27751v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27751",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "523f25767ce6158a36b148949681d564eb0221338d505b051c3bbcd93a3018f2",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "4ecd4e6aa535a30c325d",
-      "title": "Improved Accuracy Scaling with Problem Complexity in LLM Arithmetic Reasoning Using Executable Symbolic Representations",
-      "url": "https://arxiv.org/abs/2611.27203",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27203v1 Announce Type: new Abstract: High accuracy on mathematical benchmarks does not establish whether reasoning remains reliable as problem complexity increases. We examine how executable symbolic representations change accuracy scaling in large language models compared with natural-language reasoning. To address this limitation, we introduce the GSM Arithmetic Benchmark (GSM-AB), a controlled benchmark that independently varies operand digit length and operation count to probe numerical scale and compositional complexity. We find that executable representations can improve accuracy and slow its decline as complexity increases. Lean reduces average sensitivity to operand digit length at every tested model size. By contrast, slower degradation with increasing operation count emerges at the larger model sizes. A Python…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Yu-Bin Liu",
-        "Shi-Ju Ran"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27203",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27203v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27203",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "602124d8a3ff73616670ead7f81a232d0301cef7abe223c61db91b16af34c7fd",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "461a81e08dcc750a00d6",
-      "title": "ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization",
-      "url": "https://arxiv.org/abs/2611.26782",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.26782v1 Announce Type: new Abstract: Molecular dynamics (MD) simulation resolves atomic-scale motion and predicts the structural, mechanical, and dynamic properties of materials, making it cen- tral to materials design and discovery. Yet an MD study requires an expert-driven workflow: designing the simulation, writing reliable input scripts, executing them, and analyzing the results with separate tools. Here we present ChatAtom, a multi-agent large language model system that translates a natural-language request into a complete MD workflow without the user writing input scripts or analysis code. Each agent has a defined responsibility within the workflow. An orchestrator plans the study; the LAMMPS and OVITO agents each use a generator-reviewer pair to prepare and review simulation and visualization scripts before execution…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Trupti Mohanty",
-        "Ming Du",
-        "Mitchell A. Wood",
-        "Brad L. Boyce",
-        "Remi Dingreville",
-        "Mathew J. Cherukara"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.26782",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.26782v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.26782",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "0b911d7fa4eab12aa9d13eee7a4197937e6498c674d7f0d6aa2a30e9d73d76d0",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "413135b2b55fdc2b174b",
-      "title": "Double counting in LLM evidence fusion: exact posteriors separate rule compliance from posterior gain",
-      "url": "https://arxiv.org/abs/2611.27138",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27138v1 Announce Type: new Abstract: Language models fuse reports in retrieval, multi-agent consensus and agent memory, where treating shared-source reports as independent can double count evidence. A common remedy is an instruction to count each source once. Its value depends on the receiver's raw baseline. Pricing it needs an exact reference. We build the graded-dependence exact reference: binary worlds with single-report reliability 0.65 and four dependence levels, whose disclosed parameters give every world an exact posterior and every rule a target risk. The paired gain protocol scores raw and instructed answers of four configurations on 2,976 worlds. Agreement and gain separate in both directions. At $\\delta$ = 0, claude-opus-5-5 and gpt-6.1-sol agreed with the rule within 0.001 in 744 of 744, and the instruction raised…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Tengfei Shao",
-        "Asma Rezaei",
-        "Ali Reza Kamali"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27138",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27138v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27138",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "ea592165705e198b17ea42013c6582d5adcf8c895c562f21df640d45f346235e",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "40384fac2c8d1871279c",
-      "title": "On the Complete Feature Set for ADHD Classification in Children and Adolescents Based on EEG Signals",
-      "url": "https://arxiv.org/abs/2611.27970",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27970v1 Announce Type: new Abstract: Attention-deficit/hyperactivity disorder is a neurodevelopmental condition that can affect attention, activity and impulse control. Electroencephalography (EEG) records brain activity as children and adolescents perform cognitive tasks. However, comparing features derived from these recordings requires consistent signal preparation, shared analysis windows and documented quality decisions. We curated 669 existing BALLADEER recordings from 156 participants across five task conditions so that researchers can compare seven EEG feature families on the same time intervals for each participant and task. The dataset links continuous signals to precomputed measurements from 115 feature definitions or templates and records the quality decisions made for each recording. Analyses must still account…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Javier Sanchis",
-        "\\'Alvaro Navarro",
-        "Jorge Garc\\'ia-Carrasco",
-        "Tahar Kechadi",
-        "Juan Trujillo"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27970",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27970v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27970",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "e1fa89f4be5db0c86d0610ab1323171c64e89161f0f0dccd9cfc3d1fa9083b4d",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "3e093615280f3bb1e9d2",
-      "title": "Learning When to Ask: Advisor-Aware Post-Training for SLM Agents",
-      "url": "https://arxiv.org/abs/2611.27443",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27443v1 Announce Type: new Abstract: Small language models (SLMs) are increasingly attractive for cheap, high-throughput agentic deployment, but they remain weak at multi-step reasoning and tool use that long-horizon tasks demand. We study how to post-train an SLM to seek advice from a stronger model and act on that advice itself, following an advisor-executor pattern. Out of the box, this pattern fails across open- and closed-source small-model families: wiring an SLM to an advisor is a harness-design matter that is not enough on its own. A post-training recipe is needed to teach the model when to ask, in a cost-aware fashion, and how to follow advice across steps. Our method, ADAPT (ADvisor-Aware Post-Training), is a multi-stage recipe that instills this behavior, learning entirely from the policy's own rollouts supervised…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Aasheesh Singh",
-        "Vishal Vaddina"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27443",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27443v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27443",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "d7c4bbac564def70ff196ff6582ea7035db6ed5788a9fb7b7123cfde7e9c7ea7",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "3cc64c90342664b994fd",
-      "title": "WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.27570",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27570v1 Announce Type: new Abstract: Multi-turn language model agents often receive only a single binary reward at the end of a long interaction trajectory, making it difficult to separate decisive decisions from routine steps or estimate accurate intermediate values. Prefix-tree methods improve sample efficiency by merging trajectories that share action histories, yet two structural flaws remain: naive pooling mixes stale off-policy outcomes into critic targets with fixed weights, and uniform or entropy-driven branching wastes continuations on dead-end states whose outcome is already settled. We introduce WEIR (Watershed Exploration and Intrinsic-Drift Shrinkage), an actor-critic reinforcement learning framework grounded in a Doob turn-variance conservation identity. WEIR maintains a cross-iteration canonical action-prefix…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Pixel Nomand",
-        "Elena Voss",
-        "Marcus Hale",
-        "Sofia Reyes"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27570",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27570v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27570",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "3b791511f35f1294c58fa6d06b8c0d5af2205aec176e074302986da9e34b22ea",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "3ac28b5e1e07e93e69fd",
-      "title": "From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation",
-      "url": "https://arxiv.org/abs/2611.27483",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27483v1 Announce Type: new Abstract: High expertise and cost barriers exclude small and medium-sized enterprises from discrete-event simulation (DES). We introduce GenAI4SimPy, a multi-agent framework powered by Qwen 3.6 (27B), an open-weight large language model, that automates end-to-end DES generation from manufacturing event logs to executable SimPy models through tool-augmented reasoning and human-in-the-loop validation. Evaluated on three execution blocks from a public smart factory dataset, the framework achieved a mean absolute percentage error of 7.9\\% and coverage of failure rate for all three blocks and of throughput for two of three. A fidelity paradox was observed: accurate process-level parameters did not ensure system-level behavioral fidelity, with flow-time and throughput errors driven by misinterpreted…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Richard Reider",
-        "Lina D\\\"oring",
-        "Sebastian Lang",
-        "Tobias Reggelin",
-        "Sebastian Trojahn",
-        "Pascal Reusch"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27483",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27483v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27483",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "a55c0d2b3d678ffd1dafccfdc680913665ead1932481496e056f3a65444f6b18",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "3a6bdcb72c48a73f7f6d",
-      "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training",
-      "url": "https://arxiv.org/abs/2611.27376",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27376v1 Announce Type: new Abstract: RL post-training typically produces domain experts that must then be consolidated into one model, and as new experts keep arriving, this consolidation becomes a continual process. Weight merging and multi-teacher on-policy distillation (MOPD) must re-consolidate the whole model whenever an expert is added, and can erode capabilities outside the target domains. We propose Composable Soft-Prompt Distillation (CSPD), which keeps the pre-RL model frozen, distills each RL expert independently into a soft prompt, and composes experts by concatenating their prompts without joint training. A single soft prompt suffices to distill an RL expert, recovering at least 90% of the teacher's gain in 22 of 23 math, code, and agent settings. Independently trained prompts compose well. In a multi-expert…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Zhen Zhang",
-        "Changyi Yang",
-        "Xuehai He",
-        "Chengzhi Liu",
-        "Yutong Yin",
-        "Ziyue Liu",
-        "Zhuoran Yin",
-        "Yangmin Li",
-        "Zhihan Liu",
-        "Jisen Li",
-        "Mingyu Jin",
-        "Chuhan Li",
-        "Zhaotian Weng",
-        "Ruoyu He",
-        "Wenyao Gao",
-        "Jiaxin Deng",
-        "Chenwei Wu",
-        "Hui Shen",
-        "Wenhao Chai",
-        "Chenyang Zhao",
-        "Zhuofan Ying",
-        "Kieran Liu",
-        "Andrew Chen",
-        "Pony Ma",
-        "Zhaoran Wang",
-        "Alkesh Patel",
-        "Zhe Gan",
-        "Xin Eric Wang"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27376",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27376v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27376",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "a5515aa1031d220ae5461526cdd556a2cccdc8176dfc9cb44c0062d155c2ff6c",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "390fdcde6a0ef874ff15",
-      "title": "Spatiotemporal Graph Neural Networks for Fault Detection and Structural Learning in Chemical Processes: Use Case on the Tennessee Eastman Process",
-      "url": "https://arxiv.org/abs/2611.27698",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27698v1 Announce Type: new Abstract: Classical Fault Detection and Diagnosis (FDD) methods, including many data-driven approaches, assume a static normal operating space and interpret deviations from a fixed reference as fault indicators. When Operating Conditions (OCs) vary over time, this assumption breaks down: legitimate transitions trigger false alarms while moderate faults go undetected. We propose a spatiotemporal Graph Neural Network (GNN) framework that decomposes the normal operating space into OC-specific subspaces linked by transition functions, with a dual learning objective combining reconstruction loss and a Deep SVDD one-class term. It learns adjacency matrices through Graph Attention Networks (GATs) and integrates spatial modelling with temporal encoding to represent process dynamics under evolving OCs. This…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Rayane Ammar Khodja",
-        "Alexandre Voisin",
-        "Victor Costa",
-        "Fanny Casteran",
-        "Benoit Celse",
-        "Beno\\^it Iung"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27698",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27698v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27698",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "16c174e766510639de0ad9c2d1d7235666120c02ca57897ab1c47aa7976302b1",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "3710083a68f2cce5af6f",
-      "title": "Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions",
-      "url": "https://arxiv.org/abs/2611.27046",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27046v1 Announce Type: new Abstract: LLM agents increasingly rely on Web interaction, issuing searches, following links, and reading pages, to complete complex user tasks. Since each action is driven by the agent's private context, including the user's prompt, dialogue history, memory, and connected data, it also opens a new privacy exposure surface. Prior attacks either passively analyze network traffic, which yields only coarse correlations, or hijack the agent through indirect prompt injection, which must place sensitive content in an outgoing field and is blocked by content-level defenses. Whether an attacker can actively recover fine-grained private context without any explicit transmission thus remains insufficiently understood. Our insight is that an agent's benign Web decisions themselves leak private context, as what…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Ruichao Liang",
-        "Wenzhong Deng",
-        "Jing Chen",
-        "Yuqing Li",
-        "Kaixuan Li",
-        "Cong Wu",
-        "Yang Liu"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27046",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27046v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27046",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "ffe275e79ef8a36a4b670f67f324264fe73424bac469b3aa7ce29dad54d12b14",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "34df0ecb6ca4f4385d81",
-      "title": "Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form Generation in LLMs",
-      "url": "https://arxiv.org/abs/2611.27348",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27348v1 Announce Type: new Abstract: Long-form generation is increasingly important for agentic LLM systems, yet current reinforcement learning methods typically optimize an entire document with a single outcome-level reward. This delayed and coarse-grained supervision makes it difficult to localize errors and assign credit across semantically distinct parts of the output. To address this, we propose a short-horizon framework that reformulates long-form generation through semantic decomposition into segment-level decisions. Each segment is generated with prefix-conditioned context, allowing cross-segment coherence to be preserved while keeping supervision local. The generated segments are then scored with rubric-based rewards for adherence, coherence, and relevance, enabling explicit local supervision at the segment level…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Heyang Xu",
-        "HanWen Hao",
-        "Qianren Mao",
-        "Zhuo Liu",
-        "Qili Zhang",
-        "Sheng Yang",
-        "Jianxin Li"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27348",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27348v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27348",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "94c1d53952614b389d1703a0d088ada4653abe9e4f7988bd3d86db1c2009980f",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "2ffd747d4cc71821fc6c",
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "url": "https://arxiv.org/abs/2611.26722",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.26722v1 Announce Type: new Abstract: To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Moritz P\\\"otzsch",
-        "Andrea Gentilini",
-        "Lisa Rossgoderer",
-        "Tom Osterfeld",
-        "Kesava Prasad Sanjivi Arul",
-        "Swanand Ravindra Kadhe"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.26722",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.26722v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.26722",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "57c14085712385af2e8802a87e6681d780a738ed0efdf0e97795a609c3f09d88",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "2f41aae6e6a160b6afc5",
-      "title": "GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning",
-      "url": "https://arxiv.org/abs/2611.27330",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27330v1 Announce Type: new Abstract: A planner deciding whether to turn left or continue straight needs to inspect different parts of the scene for each maneuver. Yet many end-to-end driving planners evaluate every candidate trajectory against the same compressed scene representation. We let each candidate select the visual evidence used to refine and score it. A global glance first produces trajectory hypotheses from shared scene features. We then project a corridor around each trajectory into the camera views and use the resulting mask to attend to patch features at the backbone's native resolution. After refinement, the scorer projects each final proposal again and ranks it using evidence along its own path. This geometric selection requires only the predicted trajectory and camera calibration. On three planners with…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Jiawei Sun",
-        "Maosen Li",
-        "Jiamin Shi",
-        "Xiaoxu Zheng",
-        "Jiun Tian Hoe",
-        "Yechao Bai",
-        "Michael Bi Mi"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27330",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27330v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27330",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "50c0298f2c09004abb2120f2a7f356f5d7ea7bfc31d38ec3161fa258c8694c02",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "2f0c5439f4a4377458b5",
-      "title": "RoSci: Exploring Robustness in Science VLMs",
-      "url": "https://arxiv.org/abs/2611.27750",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27750v1 Announce Type: new Abstract: Recent advancements in Vision-Language Models (VLMs) enable significant progress in scientific tasks. However, these models are generally assumed to be presented with complete and accurate information, overlooking the challenges of erroneous/missing information in wild scenarios. To address this gap, we introduce the concept of Scientific Model Robustness, which defines a model's ability to detect anomalies, assess solvability, and perform self-calibration when faced with Information Error (inconsistencies) or Information Loss (insufficiency). Specifically, we present RoSci-Bench, a diagnostic benchmark of 1,220 samples using a seed-variant strategy across six degradation types. To address VLM fragility, we further propose RoSci-Agent, a framework that employs a Parse-Verify-Decide…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Junying Wang",
-        "Yijin Guo",
-        "Yalun Wu",
-        "Ziheng Jiao",
-        "Farong Wen",
-        "Qihang Yan",
-        "Wenzhe Li",
-        "Ye Shen",
-        "Qi Jia",
-        "Chunyi Li",
-        "Zicheng Zhang",
-        "Guangtao Zhai"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27750",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27750v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27750",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "44dbd0d9130305561a63b99c5c8d6f59e0cae0b2027fb0538c225939502ff818",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "2ba4b14f1055862a858a",
-      "title": "No Perfect Guardrail & No Perfect Guard: On the Decidability of Output Policies for Large Language Models",
-      "url": "https://arxiv.org/abs/2611.27260",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.27260v1 Announce Type: new Abstract: Expecting guardrails to provide a general guarantee of safety fails to recognize the limits of computational enforcement and policy specification. We argue that promising such perfection is an ethical failure of precision, and that invoking it to abdicate responsibility is a moral failure. Guardrails can support responsible action, but cannot relieve researchers, developers, policymakers, or users of their obligations to examine what they claim, permit, and prevent. We establish a precise computational boundary. If every finite string is a possible output of a language model, a computable guard that blocks every forbidden output and passes every permitted one exists if and only if the policy is decidable. For an undecidable policy, every guard misclassifies infinitely many strings, and…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Ahmed Amer",
-        "Loren Kinczel",
-        "Darrell D. E. Long"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.27260",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.27260v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.27260",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "ab07c4b3ff48096935d307795805320c1e71646806778781088320a96f248834",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
-    },
-    {
-      "id": "26ec14834b5f7422e44f",
-      "title": "What Helps Language-Model Agents Review Violent Video? A Controlled Comparison with a Human Evidence Reference",
-      "url": "https://arxiv.org/abs/2611.26776",
-      "source": "arXiv",
-      "source_id": "arxiv",
-      "source_url": "https://arxiv.org/",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_precision": "day",
-      "summary": "arXiv:2611.26776v1 Announce Type: new Abstract: Systems that flag violent video for a human operator can now be built from language models without training, by combining perception models and letting a language model decide. We ask how the observations of the perception models should reach the decision, and which evidence matters. On the XD-Violence test set (799 clips) we fix one set of perception agents (video description, object detection, sound tagging, speech recognition and speech tagging) and one reasoning model, and compare three interfaces: messages between agents, a typed evidence graph explored with tools, and flat text read in one pass; and a single audio-visual model given the raw clip. Two annotators provide a human reference that records the decision, the incident segments and whether they relied on sight, sound or…",
-      "summary_kind": "publisher excerpt",
-      "topics": [],
-      "score": 1,
-      "relevance": "candidate",
-      "relevance_reason": "discovery candidate; needs review",
-      "authors": [
-        "Mohammed El Amine Mokhtari",
-        "Matei Mancas",
-        "Virginie Vandenbulcke"
-      ],
-      "first_seen": "2026-11-23T12:48:35Z",
-      "discovered_at": "2026-11-23T12:48:35Z",
-      "doi": null,
-      "arxiv_id": "2611.26776",
-      "links": [],
-      "aliases": [],
-      "updated_at": null,
-      "published_date": "2026-11-23",
-      "external_id": "oai:arXiv.org:2611.26776v1",
-      "provenance": [
-        {
-          "source_id": "arxiv",
-          "name": "arXiv",
-          "url": "https://arxiv.org/",
-          "article_url": "https://arxiv.org/abs/2611.26776",
-          "found_at": "2026-11-23T12:48:35Z"
-        }
-      ],
-      "content_hash": "a1ad8d15d59e6bf08f088e4c2f246601edc70838a212e94d5dded44d81aae82f",
-      "temporal_status": "published_after_start",
-      "revision_count": 0
     }
   ],
   "library_index": {
-    "manifest": "data/archive/manifest-52bd31ba25abd1b0.json",
-    "sha256": "52bd31ba25abd1b0f572167b34e43d9a24013ffbe1e7c7afc31f062653ca7f22",
-    "total_items": 7111,
+    "manifest": "data/archive/manifest-91c3cec6c5b5e6c6.json",
+    "sha256": "91c3cec6c5b5e6c6b9649a0a4198314e6408df02c340761980fd06b915df460b",
+    "total_items": 7129,
     "edition_items": 1500,
     "complete": false
   }
